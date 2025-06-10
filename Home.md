@@ -1,3 +1,7 @@
+# Wiki
+Dosidicus electronicae - a digital pet with a dynamic neural network that learns and evolves.
+
+_Created by Rufus Pearce (ViciousSquid)_
 
 ![image](https://github.com/user-attachments/assets/dda81667-45bb-4541-b186-355527754c2c)
 
