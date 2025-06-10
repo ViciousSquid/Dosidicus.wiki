@@ -8,4 +8,9 @@
 -- [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)
 -- [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)
 
+- Neural Network architecture:
+ [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network)
+-- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)
+-- [Vision system](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)
+
 
