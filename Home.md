@@ -25,6 +25,7 @@ _Created by Rufus Pearce (ViciousSquid)_
 -- [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md)
 -- [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
-Personality system: 
+Environment: 
 [Personalities](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md)
+-- [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
 
