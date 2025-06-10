@@ -18,9 +18,9 @@ _Created by Rufus Pearce (ViciousSquid)_
 -- [Vision system](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)
 
 - Game engine:
- [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
+ [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 -- [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
 -- [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
 -- [Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)
-
+-- [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
