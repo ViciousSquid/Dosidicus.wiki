@@ -8,27 +8,29 @@ _Created by Rufus Pearce (ViciousSquid)_
 Download: https://github.com/ViciousSquid/Dosidicus/releases
 
 
- Brain Tool:
- [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
--- [Learning tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)
--- [Memory tab](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab)
--- [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)
--- [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)
+ ### Brain Tool:
+- [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
+- [Learning tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)
+- [Memory tab](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab)
+- [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)
+- [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)
 
- Neural Network architecture:
- [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network)
--- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)
--- [Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)
--- [Vision system](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)
+ ### Neural Network architecture:
+- [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network)
+- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)
+- [Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)
+- [Vision system](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)
 
- Game engine:
- [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
--- [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
--- [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
--- [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md)
--- [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
+ ### Game engine:
+- [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
+- [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
+- [squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)
+- [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
+- [Personalities](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md)
+- [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
+- [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md)
+- [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
-Environment: 
-[Personalities](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md)
--- [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
+### Environment: 
+[Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
 
