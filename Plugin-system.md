@@ -1,5 +1,122 @@
-![image](https://github.com/user-attachments/assets/2b373e35-6758-44c0-b643-1862026c433b)<p> The Dosidicus application includes a powerful plugin system that allows developers to extend and modify its functionality without altering the core source code. This guide provides a technical overview of the system's architecture and details the available hooks. The system is primarily managed by the <code>PluginManager</code> class. </p> <h4>1. Plugin System Architecture</h4> <p> The plugin system is designed to be simple and modular. The <code>PluginManager</code> automatically discovers and loads plugins from a dedicated <code>plugins/</code> directory in the application's root folder. </p> <h5>Plugin Structure</h5> <p> Each plugin must be contained within its own sub-directory inside the <code>plugins/</code> folder. The structure is as follows: </p> <pre> dosidicus/ 
-└── plugins/ 
-└── MyFirstPlugin/ 
-├── main.py 
-└── info.json </pre> <ul> <li><strong><code>main.py</code>:</strong> This file is mandatory. It must contain a Python class that serves as the main entry point for your plugin. The <code>PluginManager</code> will instantiate this class when it loads the plugin.</li> <li><strong><code>info.json</code>:</strong> This file contains metadata about your plugin, such as its name, author, version, and description. This information is displayed in the "Plugin Manager" dialog.</li> </ul> <h5>The Plugin Lifecycle</h5> <p>A plugin exists in one of three states, managed by the user through the Plugin Manager dialog and by the application at startup:</p> <ol> <li><strong>Loaded:</strong> The application has successfully found the plugin's folder and read its <code>info.json</code>. The plugin is now listed in the Plugin Manager but is not yet active.</li> <li><strong>Enabled:</strong> The user has enabled the plugin. At this point, the <code>PluginManager</code> calls the <code>on\_enable()</code> method within your plugin's class. This is where you should initialize your plugin's logic, register hooks, and set up any necessary resources.</li> <li><strong>Disabled:</strong> The user has disabled the plugin. The <code>PluginManager</code> calls the <code>on\_disable()</code> method. This method should be used to clean up any resources, disconnect from signals, and gracefully shut down your plugin's functionality.</li> </ol> <h4>2. Hooks: Interacting with the Application</h4> <p> Hooks are specific methods that you can implement in your plugin class. The main application will "trigger" these hooks at specific moments in its execution, allowing your plugin to inject its own code and interact with the game. The core of this system is the <code>trigger\_hook()</code> method within the <code>PluginManager</code>. </p> <h5>Available Hooks</h5> <p>The following is a complete list of hooks available throughout the application for plugins to use.</p> <h6>Lifecycle & State Hooks</h6> <ul> <li><code>on\_enable(self)</code>: Called once when your plugin is enabled. Ideal for setup code.</li> <li><code>on\_disable(self)</code>: Called once when your plugin is disabled. Ideal for cleanup code.</li> <li><code>on\_logic\_init(self, logic)</code>: Called when the main tamagotchi\_logic is initialized. Provides the logic object for advanced interaction.</li> <li><code>on\_new\_game(self)</code>: Called when a new game is started.</li> <li><code>on\_save\_game(self, save\_data)</code>: Called just before the game is saved. Allows you to add your own data to the save\_data dictionary, which will be stored in plugin\_data.json within the save file.</li> <li><code>on\_load\_game(self, data)</code>: Called just after a game is loaded. The data parameter contains all the loaded data, allowing your plugin to restore its state.</li> </ul> <h6>Game Loop & Action Hooks</h6> <ul> <li><code>on\_update(self, delta\_time)</code>: Called on every single frame of the game's update loop. delta\_time is the time elapsed since the last frame. This is a high-frequency hook and should be used efficiently.</li> <li><code>on\_feed(self, squid)</code>: Called when the user feeds the squid.</li> <li><code>on\_clean(self, squid)</code>: Called when the user cleans the tank.</li> <li><code>on\_medicine(self, squid)</code>: Called when the user gives medicine to the squid.</li> <li><code>on\_stat\_change(self, squid, changes)</code>: Called whenever a squid's core stat (e.g., hunger, happiness) changes. The changes parameter is a dictionary of the stats that were altered.</li> </ul> <h6>Brain & UI Hooks</h6> <ul> <li><code>on\_neurogenesis(self, neuron\_name, neuron\_type, brain\_widget)</code>: Called immediately after a new neuron is created. Provides the neuron\_name, its neuron\_type (novelty, stress, or reward), and a reference to the brain\_widget.</li> <li><code>on\_hebbian\_learning(self, brain\_widget, active\_neurons)</code>: Called at the end of a Hebbian learning cycle. Provides a list of active\_neurons that participated in the learning event.</li> <li><code>register\_menu\_actions(self, main\_window, submenu)</code>: Allows your plugin to add its own clickable actions to the main "Plugins" menu.</li> <li><code>on\_message\_display(self, ui, original\_message)</code>: Called just before a message is shown to the user. To modify the message, return a new string from this method.</li> </ul> 
+![image](https://github.com/user-attachments/assets/2b373e35-6758-44c0-b643-1862026c433b)<p> 
+### A Quick Guide to Creating a Plugin
+This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager`.
+
+* Step 1: Create the Plugin Folder Structure
+First, create a new folder for your plugin inside the plugins/ directory. The name of this folder will be your plugin's unique identifier (its key), so choose a simple, lowercase name.
+
+```
+Dosidicus/
+├── plugins/
+│   ├── my_new_plugin/        <-- Your new plugin folder
+│   │   └── main.py           <-- Your plugin's entry point
+│   ├── auto_care/
+│   └── multiplayer/
+└── src/
+    └── ...
+```
+
+### Step 2: Define Plugin Metadata
+Inside your main.py file, you must define the metadata that the PluginManager uses to identify and load your plugin.
+
+* `PLUGIN_NAME`: (Required) The display name of your plugin.
+
+* `PLUGIN_DESCRIPTION`: A brief description of what your plugin does.
+
+* `PLUGIN_AUTHOR`: Your name or alias.
+
+* `PLUGIN_VERSION`: The version of your plugin.
+
+```python
+# plugins/my_new_plugin/main.py
+
+# --- Plugin Metadata ---
+PLUGIN_NAME = "My New Plugin"
+PLUGIN_DESCRIPTION = "A simple plugin that demonstrates the basics."
+PLUGIN_AUTHOR = "Your Name"
+PLUGIN_VERSION = "1.0"
+```
+
+### Step 3: Create the Main Plugin Class
+It's best practice to encapsulate your plugin's logic within a class. This class will hold the state and functionality of your plugin, such as methods for enabling, disabling, and handling events (hooks).
+
+```python
+# plugins/my_new_plugin/main.py
+
+class MyPlugin:
+    def __init__(self, plugin_manager, plugin_key):
+        self.plugin_manager = plugin_manager
+        self.plugin_key = plugin_key # e.g., "my_new_plugin"
+        self.is_enabled = False
+
+        # Subscribe to a system event (hook)
+        self.plugin_manager.subscribe_to_hook(
+            "on_startup",
+            self.plugin_key,
+            self.on_app_startup
+        )
+
+    def enable(self):
+        """Called when the user enables the plugin."""
+        print(f"[{self.plugin_key}] Plugin Enabled!")
+        self.is_enabled = True
+        return True # Return True on success
+
+    def disable(self):
+        """Called when the user disables the plugin."""
+        print(f"[{self.plugin_key}] Plugin Disabled!")
+        self.is_enabled = False
+        return True # Return True on success
+
+    def on_app_startup(self, **kwargs):
+        """Callback for the on_startup hook."""
+        if self.is_enabled:
+            print(f"[{self.plugin_key}] Application has started up!")
+```
+
+### Step 4: Implement the initialize Function
+The PluginManager requires a global function named initialize in your main.py. This function's job is to:
+
+1. Get the plugin's unique key (the folder name).
+
+2. Create an instance of your main plugin class.
+
+3. Register the instance with the PluginManager.
+
+This is the crucial step that connects your plugin to the main application.
+
+```python
+# plugins/my_new_plugin/main.py
+import os
+
+# (Metadata and Class definition from above)
+# ...
+
+def initialize(plugin_manager_instance):
+    """
+    This function is called by the PluginManager to initialize the plugin.
+    """
+    # Get the plugin's unique key from its directory name
+    # os.path.basename(os.path.dirname(__file__)) will return "my_new_plugin"
+    plugin_key = os.path.basename(os.path.dirname(__file__))
+
+    try:
+        # Create an instance of your main plugin class
+        plugin_instance = MyPlugin(plugin_manager_instance, plugin_key)
+
+        # Register the plugin instance with the manager
+        # This makes the manager aware of the plugin and its instance
+        plugin_manager_instance.plugins[plugin_key] = {
+            'instance': plugin_instance,
+            'is_enabled_by_default': False # Ensures manual enabling
+        }
+
+        print(f"[{plugin_key}] Plugin initialized successfully.")
+        return True # IMPORTANT: Return True on successful initialization
+
+    except Exception as e:
+        print(f"[{plugin_key}] Failed to initialize: {e}")
+        return False # Return False on failure
+```
+
+With these four steps, you have a complete, well-structured plugin that the system can discover, load, and run. The user can then enable and disable it manually through the application's plugin management UI.
