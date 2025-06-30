@@ -33,7 +33,7 @@ Inside your main.py file, you must define the metadata that the PluginManager us
 # --- Plugin Metadata ---
 PLUGIN_NAME = "My New Plugin"
 PLUGIN_DESCRIPTION = "A simple plugin that demonstrates the basics."
-PLUGIN_AUTHOR = "Your Name"
+PLUGIN_AUTHOR = "Seymour Butts"
 PLUGIN_VERSION = "1.0"
 ```
 
