@@ -7,12 +7,6 @@ _Created by Rufus Pearce (ViciousSquid)_
 
 Download: https://github.com/ViciousSquid/Dosidicus/releases
 
-### Core Concepts: 
-- [Neural Network](https://github.com/ViciousSquid/Dosidicus/wiki/Core-Concept:-Neural-Network)
-- [Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Core-Concept:-Hebbian-Learning)
-- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Core-Concept:-Neurogenesis)
-- [Needs and Moods](https://github.com/ViciousSquid/Dosidicus/wiki/Core-Concept:-Needs-and-Moods)
-
 -----------------------------------
 
  ### Neural Network architecture:
