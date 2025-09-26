@@ -4,7 +4,11 @@
 
 <p> The system's neural network is a unique, single-layer, fully-connected network architecture that dynamically grows through a process of neurogenesis.
 
-It does not use traditional backpropagation for learning, instead relying on a pure Hebbian learning model. </p> <h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 7 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
+Traditional backpropagation is not used for learning, instead relying on a pure Hebbian model (https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)
+
+...
+
+<h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 7 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
 
 * Circular (Basic Needs): hunger, happiness, cleanliness, sleepiness
 * Square (Complex States): satisfaction, anxiety, curiosity
