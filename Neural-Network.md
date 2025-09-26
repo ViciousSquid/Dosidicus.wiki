@@ -1,4 +1,10 @@
-<h3>Neural Network Technical Overview</h3> <p> The system's neural network is a unique, single-layer, fully-connected network architecture that dynamically grows through a process of neurogenesis. It does not use traditional backpropagation for learning, instead relying on a Hebbian learning model. </p> <h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 7 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
+<h3>Neural Network Technical Overview</h3> 
+
+<img width="598" height="296" alt="image" src="https://github.com/user-attachments/assets/da9c7b03-9953-4892-9417-17d429d9a2fe" />
+
+<p> The system's neural network is a unique, single-layer, fully-connected network architecture that dynamically grows through a process of neurogenesis.
+
+It does not use traditional backpropagation for learning, instead relying on a Hebbian learning model. </p> <h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 7 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
 
 * Circular (Basic Needs): hunger, happiness, cleanliness, sleepiness
 * Square (Complex States): satisfaction, anxiety, curiosity
