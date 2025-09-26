@@ -1,4 +1,80 @@
-![image](https://github.com/user-attachments/assets/2b373e35-6758-44c0-b643-1862026c433b)<p> 
+The application can be extended via **HOOKS** which are made available by the simulation engine when certain events occur
+* Available hooks are documented here: https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-Hooks
+
+Plugins can subscribe to these hooks by calling the following methods in `src/plugin_manager.py` :
+
+### `register_hook`, `subscribe_to_hook`, `trigger_hook`
+<details>
+<summary>Show full methods</summary>
+
+```python
+
+def register_hook(self, hook_name: str) -> None:
+        """
+        Register a new hook that plugins can subscribe to.
+        """
+        if hook_name not in self.hooks:
+            self.hooks[hook_name] = []
+            self.logger.debug(f"Registered hook: {hook_name}")
+
+```
+
+-----------------
+
+```python
+
+def subscribe_to_hook(self, hook_name: str, plugin_name: str, callback: Callable) -> bool:
+        """
+        Subscribe a plugin's callback to a specific hook.
+        """
+        if hook_name not in self.hooks:
+            self.logger.warning(f"Plugin {plugin_name} tried to subscribe to non-existent hook: {hook_name}")
+            return False
+        
+        self.hooks[hook_name].append({
+            "plugin": plugin_name,
+            "callback": callback
+        })
+        self.logger.debug(f"Plugin {plugin_name} subscribed to hook: {hook_name}")
+        return True
+
+```
+
+--------------------
+
+```python
+
+def trigger_hook(self, hook_name, **kwargs):
+        """
+        Trigger a hook, calling all subscribed plugin callbacks.
+        """
+        if hook_name not in self.hooks:
+            self.logger.warning(f"Attempted to trigger non-existent hook: {hook_name}")
+            return []
+        
+        results = []
+        for subscriber in self.hooks[hook_name]:
+            plugin_name = subscriber["plugin"]
+            # Only trigger hooks for enabled plugins
+            if plugin_name.lower() not in self.enabled_plugins:
+                continue
+                
+            try:
+                callback = subscriber["callback"]
+                result = callback(**kwargs)
+                results.append(result)
+            except Exception as e:
+                self.logger.error(f"Error in plugin {plugin_name} for hook {hook_name}: {str(e)}", exc_info=True)
+        
+        return results
+
+```
+
+
+</details>
+
+--------------------------
+
 ### A Quick Guide to Creating a Plugin
 This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager`.
 
