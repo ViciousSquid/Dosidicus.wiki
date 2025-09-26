@@ -5,7 +5,7 @@ _Created by Rufus Pearce (ViciousSquid)_
 
 ![image](https://github.com/user-attachments/assets/dda81667-45bb-4541-b186-355527754c2c)
 
-Download: https://github.com/ViciousSquid/Dosidicus/releases
+Download link for Windows and Linux: https://github.com/ViciousSquid/Dosidicus/releases
 
 -----------------------------------
 
