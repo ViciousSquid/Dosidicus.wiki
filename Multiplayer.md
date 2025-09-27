@@ -9,6 +9,7 @@ When Multiplayer is enabled:
 
 * Squids can leave their tanks via an edge and may appear in other tanks where they may attempt to steal decorations and bring them back as trophies
 
+
 ```
 
 As of 27/09/2025 this is working but buggy and experimental
