@@ -78,7 +78,7 @@ def trigger_hook(self, hook_name, **kwargs):
 ### A Quick Guide to Creating a Plugin
 This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager`.
 
-* Step 1: Create the Plugin Folder Structure
+### Step 1: Create the Plugin Folder Structure
 First, create a new folder for your plugin inside the plugins/ directory. The name of this folder will be your plugin's unique identifier (its key), so choose a simple, lowercase name.
 
 ```
@@ -184,7 +184,7 @@ def initialize(plugin_manager_instance):
         # This makes the manager aware of the plugin and its instance
         plugin_manager_instance.plugins[plugin_key] = {
             'instance': plugin_instance,
-            'is_enabled_by_default': False # Ensures manual enabling
+            'is_enabled_by_default': False # ALWAYS FALSE NEVER CHANGE THIS
         }
 
         print(f"[{plugin_key}] Plugin initialized successfully.")
