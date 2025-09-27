@@ -14,6 +14,6 @@ When Multiplayer is enabled:
 
 As of 27/09/2025 this is working but buggy and experimental
 
-Code contributions are most welcome
+Code changes/improvements are most welcome
 
 ```
