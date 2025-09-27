@@ -3,6 +3,8 @@ Basic Multiplayer functionality has been implemented as a plugin (`plugins/multi
 https://github.com/ViciousSquid/Dosidicus/tree/2.4.3_stable-(milestone-1)/plugins/multiplayer
 
 
+
+
 When Multiplayer is enabled:
 
 * the client will search for and automatically connect to other running networked clients on LAN
