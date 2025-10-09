@@ -1,5 +1,5 @@
 # Dosidicus electronicae Wiki
-a digital pet with a dynamic neural network that learns and evolves.
+a digital pet squid with a dynamic neural network that learns and evolves.
 
 _Created by Rufus Pearce (ViciousSquid)_
 
