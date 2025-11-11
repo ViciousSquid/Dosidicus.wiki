@@ -13,8 +13,8 @@ When Multiplayer is enabled:
 
 * Squids will automatically return home after a random duration (between 1 and 5 minutes)
 
-* Supports UDP (default) or TCP/IP
+* Supports UDP (default) or TCP/IP (untested)
 
 * 'Dashboard' is included to see connected clients
 
-* Experimental work in progress
+* Experimental work in progress, please report issues
