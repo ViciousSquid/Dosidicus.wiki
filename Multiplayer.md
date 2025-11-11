@@ -1,7 +1,7 @@
-**Basic Multiplayer functionality** has been implemented as a plugin (`plugins/multiplayer` ) and can be enabled via the Plugin manager
+**Basic Multiplayer functionality** has been implemented as a plugin (`plugins/multiplayer`) enabled via the Plugin manager
 
 
-source: https://github.com/ViciousSquid/Dosidicus/tree/2.4.4_stable/plugins/multiplayer
+_source code: https://github.com/ViciousSquid/Dosidicus/tree/2.4.4_stable/plugins/multiplayer_
 
 
 
@@ -13,7 +13,7 @@ When Multiplayer is enabled:
 
 * Squids will automatically return home after a random duration (between 1 and 5 minutes)
 
-* Supports UDP(default) or TCP/IP via toggle
+* Supports UDP (default) or TCP/IP
 
 * 'Dashboard' is included to see connected clients
 
