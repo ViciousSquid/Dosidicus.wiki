@@ -1,4 +1,5 @@
-The config.ini file allows for the fine-tuning of various game mechanics without needing to alter the source code. It is structured into sections, each controlling a different aspect of the application's behavior. 
+The [config.ini](https://github.com/ViciousSquid/Dosidicus/blob/2.4.4_stable/config.ini) file allows for the fine-tuning of various game mechanics without needing to alter the source code. It is structured into sections, each controlling a different aspect of the application's behavior. 
+
 <h4>[Debug]</h4> 
 <li><code>multiplayer_debug</code>: Show debug messages when multiplayer is enabled (Defaults to False) [Developer feature]
 
