@@ -4,6 +4,7 @@
 source: https://github.com/ViciousSquid/Dosidicus/tree/2.4.4_stable/plugins/multiplayer
 
 
+<img width="540" height="660" alt="image" src="https://github.com/user-attachments/assets/84009e98-3b9c-42da-a4cd-64df88a5f188" />
 
 
 When Multiplayer is enabled:
