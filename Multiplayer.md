@@ -3,14 +3,15 @@
 
 source: https://github.com/ViciousSquid/Dosidicus/tree/2.4.4_stable/plugins/multiplayer
 
-![image](https://github.com/user-attachments/assets/84009e98-3b9c-42da-a4cd-64df88a5f188)
 
 
 When Multiplayer is enabled:
 
 * the client will search for and automatically connect to other running networked clients on LAN
 
-* #### Squids can leave their tanks via an edge and appear in other tanks where they may attempt to steal decorations and bring them back as trophies
+* Squids can **leave their tanks** via an edge and appear in **other tanks** where they may attempt to steal decorations and bring them back as trophies
+
+* Squids will automatically return home after a random duration (between 1 and 5 minutes)
 
 * Supports UDP(default) or TCP/IP via toggle
 
