@@ -2,7 +2,7 @@
 13 Nov 2025
 
 * Improved plugin manager
-* ADDED: Very early version of new 'teacher' plugin
+
 
 -------------------
 
