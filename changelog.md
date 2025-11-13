@@ -1,3 +1,11 @@
+### version 2.4.5_dev
+13 Nov 2025
+
+* Improved plugin manager
+* ADDED: Very early version of new 'teacher' plugin
+
+-------------------
+
 ### version 2.4.4
 11 Nov 2025
 
