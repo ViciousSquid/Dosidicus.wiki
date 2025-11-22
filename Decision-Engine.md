@@ -2,4 +2,4 @@
 
 The final decision (and how it was reached) is shown on the [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab) of the brain window
 
-Click [HERE](https://github.com/ViciousSquid/Dosidicus/blob/main/src/decision_engine.py) to view the full contents of decision_engine.py 
+Click [HERE](hhttps://github.com/ViciousSquid/Dosidicus/blob/2.4.5.0/src/decision_engine.py) to view the full contents of decision_engine.py 
