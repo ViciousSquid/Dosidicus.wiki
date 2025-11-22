@@ -4,11 +4,11 @@
 * Improved plugin manager
 * Massively overhauled and improved neurogenesis
 * Track statistics such as squid age, distance travelled, total foods eaten, etc
-* Improved loading/saving of games whilst retaining backward compatibility
+* Improved load/save mechanism (backward compatible with v2.3 saves and earlier)
 * Redesigned Brain Tool learning tab
 * Global counters now respect game speed
 * Arcade-style scoring
-* UI animations
+* Animations throughout the UI
 
 
 -------------------
