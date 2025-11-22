@@ -11,7 +11,7 @@ When Multiplayer is enabled:
 
 * Squids can **leave their tanks** via an edge and appear in **other tanks** where they may attempt to steal decorations and bring them back as trophies
 
-* Squids will automatically return home after a random duration (between 1 and 5 minutes)
+* Squids will automatically return home after a random duration (between 2 and 5 minutes)
 
 * Supports UDP (default) or TCP/IP (untested)
 
