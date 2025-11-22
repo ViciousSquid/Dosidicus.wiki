@@ -19,7 +19,7 @@
 * Code cleanup and stability improvements
 * WIP: Track statistics such as squid age, distance travelled, total foods eaten, etc
 * ADDED: Small chance of squid creating an ink cloud when startled
-* ADDED: Experimental [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) plugin
+* ADDED: Experimental [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin
 
 -------------------
 
