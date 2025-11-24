@@ -15,7 +15,11 @@ _Created by Rufus Pearce (ViciousSquid)_ |  [Changelog](https://github.com/Vicio
 
 -----------------------------------
 
- ### `string` Game engine:
+ ### `string` simulation engine:
+
+
+
+- [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)
 - [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
