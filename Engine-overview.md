@@ -7,5 +7,5 @@ Concept: ***everything*** is a string and if it isn't it can be json serialised 
 
 
 * Engine updates (ticks) once per second (1FPS)
-* All data including learned experiences and full brain state are represented as text
-* Save files/Packaged data using regular ZIP archives
+* **All data** including learned experiences and full brain state are represented, manipulated and saved as text
+* Save files/Packaged data as pure using regular ZIP archives
