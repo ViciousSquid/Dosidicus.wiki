@@ -6,7 +6,7 @@
 
 #### Concept: ***everything*** is a `string` (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
-Simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn
+**A single layer perceptron network simulator** for **Dosidicus** - a digital pet squid with a neural network that can learn
 
 >  💽 💽 [Download Dosidicus 2.4.5.1 for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
 
