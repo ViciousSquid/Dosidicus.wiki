@@ -1,3 +1,6 @@
+### Hooks
+
+
 The application can be extended via **HOOKS** which are made available by the simulation engine when certain events occur
 * Available hooks are documented here: https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-Hooks
 
@@ -77,6 +80,18 @@ def trigger_hook(self, hook_name, **kwargs):
 
 ### A Quick Guide to Creating a Plugin
 This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager`.
+
+```
+The plugin manager expects:
+* A folder in plugins/ directory (e.g., plugins/pluginname/)
+* A main.py file inside that folder
+* Module-level constants: PLUGIN_NAME, PLUGIN_VERSION, PLUGIN_AUTHOR, PLUGIN_DESCRIPTION, PLUGIN_REQUIRES
+* An initialize(plugin_manager) function that:
+
+1. Creates the plugin instance
+1. Registers it with the plugin manager via plugin_manager.plugins[name] = {..., 'instance': instance}
+1. Returns `True` on success
+```
 
 ### Step 1: Create the Plugin Folder Structure
 First, create a new folder for your plugin inside the plugins/ directory. The name of this folder will be your plugin's unique identifier (its key), so choose a simple, lowercase name.
