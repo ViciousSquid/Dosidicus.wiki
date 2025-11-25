@@ -1,4 +1,4 @@
-## `S`imulated `T`amagotchi `R`eactions via `I`ntelligent `N`eurogenesis `(STRINg)`
+## `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
 
 ### simulation engine overview:
 
