@@ -6,7 +6,7 @@
 
 ### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
-Simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn stuff!
+`STRINg` simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn stuff!
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
 * Simulates basic physiological needs, memories, personality, and environmental context. 
 * Experience buffer records and encodes experiences into neurons
