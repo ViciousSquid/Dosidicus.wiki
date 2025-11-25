@@ -15,7 +15,7 @@ _Created by Rufus Pearce (ViciousSquid)_ |  [Changelog](https://github.com/Vicio
 
 -----------------------------------
 
- ### `string` simulation engine:
+ ### `STRINg` simulation engine:
 
 
 
