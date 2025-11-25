@@ -12,4 +12,4 @@ This currently serves no purpose but in future it will be used for any/all/none 
 * Encoding personality traits/behaviours
 * Use as node name in multiplayer
 * seed to always generate the exact same squid
-* Verification (used as a signature or checksum)
+* Verification (used as a literal signature or checksum)
