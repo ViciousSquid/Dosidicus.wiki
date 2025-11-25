@@ -2,14 +2,14 @@
 
 ### simulation engine overview:
 
-<img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/9c34a46c-2804-4944-af5e-f8cafba4125e" />
+<img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/8e9ef8fe-7911-42c0-a21a-ea3f98c23eca" />
 
 #### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
 Simulates a single layer perceptron network for **Dosidicus** -a digital pet squid with a neural network that can learn stuff!
 * Updates (ticks) once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
-* Simple and **single threaded** - get it? ;-)
+* Efficient and **multi threaded** - get it? ;-)
 * Probably not the best way to do this! 😃
 * Work in progress
 
