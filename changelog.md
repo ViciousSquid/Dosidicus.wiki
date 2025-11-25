@@ -2,6 +2,7 @@
 25 Nov 2025
 
 * All new [STRINg simulation engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) with threading
+* Neurogenesis and hebbian calculations now in own thread so UI remains responsive
 * **New**: Improved [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin!!
 * **New**: Achievements (25 currently to collect)
 * **New**: Full interactive tutorial when starting a new game
