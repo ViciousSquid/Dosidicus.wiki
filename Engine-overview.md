@@ -1,6 +1,6 @@
 ## codename: 'string' -- simulation engine overview:
 
-<img width="580" height="357" alt="image" src="https://github.com/user-attachments/assets/47577c73-7165-47da-934e-56f1c45819fb" />
+<img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/9c34a46c-2804-4944-af5e-f8cafba4125e" />
 
 Concept: ***everything*** is a string and if it isn't it can be serialised into a string ;-)
 
