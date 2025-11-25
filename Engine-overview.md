@@ -4,12 +4,14 @@
 
 <img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/8e9ef8fe-7911-42c0-a21a-ea3f98c23eca" />
 
-#### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
+### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
 Simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn stuff!
-* Updates (ticks) once per second (1FPS)
+* The network can grow via **neurogenesis** and self-train via **Hebbian learning**
+* Simulates basic physiological needs, memories, personality, and environmental context. 
+* Experience buffer records and encodes experiences into neurons
+* Updates (ticks) happen once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
-* Network can grow via neurogenesis and self-train via Hebbian learning
 * Efficient and **multi threaded** - get it? ;-)
 * Probably not the best way to do this! 😃
 * Work in progress
