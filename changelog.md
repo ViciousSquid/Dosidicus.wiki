@@ -2,6 +2,7 @@
 25 Nov 2025
 
 * New: Full interactive tutorial!
+* Every squid is born with a `uuid` that stays with him his entire life
 * Added 'Neuron Laboratory' via the View menu or by double clicking any neuron
 
 <img width="452" height="512" alt="image" src="https://github.com/user-attachments/assets/d0d1b971-902b-4c07-9c20-6fde2f0d669a" />
