@@ -8,7 +8,7 @@
 
 Simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn!
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
-* Simulates basic physiological needs, memories, personality, and environmental context. 
+* Simulates basic physiological needs, Long/Short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes experiences into neurons
 * Updates (ticks) happen once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
