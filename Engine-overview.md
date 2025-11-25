@@ -5,8 +5,8 @@
 
 Concept: ***everything*** is a string and if it isn't it can be serialised into a string ;-)
 
-
-* Engine updates (ticks) once per second (1FPS)
+* Simulates and serialises a single layer perceptron network
+* Updates (ticks) once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
 * Simple and **single threaded** - get it? ;-)
 * Work in progress
