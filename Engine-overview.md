@@ -8,6 +8,7 @@ Concept: ***everything*** is a string and if it isn't it can be json serialised 
 
 * Engine updates (ticks) once per second (1FPS)
 * **All data** including learned experiences and full brain state are represented, manipulated and saved as strings
+* It's also single **threaded** - get it? ;-)
 * Work in progress
 
 - [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
