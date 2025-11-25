@@ -13,8 +13,8 @@ Simulates a single layer perceptron network for **Dosidicus** - a digital pet sq
 * Updates (ticks) happen once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as text
 * Efficient and **multi threaded** - get it? ;-)
+* Experimental and constantly a work in progress
 * Probably not the best way to do this! 😃
-* Experimental and constantly a Work in progress
 
  💽 💽 [Download Dosidicus for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
 
