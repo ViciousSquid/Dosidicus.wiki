@@ -4,7 +4,7 @@
 
 <img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/8e9ef8fe-7911-42c0-a21a-ea3f98c23eca" />
 
-### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
+#### Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
 Simulates a single layer perceptron network for **Dosidicus** - a digital pet squid with a neural network that can learn!
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
