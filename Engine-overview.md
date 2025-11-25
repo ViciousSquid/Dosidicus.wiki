@@ -14,8 +14,8 @@
 * Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes learned experiences into neurons
 * Updates (main thread ticks) once per 1000ms (**1 FPS**)
-* (Questionably) efficient (decision_engine is 15KB) and **threaded** - _get it? ;-)_
-* Experimental and constantly a work in progress
+* (Questionably) efficient (_decision_engine is 15KB_) and **threaded** - _get it? ;-)_
+* Experimental and a constant work in progress
 * Probably not the best way to do this! 😃
 
 #### Components:
