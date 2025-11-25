@@ -1,7 +1,7 @@
 # Dosidicus electronicae Wiki
 Digital pet squid with a simple dynamic neural network that learns and evolves.
 
-_Created by Rufus Pearce (ViciousSquid)_ |  [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download](https://github.com/ViciousSquid/Dosidicus/releases)
+_Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download](https://github.com/ViciousSquid/Dosidicus/releases)
 
 <img width="545" height="371" alt="image" src="https://github.com/user-attachments/assets/b1bdf76f-5a07-437d-99d6-8f62e1b8ad1e" />
 
