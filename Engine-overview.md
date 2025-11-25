@@ -1,7 +1,9 @@
 
-<img width="192" height="193" alt="image" src="https://github.com/user-attachments/assets/ab538d8f-1d34-4252-b85b-7390295e5a4d" />
+<img width="96" height="96" alt="image" src="https://github.com/user-attachments/assets/ab538d8f-1d34-4252-b85b-7390295e5a4d" />
 
 ## codename: 'string' -- simulation engine overview:
+
+<img width="726" height="344" alt="image" src="https://github.com/user-attachments/assets/ebfc5347-ef38-443b-9092-9c48a8b530bc" />
 
 Concept: ***everything*** is a string and if it isn't it can be serialised into a string ;-)
 
