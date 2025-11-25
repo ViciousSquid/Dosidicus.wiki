@@ -13,6 +13,10 @@
 * Probably not the best way to do this! 😃
 * Work in progress
 
+ 💽 💽 [Download Dosidicus for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
+
+#### Components:
+
 - [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
