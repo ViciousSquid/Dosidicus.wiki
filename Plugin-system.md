@@ -108,7 +108,7 @@ Dosidicus/
 ```
 
 ### Step 2: Define Plugin Metadata
-Inside your main.py file, you must define the metadata that the PluginManager uses to identify and load your plugin.
+You must define Module-level constants that the PluginManager uses to identify and load your plugin.
 
 * `PLUGIN_NAME`: (Required) The display name of your plugin.
 
@@ -210,4 +210,4 @@ def initialize(plugin_manager_instance):
         return False # Return False on failure
 ```
 
-With these four steps, you have a complete, well-structured plugin that the system can discover, load, and run. The user can then enable and disable it manually through the application's plugin management UI.
+With these steps, you have a complete, well-structured plugin that the system can discover, load, and run. The user can then enable and disable it manually through the application's plugin management UI.
