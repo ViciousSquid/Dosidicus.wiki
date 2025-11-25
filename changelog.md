@@ -3,6 +3,7 @@
 
 * All new [STRINg simulation engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) with threading
 * **New**: Improved [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin!!
+* **New**: Achievements (25 currently to collect)
 * **New**: Full interactive tutorial when starting a new game
 * Every squid is born with a `uuid` that stays with him his entire life
 * Added `Neuron Laboratory` via the View menu or by double clicking any neuron
