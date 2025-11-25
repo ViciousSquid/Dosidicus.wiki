@@ -1,4 +1,6 @@
-## codename: 'string' -- simulation engine overview:
+## `S`imulated `T`amagotchi `R`eactions via `I`ntelligent `N`eurogenesis `(STRINg)`
+
+### simulation engine overview:
 
 <img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/9c34a46c-2804-4944-af5e-f8cafba4125e" />
 
