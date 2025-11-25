@@ -14,7 +14,7 @@ Simulates a single layer perceptron network for **Dosidicus** - a digital pet sq
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as text
 * Efficient and **multi threaded** - get it? ;-)
 * Probably not the best way to do this! 😃
-* Work in progress
+* Experimental and constabtly a Work in progress
 
  💽 💽 [Download Dosidicus for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
 
