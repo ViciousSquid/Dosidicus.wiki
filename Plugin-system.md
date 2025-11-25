@@ -80,7 +80,7 @@ def trigger_hook(self, hook_name, **kwargs):
 
 ### A Quick Guide to Creating a Plugin
 
-#### A really good starting place would be to [look how the achievements plugin is integrated](https://github.com/ViciousSquid/Dosidicus/tree/2.4.5.1_latest_release/plugins/achievements) and then refer back to this guide
+#### A really good starting place would be to [look how the achievements plugin is integrated](https://github.com/ViciousSquid/Dosidicus/blob/2.4.5.1_latest_release/plugins/achievements/main.py) and then refer back to this guide
 
 This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager`.
 
