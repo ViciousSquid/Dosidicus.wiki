@@ -11,7 +11,7 @@ Simulates a single layer perceptron network for **Dosidicus** - a digital pet sq
 >  💽 💽 [Download Dosidicus for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
 
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
-* Simulates basic physiological needs, Long/Short term memories, personality, soothing/defensive mechanisms 
+* Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes experiences into neurons
 * Updates (ticks) happen once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as text
