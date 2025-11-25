@@ -3,7 +3,7 @@ a digital pet squid with a dynamic neural network that learns and evolves.
 
 _Created by Rufus Pearce (ViciousSquid)_ |  [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download](https://github.com/ViciousSquid/Dosidicus/releases)
 
-![image](https://github.com/user-attachments/assets/dda81667-45bb-4541-b186-355527754c2c)
+<img width="545" height="371" alt="image" src="https://github.com/user-attachments/assets/b1bdf76f-5a07-437d-99d6-8f62e1b8ad1e" />
 
 -----------------------------------
 
