@@ -10,6 +10,7 @@ Concept: ***everything*** is a string and if it isn't it can be serialised into 
 * Updates (ticks) once per second (1FPS)
 * ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
 * Simple and **single threaded** - get it? ;-)
+* Probably not the best way to do this! 😃
 * Work in progress
 
 - [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
