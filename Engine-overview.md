@@ -2,7 +2,7 @@
 
 ### simulation engine overview:
 
-<img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/8e9ef8fe-7911-42c0-a21a-ea3f98c23eca" />
+<img width="765" height="357" alt="image" src="https://github.com/user-attachments/assets/d26d726b-cd76-482d-989f-37665783bc10" />
 
 #### Concept: ***everything*** is a `string` (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
