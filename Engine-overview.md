@@ -4,7 +4,7 @@
 
 <img width="577" height="357" alt="image" src="https://github.com/user-attachments/assets/9c34a46c-2804-4944-af5e-f8cafba4125e" />
 
-Concept: ***everything*** is a string and if it isn't it can be serialised into a string ;-)
+Concept: ***everything*** is a string (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
 
 * Simulates and serialises a single layer perceptron network
 * Updates (ticks) once per second (1FPS)
