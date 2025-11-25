@@ -11,7 +11,7 @@ Simulates a single layer perceptron network for **Dosidicus** - a digital pet sq
 * Simulates basic physiological needs, Long/Short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes experiences into neurons
 * Updates (ticks) happen once per second (1FPS)
-* ***All data*** including learned experiences and full brain state are represented, manipulated and saved as strings
+* ***All data*** including learned experiences and full brain state are represented, manipulated and saved as plain text (json and txt)
 * Efficient and **multi threaded** - get it? ;-)
 * Probably not the best way to do this! 😃
 * Work in progress
