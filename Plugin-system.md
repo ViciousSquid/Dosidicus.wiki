@@ -113,7 +113,7 @@ Dosidicus/
 ### Step 2: Define Plugin Metadata
 You must define Module-level constants that the PluginManager uses to identify and load your plugin.
 
-* `PLUGIN_NAME`: (Required) The display name of your plugin.
+* `PLUGIN_NAME`: (Required) The display name of your plugin.    ### **MUST **BE LOWERCASE!
 
 * `PLUGIN_DESCRIPTION`: A brief description of what your plugin does.
 
@@ -124,8 +124,8 @@ You must define Module-level constants that the PluginManager uses to identify a
 ```python
 # plugins/my_new_plugin/main.py
 
-# --- Plugin Metadata ---
-PLUGIN_NAME = "My New Plugin"
+# --- Plugin Metadata --- # PLUGIN_NAME must be lowercase
+PLUGIN_NAME = "my new plugin"
 PLUGIN_DESCRIPTION = "A simple plugin that demonstrates the basics."
 PLUGIN_AUTHOR = "Seymour Butts"
 PLUGIN_VERSION = "1.0"
