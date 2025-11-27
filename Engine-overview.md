@@ -2,9 +2,9 @@
 
 ### simulation engine overview:
 
-<img width="765" height="357" alt="image" src="https://github.com/user-attachments/assets/d26d726b-cd76-482d-989f-37665783bc10" />
+<img width="760" height="357" alt="image" src="https://github.com/user-attachments/assets/81710633-c4c0-447a-8797-4dac00f08216" />
 
-#### Concept: ***everything*** is a `string` (_a sequence of characters_) and if it isn't it can be serialised into a string ;-)
+
 
 **A single layer perceptron network simulator** for **Dosidicus** - a digital pet squid with a neural network that can learn
 
