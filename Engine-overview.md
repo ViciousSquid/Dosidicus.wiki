@@ -2,9 +2,7 @@
 
 ### simulation engine overview:
 
-<img width="760" height="357" alt="image" src="https://github.com/user-attachments/assets/81710633-c4c0-447a-8797-4dac00f08216" />
-
-
+<img width="760" height="357" alt="image" src="https://github.com/user-attachments/assets/00791470-c5aa-41f1-9058-e042decfce4a" />
 
 **A single layer perceptron network simulator** for **Dosidicus** - a digital pet squid with a neural network that can learn
 
