@@ -42,5 +42,5 @@
 On load the reverse happens; afterwards sync_state_from_squid() is called so the squid remains the single source of truth for core stats.
 
 #### Plugin hooks:
-Any time a Squid property changes (via its setters) it fires [tamagotchi_logic](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py).plugin_manager.trigger_hook("on_hunger_change", …)
+Any time a Squid property changes (via its setters) it fires tamagotchi_logic.plugin_manager.trigger_hook("on_hunger_change", …)
 so plugins (achievements, multiplayer, etc.) can react.
