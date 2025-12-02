@@ -15,8 +15,8 @@
 
 
 #### Key internal objects
-* `self.squid` – the pet instance (`squid.py`)
-* `self.brain_window` – the debug UI (`brain_tool.py`)
+* `self.squid` – the pet instance ([squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py))
+* `self.brain_window` – the debug UI ([brain_tool.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_tool.py))
 * `self.food_items` / `poop_items` / `rock_items` – lists of QGraphicsItems
 * `self.neurogenesis_triggers` – counters that tell the brain when to grow new neurons
 * `self.plugin_manager` – loads & runs plugins (multiplayer, achievements, …)
@@ -42,5 +42,5 @@
 On load the reverse happens; afterwards sync_state_from_squid() is called so the squid remains the single source of truth for core stats.
 
 #### Plugin hooks:
-Any time a Squid property changes (via its setters) it fires tamagotchi_logic.plugin_manager.trigger_hook("on_hunger_change", …)
+Any time a Squid property changes (via its setters) it fires [tamagotchi_logic](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py).plugin_manager.trigger_hook("on_hunger_change", …)
 so plugins (achievements, multiplayer, etc.) can react.
