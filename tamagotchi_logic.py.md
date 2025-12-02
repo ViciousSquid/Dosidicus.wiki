@@ -20,3 +20,27 @@
 * `self.food_items` / `poop_items` / `rock_items` – lists of QGraphicsItems
 * `self.neurogenesis_triggers` – counters that tell the brain when to grow new neurons
 * `self.plugin_manager` – loads & runs plugins (multiplayer, achievements, …)
+
+
+----------------------------------
+
+* TamagotchiLogic.__init__() constructs the Squid and keeps a reference.
+* Squid receives a back-reference (self.tamagotchi_logic) so it can:
+1. – ask for nearby decorations / food
+2. – tell the logic when it threw a rock (for RL reward)
+3. – trigger plugin hooks
+
+#### Data flow every frame:
+* TamagotchiLogic.update_simulation()
+* → calls squid.move_squid()
+* → copies squid.hunger / happiness / anxiety … into a dict
+* → sends dict to brain_window.update_brain() (neural network)
+* Neural network learns, may create new neurons, returns updated weights.
+* TamagotchiLogic reads those weights and/or calls squid.make_decision() which uses them.
+* Save / load
+* TamagotchiLogic.save_game() asks squid.save_state() for the pet slice, then bundles it with brain data, memories, decorations, achievements.
+On load the reverse happens; afterwards sync_state_from_squid() is called so the squid remains the single source of truth for core stats.
+
+#### Plugin hooks:
+Any time a Squid property changes (via its setters) it fires tamagotchi_logic.plugin_manager.trigger_hook("on_hunger_change", …)
+so plugins (achievements, multiplayer, etc.) can react.
