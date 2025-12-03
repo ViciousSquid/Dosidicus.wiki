@@ -1,9 +1,11 @@
 ### version 2.5.0.0
 3 Dec 2025
 
+* Optimised: Smaller, faster and consumes less resources
+* New and improved Task Manager
+* Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
 * Fixed a bug where the brain state was not being restored properly from save game
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
-* New: Task Manager
 * Released binaries now use UPX compression (12% size reduction)
 
 -------------------
