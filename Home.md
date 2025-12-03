@@ -7,14 +7,6 @@ _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](htt
 
 -----------------------------------
 
- ### Neural Network architecture:
-- [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network)
-- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)
-- [Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)
-- [Vision system](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)
-
------------------------------------
-
  ### `STRINg` simulation engine:
 
 
