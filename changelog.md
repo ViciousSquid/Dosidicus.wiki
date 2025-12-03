@@ -1,8 +1,9 @@
 ### version 2.5.0.0
-15 Nov 2025
+3 Dec 2025
 
 * Fixed a bug where the brain state was not being restored properly from save game
-* Code refactoring and removal of some legacy code (pre 2.4.3)
+* Code refactoring and removal of legacy cruft (pre version 2.4.X)
+* 
 * Released binaries now use UPX compression (12% size reduction)
 
 -------------------
