@@ -3,7 +3,7 @@
 
 * Fixed a bug where the brain state was not being restored properly from save game
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
-* 
+* New: Task Manager
 * Released binaries now use UPX compression (12% size reduction)
 
 -------------------
