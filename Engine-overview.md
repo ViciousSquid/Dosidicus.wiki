@@ -6,7 +6,7 @@
 
 **A single layer perceptron network simulator** for **Dosidicus** - a digital pet squid with a neural network that can learn
 
->  💽 💽 [Download Dosidicus 2.4.5.1 for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.4.5.1)
+>  💽 💽 [Download Dosidicus 2.5.0.0 for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.5.0.0)
 
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
 * Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
