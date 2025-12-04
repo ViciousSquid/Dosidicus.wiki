@@ -1,4 +1,4 @@
-#### The `tools/save_viewer.py` tool allows for convenient examination of saved squids. 
+#### The `tools/save_viewer.py` tool allows for convenient examination of [saved squids](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format). 
 
 Multiple instances can be used for fast side-by-side squid comparisons
 
