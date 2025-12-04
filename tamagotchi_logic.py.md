@@ -7,7 +7,7 @@
 * Runs every-frame update (movement, collisions, timers, cooldowns).
 * Handles user actions: feed, clean, medicine, speed changes, window resize.
 * Coordinates save / load of the entire game state (squid, memories, decorations, brain).
-* Hosts the plugin system (achievements, multiplayer, etc.) and fires hooks.
+* Hosts the [plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system) system (achievements, multiplayer, etc.) and fires hooks.
 * Owns statistics & scoring (distance swam, food eaten, startles, ink clouds…).
 * Bridges pet ← → brain:
 1. – copies squid stats into the neural network so the network mirrors the pet.
