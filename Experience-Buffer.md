@@ -1,18 +1,18 @@
 
-The Experience Buffer is a core component in the system's learning and neurogenesis (neuron creation) module that functions as a memory for recent, significant events. It maintains a time-ordered log of the organism's context and uses this data to identify recurring patterns, which helps the system decide when and how to create new, functionally specialized neurons.
+The Experience Buffer is a core component in the system's learning and [neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) (neuron creation) module that functions as a memory for recent, significant events. It maintains a time-ordered log of the squid's context and uses this data to identify recurring patterns, which helps the system decide when and how to create new, functionally specialized neurons.
 
 #### How the Experience Buffer Works
-The experience buffer is technically implemented as the ExperienceBuffer class, which operates in two main ways: maintaining a rolling log and tracking pattern recurrence.
+The experience buffer is technically implemented as the `ExperienceBuffer` class, which operates in two main ways: maintaining a rolling log and tracking pattern recurrence.
 
 1. Rolling Log (deque): The buffer uses a deque (double-ended queue) to store a fixed, limited number of recent experiences (default maximum is 50 experiences). When a new experience is added, the oldest one is automatically discarded, ensuring the buffer only contains the latest, most relevant context.
 
-2. Pattern Tracking: When an experience is added, it is processed to generate three levels of pattern signatures, which are counted to track how often similar events occur:
+2. Pattern Tracking: When an experience is added, it is processed to generate three levels of **pattern signatures**, which are counted to track how often similar events occur:
 
-*  Specific Pattern: The most detailed signature, identifying a precise combination of trigger, outcome, and primary motivational neuron state.
+*  **Specific Pattern**: The most detailed signature, identifying a precise combination of `trigger`, `outcome`, and primary motivational neuron state.
 
-*  Parent Pattern: A broader pattern used for hierarchical grouping.
+*  **Parent Pattern**: A broader pattern used for hierarchical grouping.
 
-*  Core Pattern: A minimal pattern used for "fuzzy matching" or identifying basic event categories.
+*  **Core Pattern**: A minimal pattern used for "fuzzy matching" or identifying basic event categories.
 
 The system analyses these counts to determine if a situation is a novel event or a recurring pattern, which heavily influences whether a new neuron is created, or if an existing neuron is strengthened.
 
