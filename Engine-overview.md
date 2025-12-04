@@ -10,7 +10,7 @@
 
 * The network can grow via **neurogenesis** and self-train via **Hebbian learning**
 * Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
-* Experience buffer records and encodes learned experiences into neurons
+* Experience buffer records and encodes learned experiences
 * Updates (main thread ticks) once per 1000ms (**1 FPS**)
 * (Questionably) efficient (_decision_engine is 15KB_) and **threaded** - _get it? ;-)_
 * Experimental and a constant work in progress
