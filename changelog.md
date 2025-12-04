@@ -2,11 +2,10 @@
 3 Dec 2025
 
 * Optimised: Smaller, faster and consumes less resources
-* New and improved Task Manager
 * Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
-* Fixed a bug where the brain state was not being restored properly from save game
+* Fixed a bug where the brain state was not being restored properly from save
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
-* Released binaries now use UPX compression (12% size reduction)
+* Release binary now use UPX compression (12% size reduction)
 
 -------------------
 
