@@ -16,6 +16,10 @@ The experience buffer is technically implemented as the `ExperienceBuffer` class
 
 The system analyses these counts to determine if a situation is a novel event or a recurring pattern, which heavily influences whether a new neuron is created, or if an existing neuron is strengthened.
 
+
+<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
+
+
 ----------------
 
 #### Example Experiences (ExperienceContext)
