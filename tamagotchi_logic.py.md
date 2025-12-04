@@ -1,8 +1,8 @@
-`TamagotchiLogic.py` is a god-object serving as the central game logic controller. Its primary purpose is to manage the core simulation loop, handle the squid's behaviour and needs, facilitate interactions with the environment, and integrate various game systems, including the neural network, memory, and save/load functionalities.
+`TamagotchiLogic.py` is a **god-object** serving as the central game logic controller. Its primary purpose is to manage the core simulation loop, handle the squid's behaviour and needs, facilitate interactions with the environment, and integrate various game systems, including the neural network, memory, and save/load functionalities.
 
 
 #### Responsibilities
-* Owns the live pet simulation loop (hunger, happiness, sickness, sleep, etc.).
+* Owns the live pet simulation loop (`hunger`, `happiness`, `sickness`, `sleep`, etc.).
 * Spawns and manages world objects: food, poop, decorations, rocks.
 * Runs every-frame update (movement, collisions, timers, cooldowns).
 * Handles user actions: feed, clean, medicine, speed changes, window resize.
