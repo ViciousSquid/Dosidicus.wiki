@@ -1,3 +1,5 @@
+Achievements are implemented via the [achievements plugin](https://github.com/ViciousSquid/Dosidicus/tree/2.5.0.0_latest_release/plugins/achievements) (Enabled by default)
+
 
 # Achievements List
 
