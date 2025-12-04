@@ -1,7 +1,7 @@
 ### version 2.5.0.0
 3 Dec 2025
 
-* Optimised: Smaller, faster and consumes less resources
+* New [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/save_viewer.py)
 * Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
 * Fixed a bug where the brain state was not being restored properly from save
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
@@ -12,8 +12,7 @@
 ### version 2.4.5.1
 25 Nov 2025
 
-* All new [STRINg simulation engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) with threading
-* Neurogenesis and hebbian calculations now in own thread so UI remains responsive
+* [Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) update - Neurogenesis and hebbian calculations now in own thread so UI remains responsive
 * **New**: Improved [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin!!
 * **New**: [Achievements](https://github.com/ViciousSquid/Dosidicus/wiki/Achievements) (50 to collect)
 * **New**: Full interactive tutorial when starting a new game
