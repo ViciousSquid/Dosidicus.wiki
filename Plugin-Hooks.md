@@ -1,4 +1,4 @@
-The following hooks are available for plugins to subscribe to:
+The following hooks are available for [plugins](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system) to subscribe to:
 
   ### Lifecycle hooks
 `on_startup`
