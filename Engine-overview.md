@@ -10,7 +10,7 @@ A unique, single-layer, fully-connected network architecture that dynamically gr
 * Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes learned experiences
 * Updates (main thread ticks) once per 1000ms (**1 FPS**)
-* (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **threaded** - _get it? ;-)_
+* (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
 * Experimental and a constant work in progress
 * Probably not the best way to do this! 😃
 
