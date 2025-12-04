@@ -20,7 +20,7 @@ _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](htt
 - [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
 - [Personalities](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md)
 - [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
-- [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md)
+- [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md) | [memory_manager.py](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py)
 - [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
 -----------------------------------
