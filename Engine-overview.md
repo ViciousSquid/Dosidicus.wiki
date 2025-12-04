@@ -6,11 +6,11 @@
 
 A unique, single-layer, fully-connected network architecture that dynamically grows through a process of neurogenesis.
 
-* The network can grow via **neurogenesis** and self-train via **Hebbian learning**
+* The network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
 * Simulates basic physiological needs, long/short term memories, personality, soothing/defensive mechanisms 
 * Experience buffer records and encodes learned experiences
 * Updates (main thread ticks) once per 1000ms (**1 FPS**)
-* (Questionably) efficient (_decision_engine is 15KB_) and **threaded** - _get it? ;-)_
+* (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **threaded** - _get it? ;-)_
 * Experimental and a constant work in progress
 * Probably not the best way to do this! 😃
 
