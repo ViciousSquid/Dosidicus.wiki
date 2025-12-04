@@ -23,7 +23,7 @@ The system analyses these counts to determine if a situation is a novel event or
 ----------------
 
 #### Example Experiences (ExperienceContext)
-Each recorded experience is captured as an ExperienceContext object, which is a snapshot of the organism's state and environment at the moment a significant event (the trigger) occurs.
+Each recorded experience is captured as an ExperienceContext object, which is a snapshot of the squid's state and environment at the moment a significant event (the trigger) occurs.
 
 * `trigger_type` - The general category of the event: `novelty`, `stress`, or `reward`.
 * `outcome`	- The result of the experience: `positive`, `negative`, or `neutral`.
