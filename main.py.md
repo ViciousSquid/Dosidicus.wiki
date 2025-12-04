@@ -3,7 +3,7 @@ The simulation loop is driven by a QTimer from the PyQt5 framework, which "ticks
 
 The loop has two key responsibilities:
 
-**State Update**: On each tick, it calls the update_game_state() method. This function is responsible for everything that changes over time without direct user input. This includes:
+**State Update**: On each tick, it calls the `update_game_state()` method. This function is responsible for everything that changes over time without direct user input. This includes:
 
 * Decrementing the squid's needs (hunger, cleanliness, etc.).
 
