@@ -4,5 +4,6 @@ It uses a structured approach that packages all game data into a single, portabl
 
 ------------------------------------------
 
-The `tools` directory contains [`SaveViewer`](https://github.com/ViciousSquid/Dosidicus/blob/2.5.0.0_latest_release/tools/save_viewer.py) for easy viewing of save files. This tool can also convert old v1 saved games (pre version 2.4.3) to the new format
+The `tools` directory contains [`SaveViewer`](https://github.com/ViciousSquid/Dosidicus/blob/2.5.0.0_latest_release/tools/save_viewer.py) for easy viewing of save files. 
+This tool can also convert old v1 saved games (pre version 2.4.3) to the new format
 
