@@ -18,9 +18,7 @@
 * **New**: [Achievements](https://github.com/ViciousSquid/Dosidicus/wiki/Achievements) (50 to collect)
 * **New**: Full interactive tutorial when starting a new game
 * Every squid is born with a `uuid` that stays with him his entire life
-* Added `Neuron Laboratory` via the View menu or by double clicking any neuron
-
-<img width="452" height="512" alt="image" src="https://github.com/user-attachments/assets/d0d1b971-902b-4c07-9c20-6fde2f0d669a" />
+* Added [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory) via the View menu or by double clicking any neuron
 
 
 
