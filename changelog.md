@@ -9,7 +9,7 @@
 
 -------------------
 
-### version 2.4.5.1
+### version 2.4.5.1 _patch_
 25 Nov 2025
 
 * [Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) update - Neurogenesis and hebbian calculations now in own thread so UI remains responsive
@@ -23,7 +23,7 @@
 
 -------------------
 
-### version 2.4.5.0
+### version 2.4.5.0 _patch_
 15 Nov 2025
 
 * Improved plugin manager
@@ -39,7 +39,7 @@
 
 -------------------
 
-### version 2.4.4
+### version 2.4.4.1
 11 Nov 2025
 
 * Code cleanup and stability improvements
@@ -53,4 +53,4 @@
 
 Milestone 1
 
-**First stable release**
+**Initial stable release**
