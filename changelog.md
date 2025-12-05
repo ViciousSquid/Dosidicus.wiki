@@ -23,7 +23,7 @@
 
 -------------------
 
-### version 2.4.5.0 _patch_
+### version 2.4.5.0
 15 Nov 2025
 
 * Improved plugin manager
