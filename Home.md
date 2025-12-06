@@ -7,7 +7,7 @@ Digital pet squid with a dynamic neural network.
 _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download latest version](https://github.com/ViciousSquid/Dosidicus/releases)
 
 
-<img src="https://github.com/user-attachments/assets/7bad3afb-2a21-4a5a-9ac7-0d4b62ef9c07" width="700">
+<img src="https://github.com/user-attachments/assets/8d63be70-ee5a-4dac-a724-8b1cccb85f4f" width="700">
 
 -------------------------
 
