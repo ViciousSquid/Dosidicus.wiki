@@ -23,7 +23,7 @@ _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com
 - [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
 - [squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)
 - [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
-- [Personalities](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md)
+- [Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality)
 - [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
 - [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md) | [memory_manager.py](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py)
 - [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
