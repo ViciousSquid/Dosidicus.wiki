@@ -1,5 +1,7 @@
 # Dosidicus electronicae Wiki
-Digital pet squid with a simple dynamic neural network that learns and evolves.
+Digital pet squid with a dynamic neural network.
+
+[Design your own squid brain](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) with GUI tools and watch it evolve and learn!
 
 _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download](https://github.com/ViciousSquid/Dosidicus/releases)
 
