@@ -1,3 +1,4 @@
+What if a Tamagotchi had a neural network and could learn stuff?
 # Dosidicus electronicae Wiki
 Digital pet squid with a dynamic neural network.
 
