@@ -4,11 +4,11 @@ Its responsibilities are grouped into four areas:
 
 #### Thread-safe work queue and life-cycle management
 * Start / stop / pause / resume the worker thread.
-* Maintain a mutex-protected queue (deque) of WorkItem objects.
+* Maintain a mutex-protected queue (deque) of `WorkItem` objects.
 * Wake the thread when work arrives or when the simulation is resumed.
 
 #### Cache management for thread-safe data access
-* Accept snapshots of the main-thread data (neuron states, connection weights, positions, config, …) through update_cache().
+* Accept snapshots of the main-thread data (neuron states, connection weights, positions, config, …) through `update_cache()`.
 * Hold these snapshots under a separate mutex so the worker can read them without blocking the GUI.
 
 #### Three kinds of background computation:
