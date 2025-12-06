@@ -17,8 +17,6 @@ The experience buffer is technically implemented as the `ExperienceBuffer` class
 The system analyses these counts to determine if a situation is a novel event or a recurring pattern, which heavily influences whether a new neuron is created, or if an existing neuron is strengthened.
 
 
-<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
-
 
 ----------------
 
@@ -30,4 +28,6 @@ Each recorded experience is captured as an ExperienceContext object, which is a 
 * `active_neurons`	A dictionary of all current neuron activations (e.g., {`hunger`: 20, `anxiety`: 85}).
 * `recent_actions`	A list of recent actions taken by the organism (e.g., [`approach_plant`, `hide`]).
 * `environmental_state`	Key external facts at the time (e.g., {`food_count`: 0, `has_rock`: True}).
+
+<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
 
