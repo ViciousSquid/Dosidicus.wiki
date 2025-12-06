@@ -4,7 +4,7 @@ Digital pet squid with a dynamic neural network.
 
 [Design your own squid brain](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) with GUI tools and watch it evolve and learn!
 
-_Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download](https://github.com/ViciousSquid/Dosidicus/releases)
+_Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) | [Download latest version](https://github.com/ViciousSquid/Dosidicus/releases)
 
 
 <img src="https://github.com/user-attachments/assets/7bad3afb-2a21-4a5a-9ac7-0d4b62ef9c07" width="700">
