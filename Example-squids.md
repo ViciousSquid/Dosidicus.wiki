@@ -4,7 +4,7 @@ The example_squids folder contains saved brains that have already accumulated so
 
 #### Squid name: Miroslav | Age: 5 | Number of neurons: 12
 
-* This squid has developed a stress response to being extremely hungry in the past (red stress neurons)
+* This squid has developed stress responses to being extremely hungry in the past (red stress neurons)
 * Experienced multiple repeated strong positive reactions to investigating objects in the environment
 
 
