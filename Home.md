@@ -11,6 +11,8 @@ _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com
 
 -------------------------
 
+## [Care Guide / Getting Satrted](https://github.com/ViciousSquid/Dosidicus/wiki/Care-Guide)
+
  ### `STRINg` simulation engine:
 
 
