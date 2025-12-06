@@ -4,7 +4,7 @@ The example_squids folder contains saved brains that have already accumulated so
 
 ### b071f720_593e_471f_8412_8ee84172a1b0.zip 
 
-#### Squid name: Miroslav | Age: 5 | Number of neurons: 12
+#### Squid name: Miroslav | Age: 5 | Number of neurons: 12 | Brain type: _default_ non-custom
 
 * Squid has developed stress responses to being extremely hungry in the past (red stress neurons)
 * Squid has created some novelty neurons due to positive experiences caused by investigation
