@@ -10,6 +10,7 @@ Reads and writes neural networks in json format and applies inputs, learning, me
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
 * (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
 * Experimental and a work in progress
+* Supports plugins - some fun ones included!
 * Probably not the best way to do this! 😃
 
 #### Components:
