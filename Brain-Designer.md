@@ -4,7 +4,7 @@ Add new neurons or layers - see how they affect the squid's ability to process h
 
 * Use the 'Load Brain' button on the network tab to instantly swap between default and custom brains.
 * Custom brains are fully stored within their respective safe files.
-* Suggest viewing them with [save viewer](https://github.com/ViciousSquid/Dosidicus/wiki/save_viewer.py)
+* Scientific analysis of the data via the game and/or [save viewer](https://github.com/ViciousSquid/Dosidicus/wiki/save_viewer.py)
 
 ```
 NOTE: You must SAVE a brain file and then LOAD it manually via the button on the brain network tab.
