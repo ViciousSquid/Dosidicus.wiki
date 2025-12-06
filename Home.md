@@ -9,7 +9,7 @@ _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](htt
 
 <img src="https://github.com/user-attachments/assets/7bad3afb-2a21-4a5a-9ac7-0d4b62ef9c07" width="700">
 
------------------------------------
+-------------------------
 
  ### `STRINg` simulation engine:
 
@@ -26,7 +26,6 @@ _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](htt
 - [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md) | [memory_manager.py](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py)
 - [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
------------------------------------
 
  ### Brain Tool:
 - [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
@@ -35,8 +34,25 @@ _Created by Rufus Pearce (ViciousSquid)_ | Powered by `STRINg` | [Changelog](htt
 - [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)
 - [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)
 
------------------------------------
+
 
 ### Environment: 
 - [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
+
+------------------------------------
+#
+
+#### Autonomous Behaviour:
+* The squid makes autonomous decisions based on current state (hunger, sleepiness, etc.).
+* Implements a [vision](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system) cone for food detection, simulating realistic foraging behavior.
+* [Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) algorithm runs every 30 seconds (configurable)
+* [Experiences](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) from short-term and long-term [memory](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py) can influence [decision-making](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
+* Squid can create new neurons in response to his environment ([Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis))
+
+#### Needs Management System:
+* Tracks various needs like hunger, sleepiness, happiness, and cleanliness.
+* Needs change over time and affect the pet's health and behaviour.
+* The squid can become sick and die if his needs are neglected.
+#### Personality system
+* Seven different [personality types](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md) which influence behaviour
 
