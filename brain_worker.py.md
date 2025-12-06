@@ -32,8 +32,8 @@ Its responsibilities are grouped into four areas:
 
 **3. State-update processing (`_process_state_update`)**
 
-– Lightweight pass-through that simply echoes the new state back via state_update_result; gives the worker a chance to do additional future processing without blocking the GUI.
+– Lightweight pass-through that simply echoes the new state back via `state_update_result`; gives the worker a chance to do additional future processing without blocking the GUI.
 
 #### Health & telemetry
 * Track heartbeat timestamps, last job type, number of jobs processed, queue length, pause/run flags.
-* Provide get_health_status() and is_healthy() so external code can monitor whether the worker is alive and making progress.
+* Provide `get_health_status()` and `is_healthy()` so external code can monitor whether the worker is alive and making progress.
