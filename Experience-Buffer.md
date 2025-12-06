@@ -21,6 +21,9 @@ The system analyses these counts to determine if a situation is a novel event or
 ----------------
 
 #### Example Experiences (ExperienceContext)
+
+<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
+
 Each recorded experience is captured as an ExperienceContext object, which is a snapshot of the squid's state and environment at the moment a significant event (the trigger) occurs.
 
 * `trigger_type` - The general category of the event: `novelty`, `stress`, or `reward`.
@@ -29,5 +32,4 @@ Each recorded experience is captured as an ExperienceContext object, which is a 
 * `recent_actions`	A list of recent actions taken by the organism (e.g., [`approach_plant`, `hide`]).
 * `environmental_state`	Key external facts at the time (e.g., {`food_count`: 0, `has_rock`: True}).
 
-<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
 
