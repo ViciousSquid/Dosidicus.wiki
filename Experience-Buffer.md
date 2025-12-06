@@ -31,6 +31,3 @@ Each recorded experience is captured as an ExperienceContext object, which is a 
 * `recent_actions`	A list of recent actions taken by the organism (e.g., [`approach_plant`, `hide`]).
 * `environmental_state`	Key external facts at the time (e.g., {`food_count`: 0, `has_rock`: True}).
 
-#### Here are three examples of how different events are recorded:
-
-<img src="https://github.com/user-attachments/assets/ef04ffd9-6b3d-47bd-bf1f-bf54a7f99c5f" width="700">
