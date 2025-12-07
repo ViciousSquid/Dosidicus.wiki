@@ -28,12 +28,12 @@ NOTE: You must SAVE a brain file and then LOAD it manually via the button on the
 
 ### Keyboard Shortcuts
 
-* G - Toggle grid display
-* L - Toggle layer backgrounds
-* W - Toggle weight labels
-* Home - Reset view
-* Ctrl+S - Save design
-* Ctrl+E - Export
+* `G` - Toggle grid display
+* `L` - Toggle layer backgrounds
+* `W` - Toggle weight labels
+* `Home` - Reset view
+* `Ctrl+S` - Save design
+* `Ctrl+E` - Export
 
 
 ### Workflow
