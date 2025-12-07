@@ -1,9 +1,10 @@
 ### version 2.6.0.0
 6 Dec 2025
 
-* New [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - design your own squid brain!
+* New [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - design your own squid brains!
 
-Create, drag & drop neurons/layers - load them into the brain tool. Different brains result in different squid behaviours!
+Create, drag & drop neurons/layers - load them into the brain tool. Different brains result in different squid behaviours.
+* Includes 5 example brains
 
 -------------------
 
@@ -14,6 +15,7 @@ Create, drag & drop neurons/layers - load them into the brain tool. Different br
 * Added 8 additional plant decorations & associated stats
 * Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
 * Fixed a bug where the brain state was not being restored properly from save
+* Added [showman wrapper](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) for Neurogenesis
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
 
 -------------------
