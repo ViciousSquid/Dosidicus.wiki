@@ -8,7 +8,7 @@ The example_squids folder contains saved brains that have already accumulated so
 
 * Default brain type (7 core neurons)
 * Squid has developed stress responses to being extremely hungry in the past (red stress neurons)
-* Squid has created some novelty neurons due to positive experiences caused by investigation
+* Squid has created many novelty neurons - positive experiences related to investigation/exploration
 * `novelty_object_investigation` has extremely high multiplier of 14 suggesting episode of manic excitement
 
 
