@@ -2,7 +2,7 @@
 7 Dec 2025
 
 * NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create your own custom squid brains!
-* NEW: 5 custom brain templates that can be edited however you like
+* NEW: 5 custom brain templates that can be edited however you like [[dir](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.1_latest_release/custom_brains)]
 * NEW: [Example squid](https://github.com/ViciousSquid/Dosidicus/wiki/Example-squids) Miroslav
 
 -------------------
