@@ -36,8 +36,8 @@
 ### version 2.4.5.0
 15 Nov 2025
 
-* Improved plugin manager
-* Massively overhauled and improved neurogenesis
+* Improved [plugin manager](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
+* Massively overhauled and [improved](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) neurogenesis
 * Track statistics such as squid age, distance travelled, total foods eaten, etc
 * Improved load/save mechanism (backward compatible with v2.3 saves and earlier)
 * Hebbian now trains on 3 active neuron pairs at once
