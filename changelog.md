@@ -1,8 +1,8 @@
 ### version 2.6.0.1
 7 Dec 2025
 
-* NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create and edit your own custom squid brains!
-* Includes 5 custom brain templates that can be edited however you like
+* NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create your own custom squid brains!
+* NEW: 5 custom brain templates that can be edited however you like
 * NEW: [Example squid](https://github.com/ViciousSquid/Dosidicus/wiki/Example-squids) Miroslav
 
 -------------------
