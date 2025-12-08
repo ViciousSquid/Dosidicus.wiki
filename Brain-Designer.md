@@ -11,7 +11,7 @@ NOTE: You must SAVE a brain file and then LOAD it manually via the button on the
 
 ```
 
-<img src="https://github.com/user-attachments/assets/05c90260-cde2-4bb9-bc1c-efa533aaf98e" width="700">
+<img src="https://github.com/user-attachments/assets/a7b85e5c-7b6e-4b5f-a2d5-5d6e4ea57cdc" width="700">
 
 #### Launch this tool via the [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) or standalone (`tools/brain_designer.py`)
 
