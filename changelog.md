@@ -16,6 +16,7 @@
 * Fixed a bug where the brain state was not being restored properly from save
 * Added [showman wrapper](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) for Neurogenesis
 * Code refactoring and removal of legacy cruft (pre version 2.4.X)
+* Feature-complete stable code-base 
 
 -------------------
 
