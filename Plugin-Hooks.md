@@ -102,3 +102,7 @@ The following hooks are available for [plugins](https://github.com/ViciousSquid/
 ### Custom menu action hooks
 `register_menu_actions`
 -Creates a submenu underneath the 'Plugins' menu  
+
+### Designer Hooks
+
+register_neuron_handler(name, handler, plugin_name, metadata) - plugins call this to register custom neurons
