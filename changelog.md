@@ -1,3 +1,9 @@
+### version 2.6.0.3
+11 Dec 2025
+
+* FIXED: missing update_score method in StatisticsWindow
+* Brain Designer can now import current running brain from Brain Tool
+
 ### version 2.6.0.2
 8 Dec 2025
 
