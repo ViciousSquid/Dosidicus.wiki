@@ -24,7 +24,7 @@ IF can_see_food THEN create an ink cloud
 IF happiness = <30 THEN pick up a rock
 IF anxiety = >60 THEN seek plant
 ```
-<img src="https://github.com/user-attachments/assets/d15321ca-cc53-44f8-bc45-c4f787995f38" width="300">
+<img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
 
 ------------------------
@@ -33,5 +33,5 @@ IF anxiety = >60 THEN seek plant
 
 The 'generate sparse network' button creates biologically-inspired neural networks using the core 8 neurons. Each generated brain is unique and randomised.
 
-<img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
+<img src="https://github.com/user-attachments/assets/d15321ca-cc53-44f8-bc45-c4f787995f38" width="300">
