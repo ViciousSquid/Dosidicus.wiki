@@ -35,8 +35,3 @@ The 'generate sparse network' button creates biologically-inspired neural networ
 
 <img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
-
-
-
-
-#### Launch this tool via the [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) or standalone (`src/brain_designer.py`)
