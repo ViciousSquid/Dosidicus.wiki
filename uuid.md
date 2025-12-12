@@ -1,4 +1,4 @@
-When a squid is created at the start of a new game he is assigned a unique fingerprint (stored as `uuid.txt` in his save file)
+When a squid is created at the start of a new game he is assigned a unique fingerprint (also the name of his save file)
 
 It looks like this:
 ```example
