@@ -62,7 +62,7 @@
 -------------------
 
 ### version 2.4.4.1
-11 Nov 2025
+04 Sept 2025
 
 * Code cleanup and stability improvements
 * WIP: Track statistics such as squid age, distance travelled, total foods eaten, etc
