@@ -5,7 +5,7 @@
 * Added FEED, CLEAN, MEDICINE buttons to UI
 * Added 5 example [custom brains](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.2_latest_release/custom_brains)
 * Neuron/font sizes and other UI elements now configurable via config.ini
-* FIXED: missing update_score method in StatisticsWindow
+* FIXED: missing `update_score` method in `StatisticsWindow`
 * [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) can now import current running brain from Brain Tool
 * NEW: Output bindings can be used to create simple IF THEN behaviours for the squid
 
