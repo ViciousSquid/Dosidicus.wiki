@@ -1,15 +1,20 @@
 ### version 2.6.0.3
 11 Dec 2025
 
+* **Milestone 2** Release
+* Added FEED, CLEAN, MEDICINE buttons to UI
+* Added 5 example [custom brains](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.2_latest_release/custom_brains)
+* Neuron/font sizes and other UI elements now configurable via config.ini
 * FIXED: missing update_score method in StatisticsWindow
-* Brain Designer can now import current running brain from Brain Tool
+* [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) can now import current running brain from Brain Tool
+* NEW: Output bindings can be used to create simple IF THEN behaviours for the squid
 
 ### version 2.6.0.2
 8 Dec 2025
 
 * NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create your own custom squid brains!
 * NEW: 5 custom brain templates that can be edited however you like [[dir](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.1_latest_release/custom_brains)]
-* NEW: [Example squid](https://github.com/ViciousSquid/Dosidicus/wiki/Example-squids) Miroslav
+* NEW: [Example squid](https://github.com/ViciousSquid/Dosidicus/wiki/Example-squids) **Miroslav**
 
 -------------------
 
