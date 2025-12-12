@@ -1,10 +1,10 @@
 The <strong>Network Tab</strong> provides a live, visual representation of the overall structure and health of the neural network in real-time. 
 
-<img src="https://github.com/user-attachments/assets/4233d5dd-841f-4c0c-ab85-3b632896db4f" width="700">
+<img src="https://github.com/user-attachments/assets/c7ec1939-1d71-4087-9b7f-5a7c2a1d0188" width="600">
+
+
 
   <h4>Interface Elements</h4> <ul> <li> <strong>Neural Visualizer:</strong> The main canvas displaying the neurons as nodes and their connections as lines. The pulsing and glowing of neurons and links indicate activity and learning events. </li> <li> <strong>Metrics Bar:</strong> Located at the top, this bar provides at-a-glance statistics: <ul> <li><strong>Neurons:</strong> The total number of neurons currently in the brain.</li> <li><strong>Connections:</strong> The total number of weighted connections between neurons.</li> <li><strong>Network Health:</strong> A percentage representing the overall stability and efficiency of the network, primarily based on average connection strength.</li> </ul> </li> <li> <strong>Hebbian Timer:</strong> A countdown (e.g., "Hebbian: 25") showing the time remaining until the next Hebbian learning cycle is performed. </li> <li> <strong>Control Checkboxes:</strong> <ul> <li><strong>Show links:</strong> Toggles the visibility of the lines connecting the neurons.</li> <li><strong>Show weights:</strong> Toggles the display of the numerical weight on each connection line.</li> <li><strong>Enable pruning:</strong> Toggles the automatic removal of old, weak, or unused neurons to maintain network stability. Disabling this can lead to an unconstrained and potentially unstable network.</li> </ul></ul>
-
+The large button with the brain on it opens the [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) which allows you to build and edit custom brains their behaviours
 
 * The `Load Brain` button loads custom brains made with [Brain designer tool](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) 
-
-* `style` provides various different views of the network, highlighting different areas of interest
