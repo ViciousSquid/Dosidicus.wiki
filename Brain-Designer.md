@@ -1,15 +1,12 @@
 ### Design your own squid brain using the Brain designer tool!
 
 Add new neurons or layers - see how they affect the squid's ability to process his environment
+ 
+<img src="https://github.com/user-attachments/assets/a488556a-1326-4a07-a0f0-b9c284d94af3" width="70">
 
-* Use the 'Load Brain' button on the [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swap between default and custom brains.
-* All contained in  one zip file! share your brains!
-* Scientific analysis of the data via the game and/or [save viewer](https://github.com/ViciousSquid/Dosidicus/wiki/save_viewer.py)
+Just click the brain button in the bottom right of the 
+ [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
 
-```
-NOTE: You must EXPORT a brain file ( File>Export to Dosidicus... ) and then LOAD it manually via the button on the brain network tab.
-
-```
 
 
 <img src="https://github.com/user-attachments/assets/2c29dae0-cb08-42a7-8577-48e4c0adabc1" width="500">
@@ -20,10 +17,13 @@ NOTE: You must EXPORT a brain file ( File>Export to Dosidicus... ) and then LOAD
 
 EXAMPLES:
 ```
-IF can_see_food THEN create an ink cloud
-IF happiness = <30 THEN pick up a rock
-IF anxiety = >60 THEN seek plant
+IF .. can_see_food .. THEN .. change colour
+IF .. happiness = <30 .. THEN .. pick up a rock
+IF .. anxiety = >60 .. THEN .. seek plant
 ```
+
+These can be combined to create reactive behaviours (simulated _biological drives/**urges**_)
+
 <img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
 
