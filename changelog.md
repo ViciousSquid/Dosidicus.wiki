@@ -1,3 +1,12 @@
+### version 2.6.1.0
+16 Dec 2025
+
+* Integrated Designer into Brain Tool
+* French and Spanish Translations
+* NEW: Global preferences window
+
+-------------------
+
 ### version 2.6.0.3
 11 Dec 2025
 
@@ -8,6 +17,8 @@
 * FIXED: missing `update_score` method in `StatisticsWindow`
 * [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) can now import current running brain from Brain Tool
 * NEW: Output bindings can be used to create simple IF THEN behaviours for the squid
+
+-------------------
 
 ### version 2.6.0.2
 8 Dec 2025
