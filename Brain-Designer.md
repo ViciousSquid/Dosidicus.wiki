@@ -7,7 +7,17 @@ Add new neurons or layers - see how they affect the squid's ability to process h
 Just click the brain button in the bottom right of the 
  [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
 
-<img src="https://github.com/user-attachments/assets/3c1a34ba-74a2-430d-9d14-2814606f93ff" width="600">
+<img src="https://github.com/user-attachments/assets/5b2d88f2-53c0-4af8-ab81-7e501cfcfbf1" width="800">
+
+FROM LEFT TO RIGHT:
+
+1. - Fast-Generate a random network with no prompt
+2. - Generate a random network with controls
+3. - Add a new Custom/Input Neuron
+4. - Export the brain to a .json file
+5. - Clear all connections
+6. - Quick-generate a network from template
+
 
 If designer mode is launched from within the simulation (default behaviour):
 
