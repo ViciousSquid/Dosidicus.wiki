@@ -11,12 +11,12 @@ Just click the brain button in the bottom right of the
 
 FROM LEFT TO RIGHT:
 
-1. - Fast-Generate a random network with no prompt
-2. - Generate a random network with controls
-3. - Add a new Custom/Input Neuron
-4. - Export the brain to a .json file
-5. - Clear all connections
-6. - Quick-generate a network from template
+1. -- Fast-Generate a random network with no prompt
+2. -- Generate a random network with controls
+3. -- Add a new Custom/Input Neuron
+4. -- Export the brain to a .json file
+5. -- Clear all connections
+6. -- Quick-generate a network from template
 
 
 If designer mode is launched from within the simulation (default behaviour):
@@ -24,6 +24,9 @@ If designer mode is launched from within the simulation (default behaviour):
 * The running brain will be automatically imported into the designer. 
 * The purple '**Switch to Game**' button passes the brain from the designer to the running brain tool
 
+```
+Some buttons will not be available if the designer is launched standalone (main.py -designer)
+```
 #### CONTROLS:
 
 * <img src="https://github.com/user-attachments/assets/0f9eb326-eee9-4ada-a1a9-2d70d4770765" width="100"> to add a neuron
