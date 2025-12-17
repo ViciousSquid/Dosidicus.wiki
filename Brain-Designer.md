@@ -7,12 +7,12 @@ Add new neurons or layers - see how they affect the squid's ability to process h
 Just click the brain button in the bottom right of the 
  [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
 
-<img src="https://github.com/user-attachments/assets/2c29dae0-cb08-42a7-8577-48e4c0adabc1" width="500">
+<img src="https://github.com/user-attachments/assets/3c1a34ba-74a2-430d-9d14-2814606f93ff" width="600">
 
 If designer mode is launched from within the simulation (default behaviour):
 
 * The running brain will be automatically imported into the designer. 
-* The purple <img src="https://github.com/user-attachments/assets/53601fbb-9d2c-423f-acad-6c08a5da7a72" width="200"> button passes the brain from the designer to the running brain tool
+* The purple '**Switch to Game**' button passes the brain from the designer to the running brain tool
 
 #### CONTROLS:
 
