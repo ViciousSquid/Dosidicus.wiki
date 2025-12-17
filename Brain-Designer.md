@@ -7,14 +7,19 @@ Add new neurons or layers - see how they affect the squid's ability to process h
 Just click the brain button in the bottom right of the 
  [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
 
-
-
 <img src="https://github.com/user-attachments/assets/2c29dae0-cb08-42a7-8577-48e4c0adabc1" width="500">
 
---------------------------
+* <img src="https://github.com/user-attachments/assets/0f9eb326-eee9-4ada-a1a9-2d70d4770765" width="100"> to add a neuron
 
-### `Output bindings`
-Use the OUTPUT tab to create simple IF THEN behaviours for the squid. Click 'Add' to create output rules in just a few steps.
+* Select a link and use the mouse wheel to increase/decrease the connection weight (range: -1.00 to +1.00)
+* negative weights are inhibitory (red), positive weights are excitory (green). 
+* Press **DEL** to delete a connection link
+* **SPACE** to change the direction of a connecting line (indicated with arrows)
+* Stronger weights are indicated with thicker lines.
+* **Ctrl-click-and drag** to reposition any neuron.
+* Use the Layers tab to create more complicated brains with additional layers
+* The Sensors tab shows available INPUT neurons
+* The Output tab lists Output bindings for bridging neuron activations to game behaviours:
 
 Choose a **source neuron**, a **trigger**, and **behaviour** for that trigger
 
