@@ -20,6 +20,7 @@ If designer mode is launched from within the simulation (default behaviour):
 
 
 * Mouse wheel on the canvas to zoom in/out, hold right mouse button to drag
+* Click on a neuron and hold to drag a connection line - release on another neuron
 * Select a link and use the mouse wheel to increase/decrease the connection weight (range: -1.00 to +1.00)
 * negative weights are inhibitory (red), positive weights are excitory (green). 
 * Press **DEL** to delete a connection link
