@@ -1,15 +1,18 @@
 `squid.py` file defines the Squid class, integrating various functionalities to simulate a living creature. It handles its own visual rendering and animation, calculates its movement, makes decisions based on its internal states and personality, and interacts with objects like food and decorations.
 
-#### Responsibilities
-* Stores all pet stats (hunger, happiness, anxiety, curiosity, satisfaction …).
-* Paints the animated sprite on the main game scene (left/right/up/down/sleep/startled).
-* Provides property setters that fire plugin hooks whenever a stat changes.
-* Implements personality quirks (greedy eats faster, stubborn ignores cheese, timid hides near plants).
-* Owns vision cone (can “see” food, plants, rocks, other squids).
-* Runs decision engine (what to do next: eat, sleep, flee, investigate, throw rock, etc.).
-* Handles rock & poop interactions (pick-up, carry, throw physics).
-* Manages mental states (startled, curious, sick) and memory (short-term + long-term).
-* Exports / imports its own slice of save data.
+#### Core Responsibilities:
+
+* **Physical Simulation**: Handles movement, animation frames, collision with boundaries, and "Inking" behaviors.
+* **Internal State**: Tracks "Needs" (Hunger, Happiness, etc.) and "Goal Neurons" (Satisfaction, Anxiety, Curiosity).
+* **Interaction Engine**: Manages picking up/throwing rocks, eating food, and reacting to other squids in a multiplayer environment.
+* **Perception**: Acts as the primary interface for the VisionWorker, translating raw geometric vision data into behavioral triggers.
+
+#### Key Functions:
+
+* `update_view_direction()` - Makes the squid "scan" the tank; includes a "Hunger Bias" that forces it to look toward food.
+* `eat()` - Processes food consumption, applies stat changes, and starts the "Poop Timer".
+* `check_boundary_exit()` - Detects if the squid has swum off-screen to transition to a neighbour's tank in multiplayer mode.
+* `startle_awake()` - Handles the logic for a rude awakening, including anxiety spikes and potential ink cloud creation.
 
 #### Key internal objects:
 * `self.mental_state_manager` – boolean flags + cooldowns
