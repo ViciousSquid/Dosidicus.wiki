@@ -1,5 +1,11 @@
 The [config.ini](https://github.com/ViciousSquid/Dosidicus/blob/2.4.4_stable/config.ini) file allows for the fine-tuning of various game mechanics without needing to alter the source code. It is structured into sections, each controlling a different aspect of the application's behavior. 
 
+```
+NOTE: As of 2.6.1.0 there is a dedicated preferences window that exposes every setting. 
+it can be accessed via the View menu  (View>Preferences)
+Manual editing of the Config file still works but is not recommended
+```
+
 <h4>[Debug]</h4> 
 <li><code>multiplayer_debug</code>: Show debug messages when multiplayer is enabled (Defaults to False) [Developer feature]
 
