@@ -9,10 +9,10 @@ This is the computational engine of the squid's perception. It runs as a backgro
 
 #### Key Functions:
 
-`_calculate_visibility()` - The math core; checks every scene object against the vision cone and calculates distances.
-`update_squid_state()` - Receives the squid's current X/Y and gaze angle from the main thread.
-`update_scene_objects()` - Receives a lightweight list of all items currently in the tank.
-`_check_and_emit_changes()` - Fires signals like `food_visibility_changed` or `plant_proximity_changed` only when state shifts.
+* `_calculate_visibility()` - The math core; checks every scene object against the vision cone and calculates distances.
+* `update_squid_state()` - Receives the squid's current X/Y and gaze angle from the main thread.
+* `update_scene_objects()` - Receives a lightweight list of all items currently in the tank.
+* `_check_and_emit_changes()` - Fires signals like `food_visibility_changed` or `plant_proximity_changed` only when state shifts.
 
 #### Key internal objects
 
