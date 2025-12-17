@@ -1,5 +1,5 @@
 ### version 2.6.1.0
-16 Dec 2025
+17 Dec 2025
 
 * build 1217 **Milestone 2** Release
 * Integrated Designer into Brain Tool
