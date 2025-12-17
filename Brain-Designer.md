@@ -9,8 +9,17 @@ Just click the brain button in the bottom right of the
 
 <img src="https://github.com/user-attachments/assets/2c29dae0-cb08-42a7-8577-48e4c0adabc1" width="500">
 
+If designer mode is launched from within the simulation (default behaviour):
+
+* The running brain will be automatically imported into the designer. 
+* The purple <img src="https://github.com/user-attachments/assets/53601fbb-9d2c-423f-acad-6c08a5da7a72" width="200"> button passes the brain from the designer to the running brain tool
+
+#### CONTROLS:
+
 * <img src="https://github.com/user-attachments/assets/0f9eb326-eee9-4ada-a1a9-2d70d4770765" width="100"> to add a neuron
 
+
+* Mouse wheel on the canvas to zoom in/out, hold right mouse button to drag
 * Select a link and use the mouse wheel to increase/decrease the connection weight (range: -1.00 to +1.00)
 * negative weights are inhibitory (red), positive weights are excitory (green). 
 * Press **DEL** to delete a connection link
