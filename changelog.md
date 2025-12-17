@@ -1,6 +1,7 @@
 ### version 2.6.1.0
 16 Dec 2025
 
+* build 1217 **Milestone 2** Release
 * Integrated Designer into Brain Tool
 * French and Spanish Translations
 * NEW: Global preferences window
@@ -10,7 +11,6 @@
 ### version 2.6.0.3
 11 Dec 2025
 
-* **Milestone 2** Release
 * Added FEED, CLEAN, MEDICINE buttons to UI
 * Added 5 example [custom brains](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.2_latest_release/custom_brains)
 * Neuron/font sizes and other UI elements now configurable via config.ini
