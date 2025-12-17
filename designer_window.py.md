@@ -13,3 +13,7 @@ This is the primary application shell for the neural network Designer.
 * `push_to_game()` - Converts the visual design into a format the game understands and sends it via the `brain_state_bridge`.
 * `instant_random_generate()` - Triggers an instant "Chaos" shuffle of neuron positions and randomizes connections.
 * `load_from_brain_widget_state()` - Allows the editor to be opened mid-game by importing the current state of the squid's brain.
+
+#### Key internal objects:
+`ScrollingTicker`: A specialized UI widget that scrolls rich-text help messages and shortcuts.
+`BrainDesignerWindow`: The `QMainWindow` class that coordinates the canvas, side panels, and the bridge to the live game.
