@@ -13,7 +13,10 @@ Just click the brain button in the bottom right of the
 
 --------------------------
 
-### `Output bindings` can be used to create simple IF THEN behaviours for the squid:
+### `Output bindings`
+Use the OUTPUT tab to create simple IF THEN behaviours for the squid. Click 'Add' to create output rules in just a few steps.
+
+Choose a **source neuron**, a **trigger**, and **behaviour** for that trigger
 
 EXAMPLES:
 ```
