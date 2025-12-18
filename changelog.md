@@ -34,7 +34,7 @@
 ### version 2.5.0.0
 3 Dec 2025
 
-* New [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/save_viewer.py)
+* New [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/SaveViewer.html)
 * Added 8 additional plant decorations & associated stats
 * Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
 * Fixed a bug where the brain state was not being restored properly from save
