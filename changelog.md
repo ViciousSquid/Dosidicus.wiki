@@ -1,10 +1,12 @@
 ### version 2.6.1.0
-17 Dec 2025
+18 Dec 2025
 
-* build 1217 **Milestone 2** Release
+* build 1218 **Milestone 2** Release
 * Integrated Designer into Brain Tool
+* Added ability to create custom neurons
 * French and Spanish Translations
 * NEW: Global preferences window
+* NEW: HTML Save Viewer
 
 -------------------
 
