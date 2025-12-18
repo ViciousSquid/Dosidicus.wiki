@@ -4,6 +4,7 @@
 #### build 1218 **Milestone 2** Release 
 * Integrated Designer into Brain Tool
 * Added ability to create custom neurons
+* NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) with accelerated time
 * NEW: Global preferences window
 * Added an additional 4 custom brains
 * French and Spanish Translations (_does not currently include Designer_)
