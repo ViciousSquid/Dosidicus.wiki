@@ -1,5 +1,7 @@
 <img src="https://github.com/user-attachments/assets/0c76149e-0975-4942-a10c-ca686f1d6f76" width="700">
 
+#### `Hebbian learning` is a principle grounded in the functioning of biological neural networks
+
 
 <p> The <strong>Learning Tab</strong> is your window into understanding how your squid learns. It focuses on the Hebbian learning principle: "neurons that fire together, wire together." 
 
