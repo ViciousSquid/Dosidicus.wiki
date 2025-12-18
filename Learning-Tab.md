@@ -1,3 +1,24 @@
-![image](https://github.com/user-attachments/assets/11f815c1-aafe-44ea-8ef0-bb5512105306)
+<img src="https://github.com/user-attachments/assets/0c76149e-0975-4942-a10c-ca686f1d6f76" width="700">
 
-<p> The <strong>Learning Tab</strong> is your window into understanding how your squid learns. It focuses on the Hebbian learning principle: "neurons that fire together, wire together." This tab visualizes and explains the process of connection strengthening and weakening that shapes your squid's personality and behavior over time. </p> <h4>Interface Elements</h4> <ul> <li> <strong>Split View:</strong> The tab is divided into two main panels. </li> <li> <strong>Neural Activity Log (Left Panel):</strong> This log provides a real-time feed of learning events. Each time the Hebbian learning cycle runs, new entries appear, showing which neuron pairs had their connection weights updated. <ul> <li>🟢 <strong>Green entries</strong> indicate a strengthened (more positive) connection.</li> <li>🔴 <strong>Red entries</strong> indicate a weakened (more negative) connection.</li> </ul> </li> <li> <strong>Learning Guide (Right Panel):</strong> This educational panel uses tabs to explain the concepts behind the learning mechanism. <ul> <li><strong>Overview Tab:</strong> Explains Hebbian learning in simple terms, defining excitatory (positive) and inhibitory (negative) connections.</li> <li><strong>Mechanics Tab:</strong> Provides a more technical breakdown of the learning rule, explaining how activation values and the learning rate contribute to weight changes.</li> </ul> </li> <li> <strong>Countdown Label:</strong> Located at the bottom, this label shows the seconds remaining until the next learning cycle, synchronized with the timer on the Network tab. </li> </ul> <hr>
+
+<p> The <strong>Learning Tab</strong> is your window into understanding how your squid learns. It focuses on the Hebbian learning principle: "neurons that fire together, wire together." 
+
+This tab visualizes **neuron pairs** that were selected for learning (happens every 30 seconds by default)
+ The connection strength between them (weight) was either **strengthened** or **weakened**, meaning they became more or less associated with each other.
+
+ For example: if Hunger and Satisfaction both happened to be firing at the same time (perhaps the squid just had a positive eating experience) these two neurons would have their connection strengthened when the counter reaches zero
+
+Over time the same useful connections will keep strengthening and strong pathways will develop. This is how the squid 'learns' favourable behaviours
+
+
+----------------------------
+
+#### Further Reading:
+External links
+
+* https://medium.com/@reutdayan1/hebbian-learning-biologically-plausible-alternative-to-backpropagation-6ee0a24deb00
+* https://informatics.ed.ac.uk/sites/default/files/2024-03/Qiuye%20Zhang%20Lovelace%20Colloquium%20Poster.pdf
+* https://en.wikipedia.org/wiki/Hebbian_theory
+* https://www.youtube.com/watch?v=TvTQQO5yTa4
+
+
