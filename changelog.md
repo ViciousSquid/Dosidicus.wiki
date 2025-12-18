@@ -7,6 +7,7 @@
 * French and Spanish Translations
 * NEW: Global preferences window
 * Added an additional 4 custom brains
+* New save format (retained backwards compatibility)
 
 -------------------
 
