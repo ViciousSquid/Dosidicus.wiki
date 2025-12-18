@@ -64,10 +64,10 @@
 * Massively overhauled and [improved](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) neurogenesis
 * Track statistics such as squid age, distance travelled, total foods eaten, etc
 * Improved load/save mechanism (backward compatible with v2.3 saves and earlier)
-* Hebbian now trains on 3 active neuron pairs at once
+* Hebbian now trains on 2 active neuron pairs at once
 * Redesigned Brain Tool learning tab
 * Global counters now respect game speed
-* Arcade-style scoring
+* Arcade-style (High-Score) system
 * Animations throughout the UI
 
 
