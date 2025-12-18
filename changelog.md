@@ -6,6 +6,7 @@
 * Added ability to create custom neurons
 * French and Spanish Translations
 * NEW: Global preferences window
+* Added an additional 4 custom brains
 
 -------------------
 
