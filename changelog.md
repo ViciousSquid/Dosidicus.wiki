@@ -6,7 +6,6 @@
 * Added ability to create custom neurons
 * French and Spanish Translations
 * NEW: Global preferences window
-* NEW: HTML Save Viewer
 
 -------------------
 
