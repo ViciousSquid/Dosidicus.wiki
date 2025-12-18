@@ -4,9 +4,9 @@
 #### build 1218 **Milestone 2** Release 
 * Integrated Designer into Brain Tool
 * Added ability to create custom neurons
-* French and Spanish Translations (_does not currently include Designer_)
 * NEW: Global preferences window
 * Added an additional 4 custom brains
+* French and Spanish Translations (_does not currently include Designer_)
 
 -------------------
 
