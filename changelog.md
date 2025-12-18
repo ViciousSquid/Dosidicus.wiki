@@ -18,7 +18,7 @@
 * Neuron/font sizes and other UI elements now configurable via config.ini
 * FIXED: missing `update_score` method in `StatisticsWindow`
 * [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) can now import current running brain from Brain Tool
-* NEW: Output bindings can be used to create simple IF THEN behaviours for the squid
+* NEW: Neuron output bindings can be used to create simple IF THEN behaviours for the squid
 
 -------------------
 
@@ -66,7 +66,7 @@
 * Track statistics such as squid age, distance travelled, total foods eaten, etc
 * Improved load/save mechanism (backward compatible with v2.3 saves and earlier)
 * Hebbian now trains on 2 active neuron pairs at once
-* Redesigned Brain Tool learning tab
+* Redesigned Brain Tool [learning tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)
 * Global counters now respect game speed
 * Arcade-style (High-Score) system
 * Animations throughout the UI
