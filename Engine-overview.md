@@ -10,8 +10,9 @@ Reads and writes neural networks (in json format) and applies inputs, learning, 
 * [Headless training](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) with accelerated-time environment
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
 * (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
-* Experimental and a work in progress
+* Complete brain and state saved to ZIP for easy sharing/tweaking
 * Plugin system using Python
+* Experimental and a work in progress
 * Probably not the best way to do this! 😃
 
 #### Components:
