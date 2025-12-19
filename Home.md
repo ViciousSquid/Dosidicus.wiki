@@ -1,5 +1,5 @@
 What if a Tamagotchi had a neural network and could learn stuff?
-# Dosidicus electronicae Wiki
+# Dosidicus electronicus Wiki
 Digital pet squid with a dynamic neural network.
 
 [Design your own squid brain](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) with GUI tools and watch it evolve and learn!
