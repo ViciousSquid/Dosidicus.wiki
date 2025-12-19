@@ -2,15 +2,16 @@
 
 ### simulation engine overview:
 
-<img width="760" height="357" alt="image" src="https://github.com/user-attachments/assets/00791470-c5aa-41f1-9058-e042decfce4a" />
+Reads and writes neural networks (in json format) and applies inputs, learning, memories and neuron growth 
 
-Reads and writes neural networks in json format and applies inputs, learning, memories and neuron growth 
-
+* Supports custom brains with (potentially) an unlimited number of neurons
 * The network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
+* Automatically connects orphaned nodes
+* [Headless training](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) with accelerated-time environment
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
 * (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
 * Experimental and a work in progress
-* Supports plugins - some fun ones included!
+* Plugin system using Python
 * Probably not the best way to do this! 😃
 
 #### Components:
