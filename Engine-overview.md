@@ -4,6 +4,7 @@
 
 Reads and writes neural networks (in json format) and applies inputs, learning, memories and neuron growth 
 
+* Entirely CPU (No GPU)
 * Supports custom brains with (potentially) an unlimited number of neurons
 * The network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
 * Automatically connects orphaned nodes
