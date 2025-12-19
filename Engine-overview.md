@@ -2,7 +2,7 @@
 
 ### simulation engine overview:
 
-Reads and writes neural networks (in json format) and applies inputs, learning, memories and neuron growth 
+Respresents neural networks in **json** format and applies inputs, learning, memories and neuron growth 
 
 * Updates at 1 frame-per-second (1FPS)
 * [Headless training](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) available with accelerated-time environment
