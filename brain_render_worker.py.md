@@ -14,7 +14,7 @@ Draws connections with pulse effects, weight-based thickness, and directional in
 Draws neurons as circles, polygons, or special connector shapes
 Handles hover highlights and Hebbian animation effects
 
-####Animation Support:
+#### Animation Support:
 
 * Traveling activation pulses along connections
 * Ambient pulsing based on connection weight
