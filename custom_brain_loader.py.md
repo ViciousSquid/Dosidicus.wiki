@@ -1,5 +1,5 @@
  #### custom_brain_loader.py
-The brain architecture import/export system that allows custom neural network designs from the Brain Designer tool to be loaded into the live game. It handles parsing various brain file formats, applying the architecture to the running BrainWidget, and integrating with the save/load system so custom brains persist across game sessions. This is what makes the Brain Designer's output actually playable.
+The brain architecture import/export system that allows custom neural network designs from the Brain Designer tool to be loaded into the live simulation. It handles parsing various brain file formats, applying the architecture to the running BrainWidget, and integrating with the save/load system so custom brains persist across game sessions. This is what makes the Brain Designer's output actually playable.
 
 #### Global State Tracking:
 
