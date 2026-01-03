@@ -9,9 +9,9 @@ A background QThread dedicated to handling computationally expensive brain logic
 
 #### Neurogenesis Checks:
 
-Evaluates stress/novelty/reward triggers against configurable thresholds
-Emits `neurogenesis_result` signal with creation recommendations
-Handles emergency stress neuron creation when anxiety exceeds 90
+* Evaluates stress/novelty/reward triggers against configurable thresholds
+* Emits `neurogenesis_result` signal with creation recommendations
+* Handles emergency stress neuron creation when anxiety exceeds 90
 
 #### Hebbian Learning:
 
