@@ -11,6 +11,7 @@ The example_squids folder contains saved brains that have already accumulated so
 * Young squid with default brain type (7 core neurons)
 * ${\color{red}stress}$ neurons have developed in response to being extremely hungry in the past
 * ${\color{yellow}novelty}$ neurons have developed - positive experiences related to investigation/exploration
+* many connections (111!) - strong brain, highly responsive (high plasticity)
 * `novelty_object_investigation` has extremely high multiplier of 14 suggesting episodes of manic excitement
 
 
