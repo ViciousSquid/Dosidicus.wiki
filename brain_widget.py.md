@@ -5,7 +5,7 @@ This is the main neural network visualization and coordination hub. It serves as
 
 * Maintains the authoritative `state` dictionary with all neuron activations (hunger, happiness, anxiety, etc.)
 * Manages `weights` dictionary for connection strengths between neurons
-* Tracks `neuron_positions` for visualization layout
+* Tracks `neuron_positions` for [visualization](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) layout
 
 #### Worker Coordination:
 
