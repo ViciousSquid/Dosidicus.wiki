@@ -1,3 +1,5 @@
+_Not to be confused with [brain_render_worker.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py)_
+
 #### brain_worker.py
 A background QThread dedicated to handling computationally expensive brain logic that would otherwise block the UI. It operates on cached snapshots of brain state, processes tasks from a thread-safe queue, and emits results back to the main thread via signals. This separation keeps the simulation responsive even during complex Hebbian learning calculations or neurogenesis evaluations.
 
