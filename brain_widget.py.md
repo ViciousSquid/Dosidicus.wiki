@@ -15,14 +15,14 @@ This is the main neural network visualization and coordination hub. It serves as
 
 #### Subsystems Integrated:
 
-* `EnhancedNeurogenesis` for dynamic neuron creation
-* `ExperienceBuffer` for tracking learning experiences
+* [`EnhancedNeurogenesis`](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) for dynamic neuron creation
+* [`ExperienceBuffer`](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) for tracking learning experiences
 * `EnhancedBrainTooltips` for hover information
 * Animation style system (Vibrant, Subtle, etc.)
-* Brain state bridge for designer synchronization
+* Brain state bridge for [designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) synchronization
 
 #### Key Methods:
 
 * `update_brain_state(stats_dict)` — main entry point for stat updates from the game
-* `set_brain_worker()` — accepts external worker instance
+* `set_brain_worker()` — accepts external [worker](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) instance
 * `export_brain_state_for_designer()` — syncs state with the Brain Designer tool
