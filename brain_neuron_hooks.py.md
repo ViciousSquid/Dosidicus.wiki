@@ -8,9 +8,9 @@ The **sensory input** system that bridges game events to neuron activations. It 
 
 #### Plugin Integration:
 
-`register_handler(name, callable)` — allows plugins to add custom input neurons
-`unregister_handler(name)` — removes custom handlers (built-ins protected)
-Merges plugin handlers with built-in ones at runtime
+* `register_handler(name, callable)` — allows plugins to add custom input neurons
+* `unregister_handler(name)` — removes custom handlers (built-ins protected)
+* Merges plugin handlers with built-in ones at runtime
 
 #### Event Tracking:
 
