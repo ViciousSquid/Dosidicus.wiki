@@ -1,3 +1,5 @@
+_Not to be confused with [brain_worker.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)_
+
 #### brain_render_worker.py (938 lines)
 An offscreen rendering engine running in its own QThread that paints the entire brain visualization to a QImage buffer. The main thread simply blits this cached image during paintEvent, dramatically improving UI responsiveness. The worker receives immutable state snapshots and handles all the complex drawing logic—connections with animated pulses, neurons with various shapes, localized labels, and visual effects for learning events.
 
