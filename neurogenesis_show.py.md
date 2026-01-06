@@ -61,5 +61,5 @@ Fires when:
 - `reset_events()` – clears history for **new game** or **load save**.
 
 
-#### TL;DR
+### TL;DR
 `neurogenesis_show.py` is the **marketing department** of the neuron factory: it **sprinkles confetti** (dramatic names, longer pulses, extra neurons on cool moments) while **never overruling** the real biologist downstairs—unless the player explicitly turns off the show, in which case it **vanishes silently**.
