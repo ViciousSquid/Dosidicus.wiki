@@ -9,10 +9,10 @@ An offscreen rendering engine running in its own QThread that paints the entire 
 
 #### Rendering Pipeline:
 
-`request_render(state)` — throttled to ~10 FPS maximum
-Draws connections with pulse effects, weight-based thickness, and directional indicators
-Draws neurons as circles, polygons, or special connector shapes
-Handles hover highlights and Hebbian animation effects
+`request_render(state)` — throttled to 10 FPS
+* Draws connections with pulse effects, weight-based thickness, and directional indicators
+* Draws neurons as circles, polygons, or special connector shapes
+* Handles hover highlights and Hebbian animation effects
 
 #### Animation Support:
 
