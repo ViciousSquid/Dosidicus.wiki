@@ -9,9 +9,9 @@ This is the main neural network visualization and coordination hub. It serves as
 
 #### Worker Coordination:
 
-Receives an external `BrainWorker` via `set_brain_worker()` (avoids duplicate thread creation)
-Owns a `BrainRenderWorker` for offscreen rendering
-Coordinates signal/slot connections between workers and UI
+* Receives an external `BrainWorker` via `set_brain_worker()` (avoids duplicate thread creation)
+* Owns a `BrainRenderWorker` for offscreen rendering
+* Coordinates signal/slot connections between workers and UI
 
 #### Subsystems Integrated:
 
