@@ -6,7 +6,7 @@ A background QThread dedicated to handling computationally expensive brain logic
 #### Task Queue System:
 
 * Uses thread-safe `Queue` for task dispatch
-* Processes three task types: `neurogenesis`, `hebbian`, `state_update`
+* Processes three task types: [`neurogenesis`](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis), [`hebbian`](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning), `state_update`
 * Supports pause/resume for game state changes
 
 #### Neurogenesis Checks:
