@@ -23,6 +23,6 @@ Coordinates signal/slot connections between workers and UI
 
 #### Key Methods:
 
-`update_brain_state(stats_dict)` — main entry point for stat updates from the game
-`set_brain_worker()` — accepts external worker instance
-`export_brain_state_for_designer()` — syncs state with the Brain Designer tool
+* `update_brain_state(stats_dict)` — main entry point for stat updates from the game
+* `set_brain_worker()` — accepts external worker instance
+* `export_brain_state_for_designer()` — syncs state with the Brain Designer tool
