@@ -1,6 +1,6 @@
-`neurogenesis_show.py` is the **“showman” layer** that wraps the real `EnhancedNeurogenesis` engine and adds **player-facing spectacle** without touching any of the underlying biology, caps, or cooldown logic. The wrapper is enabled by default (via config.ini) and is meant to make neurogenesis more fun/game-like and less biologically accurate. 
+`neurogenesis_show.py` is the **“showman” layer** that wraps the real `EnhancedNeurogenesis` engine and adds **player-facing spectacle** without touching any of the underlying biology, caps, or cooldown logic. The wrapper is enabled by default (via config.ini) and is meant to make neurogenesis more fun/game-like versus biologically accurate. 
 
-Disable the wrapper and neurogenesis will behave in a more scientifically accurate way (better suited for actual biological/neuro experiments)
+Disable the wrapper and neurogenesis will behave in a **more scientifically accurate way** (better suited for actual biological/neuro experiments)
 
 #### 1. Guarantee the player *sees* a neuron
 
@@ -45,7 +45,7 @@ Returns `True` if one was actually spawned (respects cooldown & config flag).
 `set_callbacks(on_dramatic_neuron=…, on_event_triggered=…)`  
 Fires when:  
 - a showman neuron is actually spawned, or  
-- any `NeurogenesisEvent` is recorded—useful for Steam trophies, progress bars, etc.
+- any `NeurogenesisEvent` is recorded
 
 #### 6. Config-aware passthrough
 
