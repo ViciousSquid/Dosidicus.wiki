@@ -8,7 +8,7 @@ Respresents neural networks in **json** format and applies inputs, learning, mem
 * [Headless training](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) available with accelerated-time environment
 * Supports custom brains with (potentially) an unlimited number of neurons
 * The network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
-* Automatically detects connects orphaned nodes and integrates them
+* Automatically detects orphaned nodes and integrates them
 * Pruning of redundant neurons and weights (can be toggled off)
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
 * (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
