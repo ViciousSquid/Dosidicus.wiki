@@ -1,6 +1,12 @@
 The <strong>Network Tab</strong> provides a live, visual representation of the overall structure and health of the neural network in real-time. 
 
-<img src="https://github.com/user-attachments/assets/c7ec1939-1d71-4087-9b7f-5a7c2a1d0188" width="600">
+<img src="https://github.com/user-attachments/assets/0e5ecc7e-9b15-47d7-a454-276769635b58" width="600">
+
+
+- Each neural network is unique and randomly generated (with rules) when the squid is hatched
+- Red lines represent Excitory (positive) connections between neurons
+- Green lines represent Inhibitory (negative) connections
+- The thicker the line, the stronger the connection
 
 
 
