@@ -6,8 +6,6 @@ This colour will be added to your save file and will persist across play session
 
 --------------
 
-## 
+<img src="https://github.com/user-attachments/assets/901805e2-48c1-4c44-b9bd-0b8e2d363000" width="400">
 
- The `Statistics` tab of the brain window allows tracking squid age, distance swam, food eaten and more!
-
-Raise multiple squids and see which one has the best stats
+**ml** (Millennial) is an available language
