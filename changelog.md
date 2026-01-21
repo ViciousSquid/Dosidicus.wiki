@@ -1,5 +1,11 @@
 ### version 2.6.1.0
-18 Dec 2025
+
+`21 Jan 2026`
+
+#### build 1219
+* Translation files for 7 languages: _English_, _French_, _Spanish_, _German_, _Chinese_, _Japanese_, _Millennial_
+
+`18 Dec 2025`
 
 #### build 1218 **Milestone 2** Release 
 * Integrated Designer into Brain Tool
@@ -12,7 +18,7 @@
 -------------------
 
 ### version 2.6.0.3
-11 Dec 2025
+`11 Dec 2025`
 
 * Added FEED, CLEAN, MEDICINE buttons to UI
 * Added 5 example [custom brains](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.2_latest_release/custom_brains)
@@ -24,7 +30,7 @@
 -------------------
 
 ### version 2.6.0.2
-8 Dec 2025
+`8 Dec 2025`
 
 * NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create your own custom squid brains!
 * NEW: 5 custom brain templates that can be edited however you like [[dir](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.1_latest_release/custom_brains)]
@@ -33,7 +39,7 @@
 -------------------
 
 ### version 2.5.0.0
-3 Dec 2025
+`3 Dec 2025`
 
 * New [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/SaveViewer.html)
 * Added 8 additional plant decorations & associated stats
@@ -46,7 +52,7 @@
 -------------------
 
 ### version 2.4.5.1 _patch_
-25 Nov 2025
+`25 Nov 2025`
 
 * [Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) update - Neurogenesis and hebbian calculations now in own thread so UI remains responsive
 * **New**: Improved [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin!!
@@ -60,7 +66,7 @@
 -------------------
 
 ### version 2.4.5.0
-15 Nov 2025
+`15 Nov 2025`
 
 * Improved [plugin manager](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
 * Massively overhauled and [improved](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) neurogenesis
@@ -76,7 +82,7 @@
 -------------------
 
 ### version 2.4.4.1
-04 Sept 2025
+`04 Sept 2025`
 
 * Code cleanup and stability improvements
 * WIP: Track statistics such as squid age, distance travelled, total foods eaten, etc
