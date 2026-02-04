@@ -29,7 +29,7 @@ Each recorded experience is captured as an ExperienceContext object, which is a 
 * `trigger_type` - The general category of the event: `novelty`, `stress`, or `reward`.
 * `outcome`	- The result of the experience: `positive`, `negative`, or `neutral`.
 * `active_neurons`	A dictionary of all current neuron activations (e.g., {`hunger`: 20, `anxiety`: 85}).
-* `recent_actions`	A list of recent actions taken by the organism (e.g., [`approach_plant`, `hide`]).
+* `recent_actions`	A list of recent actions taken by the squid (e.g., [`approach_plant`, `hide`]).
 * `environmental_state`	Key external facts at the time (e.g., {`food_count`: 0, `has_rock`: True}).
 
 
