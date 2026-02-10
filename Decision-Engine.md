@@ -2,9 +2,9 @@
 
 ## Overview
 
-The **Decision Engine** is the core action-selection system for Dosidicus. It is responsible for selecting and executing behavior based on the squid’s *current neural state*, *physiological drives*, *memory influences*, and *personality modifiers*. Unlike traditional game AI systems (finite-state machines, behavior trees, or rule stacks), the Decision Engine is **neural-first**: it does not directly reason about the world. Instead, *all perception and context must flow through the brain*.
+The **Decision Engine** is the core action-selection system for Dosidicus. It is responsible for selecting and executing behavior based on the squid’s *current neural state*, *physiological drives*, *memory influences*, and *personality modifiers*. Unlike traditional game AI systems (finite-state machines, behaviour trees, or rule stacks), the Decision Engine is **neural-first**: it does not directly reason about the world. Instead, *all perception and context must flow through the brain*.
 
-In practical terms, this means behavior is not scripted. It **emerges** from continuous internal signals competing for expression.
+In practical terms, this means behaviour is not scripted. It **emerges** from continuous internal signals competing for expression.
 
 The engine is designed to be:
 
@@ -20,7 +20,7 @@ The engine is designed to be:
 
 The Decision Engine treats the brain as the **single source of truth**. It does not perform manual world queries (e.g. checking for food, scanning objects) to *decide* what to do. Instead, it consumes:
 
-* Perceptual neuron outputs (via `BrainNeuronHooks`)
+* Perceptual neuron outputs (via [`BrainNeuronHooks`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_hooks.py))
 * Internal state neurons (hunger, anxiety, curiosity, etc.)
 * Learned and persistent neural values
 
@@ -32,11 +32,11 @@ Actions are not triggered by rules. Instead, all candidate actions receive **wei
 
 ### Modulation, Not Commands
 
-Memory and personality do not issue instructions. They *bias* behavior by scaling weights. This ensures:
+Memory and personality do not issue instructions. They *bias* behaviour by scaling weights. This ensures:
 
 * Memories influence but do not dominate
 * Personalities remain relevant in all contexts
-* New behaviors automatically inherit modulation
+* New behaviours automatically inherit modulation
 
 ---
 
@@ -48,7 +48,7 @@ The decision process is executed in six structured stages.
 
 ### 1. Perceptual & Brain State Construction
 
-All perceptual input is retrieved via `BrainNeuronHooks`:
+All perceptual input is retrieved via [`BrainNeuronHooks`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_hooks.py):
 
 * Temporal sensors are decayed each tick
 * No manual perception checks are allowed
@@ -137,7 +137,7 @@ Memory multipliers are applied to relevant actions, biasing selection without en
 
 #### Personality Modifiers
 
-Personalities act as **gain controls**:
+[Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality) act as **gain controls**:
 
 * **Adventurous**: boosts exploration and play
 * **Timid**: suppresses exploration, amplifies comfort-seeking
@@ -145,11 +145,11 @@ Personalities act as **gain controls**:
 * **Lazy**: suppresses energetic actions
 * **Energetic**: boosts play and exploration
 
-Personality does not define behavior — it shapes *how strongly* drives express themselves.
+Personality does not define behaviour — it shapes *how strongly* drives express themselves.
 
 #### Anxiety Coupling
 
-High anxiety further amplifies comfort-seeking behavior, creating feedback between affect and action selection.
+High anxiety further amplifies comfort-seeking behaviour, creating feedback between affect and action selection.
 
 ---
 
@@ -169,7 +169,7 @@ This signal can be used for:
 * Animation blending
 * UI visualization
 * Learning-rate modulation
-* Behavioral hesitation
+* Behavioural hesitation
 
 ---
 
@@ -181,7 +181,7 @@ Key principles:
 
 * Execution respects neural intent
 * World scanning is minimized
-* Fallback behaviors preserve personality flavor
+* Fallback behaviours preserve personality flavour
 
 Execution returns a *descriptive outcome string*, not just an action label, enabling rich UI feedback.
 
@@ -211,13 +211,13 @@ This trace is exposed to the Brain Tool UI for inspection and debugging.
 
 * A neural-modulated action selection system
 * Continuous and explainable
-* Designed for emergent behavior
+* Designed for emergent behaviour
 * Compatible with learning extensions
 
 ### It Is Not:
 
 * A finite-state machine
-* A behavior tree
+* A behaviour tree
 * A planner or lookahead system
 * A reinforcement learner (yet)
 
@@ -238,6 +238,6 @@ The hardest architectural work — unified perception, continuous competition, a
 
 ## Summary
 
-The Decision Engine forms the behavioral core of Dosidicus. By enforcing neural authority, continuous competition, and modulation-based influence, it produces behavior that is adaptive, interpretable, and personality-consistent — without relying on brittle scripts or hard-coded modes.
+The Decision Engine forms the behavioural core of Dosidicus. By enforcing neural authority, continuous competition, and modulation-based influence, it produces behaviour that is adaptive, interpretable, and personality-consistent — without relying on brittle scripts or hard-coded modes.
 
 It is not merely a controller, but a foundation for a growing cognitive system.
