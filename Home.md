@@ -17,10 +17,9 @@ _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com
 
 
 - [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)
+- [**Decision Engine**](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
-- [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
 - [brain_worker.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)
-- [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
 - [squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)
 - [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
