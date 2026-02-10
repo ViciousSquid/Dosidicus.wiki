@@ -45,7 +45,7 @@ _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com
 #
 
 #### Autonomous Behaviour:
-* The squid makes autonomous decisions based on current state (hunger, sleepiness, etc.).
+* The squid [makes autonomous decisions based on current state](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) (hunger, sleepiness, etc.).
 * Implements a [vision](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system) cone for food detection, simulating realistic foraging behavior.
 * [Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) algorithm runs every 30 seconds (configurable)
 * [Experiences](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) from short-term and long-term [memory](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py) can influence [decision-making](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
