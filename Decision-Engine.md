@@ -2,7 +2,9 @@
 
 ## Overview
 
-The **Decision Engine** is the core action-selection system for Dosidicus. It is responsible for selecting and executing behavior based on the squid’s *current neural state*, *physiological drives*, *memory influences*, and *personality modifiers*. Unlike traditional game AI systems (finite-state machines, behaviour trees, or rule stacks), the Decision Engine is **neural-first**: it does not directly reason about the world. Instead, *all perception and context must flow through the brain*.
+The **Decision Engine** is the core action-selection system for Dosidicus. It is responsible for selecting and executing behaviour based on the squid’s *current neural state*, *physiological drives*, *memory influences*, and *personality modifiers*. 
+
+Unlike traditional game AI systems (finite-state machines, behaviour trees, or rule stacks), the Decision Engine is **neural-first**: it does not directly reason about the world. Instead, *all perception and context must flow through the brain*.
 
 In practical terms, this means behaviour is not scripted. It **emerges** from continuous internal signals competing for expression.
 
