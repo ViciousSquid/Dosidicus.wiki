@@ -31,7 +31,7 @@
 BrainWorker ──────────┐
                       │
                       ▼
-                 BrainWidget ──────▶ **Squid**
+                 BrainWidget ──────▶ Squid
                       ▲
                       │
 BrainRenderWorker ────┘
