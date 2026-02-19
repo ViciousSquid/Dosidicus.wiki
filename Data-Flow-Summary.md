@@ -20,9 +20,9 @@
 
 | Worker | Responsibility | Output |
 |--------|----------------|--------|
-| **BrainWorker** | Hebbian learning, Neurogenesis | Signals → BrainWidget |
-| **BrainRenderWorker** | Offscreen painting | QImage → paintEvent |
-| **NeuronOutputMonitor** | Threshold checks | Hooks → Squid behaviors |
+| [**BrainWorker**](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) | Hebbian learning, Neurogenesis | Signals → BrainWidget |
+| [**BrainRenderWorker**](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py) | Offscreen painting | QImage → paintEvent |
+| [**NeuronOutputMonitor**](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_outputs.py) | Threshold checks | Hooks → Squid behaviors |
 
 ---
 
@@ -31,7 +31,7 @@
 BrainWorker ──────────┐
                       │
                       ▼
-                 BrainWidget ──────▶ Squid
+                 BrainWidget ──────▶ **Squid**
                       ▲
                       │
 BrainRenderWorker ────┘
