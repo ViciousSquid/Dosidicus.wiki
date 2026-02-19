@@ -145,16 +145,6 @@ Achievements are implemented via the [achievements plugin](https://github.com/Vi
 
 ---
 
-## 🔐 Secret Category (3)
-
-| Icon | Name | Condition | Points | Tier |
-|------|------|-----------|--------|------|
-| 🦉 | Night Owl | Play between midnight and 4 AM | 15 | 2 |
-| 🐦 | Early Bird | Play between 5 AM and 7 AM | 15 | 2 |
-| 🗓️ | Weekend Warrior | Play on both Saturday and Sunday | 20 | 2 |
-
----
-
 ## 🔬 Meta Category (3)
 
 | Icon | Name | Condition | Points | Tier |
