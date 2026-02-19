@@ -9,8 +9,8 @@ This is the main neural network visualization and coordination hub. It serves as
 
 #### Worker Coordination:
 
-* Receives an external `BrainWorker` via `set_brain_worker()` (avoids duplicate thread creation)
-* Owns a `BrainRenderWorker` for offscreen rendering
+* Receives an external [`BrainWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) via `set_brain_worker()` (avoids duplicate thread creation)
+* Owns a [`BrainRenderWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py) for offscreen rendering
 * Coordinates signal/slot connections between workers and UI
 
 #### Subsystems Integrated:
@@ -18,7 +18,7 @@ This is the main neural network visualization and coordination hub. It serves as
 * [`EnhancedNeurogenesis`](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) for dynamic neuron creation
 * [`ExperienceBuffer`](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) for tracking learning experiences
 * `EnhancedBrainTooltips` for hover information
-* Animation style system (Vibrant, Subtle, etc.)
+* Theming with animation styles (Vibrant, Subtle, etc.)
 * Brain state bridge for [designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) synchronization
 
 #### Key Methods:
