@@ -8,7 +8,7 @@ Manual editing of the Config file still works but is not recommended
 
 <h4>[General]</h4>
 
-`language`: = `en`  (Default) - Can be `es` (Spanish) or `fr` (French)
+`language`: = `en`  (Default) - Can be `de`, `en`, `es`, `fr`, `ja`, `ml` or `zh`
 
 <h4>[Debug]</h4> 
 
