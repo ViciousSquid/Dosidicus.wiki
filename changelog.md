@@ -1,3 +1,9 @@
+### version 2.6.1.1
+`22 Feb 2026`
+* Added `linux_setup.sh`
+
+-------------------------
+
 ### version 2.6.1.0
 
 `21 Jan 2026`
