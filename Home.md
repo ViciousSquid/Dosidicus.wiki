@@ -38,8 +38,9 @@ _Created by ViciousSquid_ | Powered by `STRINg` | [Changelog](https://github.com
 
 
 
-### Environment: 
+### Other things: 
 - [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
+- [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory)
 
 ------------------------------------
 #
