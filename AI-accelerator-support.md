@@ -1,6 +1,6 @@
 #### New in v2.6.1.2_onnx (experimental)
 
-Enable hardware acceleration for neural calculations(much faster on GPUs and NPUs) by changing one line in `config.ini`:
+Enable hardware acceleration for neural calculations (faster on GPUs and NPUs) by changing one line in `config.ini`:
 
 
 ```
