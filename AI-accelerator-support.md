@@ -1,4 +1,4 @@
-#### New in v2.6.1.2_onnx
+#### New in v2.6.1.2_onnx (experimental)
 
 in the config.ini file: 
 
