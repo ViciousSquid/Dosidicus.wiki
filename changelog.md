@@ -1,8 +1,6 @@
 ### version 2.6.1.2_onnx
 `23 Feb 2026`
-* NEW: optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - auto-selects `DirectML`, `OpenVINO`, `QNN` or `numpy` (CPU) 
-
-If no packages are installed, silently defaults to `NumPy`. _This is an experimental feature_
+* NEW: optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - auto-selects `DirectML`, `OpenVINO`, `QNN` or `numpy` (CPU) - if no packages are installed, silently defaults to `NumPy`. _This is an experimental feature_
 
 * FIXED: Hebbian timers weren't in sync
 
