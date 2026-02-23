@@ -1,6 +1,8 @@
 #### New in v2.6.1.2_onnx (experimental)
 
-[compute_backend.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_onnx/src/compute_backend.py) facilitates hardware acceleration for neural calculations by changing one line in `config.ini`:
+[compute_backend.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_onnx/src/compute_backend.py) facilitates hardware acceleration for neural calculations by changing one line:
+
+in `config.ini`:
 
 
 ```
