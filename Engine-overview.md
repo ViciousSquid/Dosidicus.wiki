@@ -6,6 +6,8 @@
 
 Small neural networks (**json** format) with applied inputs, learning, memories and neuron growth 
 
+* **No Tensorflow, No Pytorch**
+* Rejects the standard "black box" approach in favour of transparent, biologically inspired learning.
 * Supports custom brains with (potentially) an unlimited number of neurons -- soft capped at 100
 * The network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
 * Automatically detects orphaned nodes and integrates them
@@ -13,6 +15,7 @@ Small neural networks (**json** format) with applied inputs, learning, memories 
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
 * (Questionably) efficient (_[decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) is 15KB_) and **[threaded](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)**
 * Complete brain and state saved to ZIP for easy sharing/tweaking
+* Beta support for [AI accelerators](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support)
 * Plugin system using Python
 * Experimental and a work in progress
 * Probably not the best way to do this! 😃
