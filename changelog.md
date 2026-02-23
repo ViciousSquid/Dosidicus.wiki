@@ -6,7 +6,7 @@
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - _attempts to convert a Dosidicus brain.json to Keras v3 (experimental)_
 
 * Improved Brain Tool short-term and long-term memory tabs: more verbose memories
-* Random squid facts can occasionally appear in status bar
+* Random H**umboldt squid facts** can occasionally appear in status bar
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 
 
