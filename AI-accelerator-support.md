@@ -35,7 +35,10 @@ Linux | _NVIDIA GPUs_ | `pip install onnxruntime-gpu`
 Linux | _AMD GPUs_ | Use the ROCm/MIGraphX build (see [ONNX Runtime docs](https://onnxruntime.ai/docs/execution-providers/MIGraphX-ExecutionProvider.html))
 
 ```
+
 If no package is installed, the default `numpy` will be used (neural calculations performed on CPU)
+
+If failure print to the console and fall back to default `numpy`
 ```
 
 -------------------------------
