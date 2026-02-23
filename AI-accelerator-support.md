@@ -1,6 +1,6 @@
 #### New in v2.6.1.2_onnx (experimental)
 
-in the config.ini file: 
+Enable hardware acceleration for neural calculations(much faster on GPUs and NPUs) by changing one line in `config.ini`:
 
 
 ```
@@ -16,15 +16,21 @@ backend = numpy
 
 ---------------------------------
 
-(requires: `pip install onnxruntime`)
+requires package to be installed (example `pip install onnxruntime`)
 
-(for DirectML/NPU on Windows: `pip install onnxruntime-directml`)
+#### Recommended packages by platform
 
-(for 8CX/Snapdragon on Windows: `pip install onnxruntime-qnn`)
+Windows | _NVIDIA + AMD + Intel GPU + NPU (DirectML)_ | `pip install onnxruntime-directml`
 
-(for NVIDIA on Windows + Linux: `pip install onnxruntime-gpu`)
+Windows | _NVIDIA only (maximum CUDA performance)_ | `pip install onnxruntime-gpu`
 
-Falls back to numpy silently if `onnxruntime` is not installed.
+Windows | _Qualcomm 8CX / Snapdragon (NPU)_ | `pip install onnxruntime-qnn`
+
+macOS | _Apple Silicon (M1–M4) and Intel Macs_ | `pip install onnxruntime`
+
+Linux | _NVIDIA GPUs_ | `pip install onnxruntime-gpu`
+
+Linux | _AMD GPUs_ | Use the ROCm/MIGraphX build (see [ONNX Runtime docs](https://onnxruntime.ai/docs/execution-providers/MIGraphX-ExecutionProvider.html))
 
 -------------------------------
 
