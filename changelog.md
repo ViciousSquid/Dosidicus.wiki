@@ -15,7 +15,10 @@
 
 ### version 2.6.1.1
 `20 Feb 2026`
+
+### Milestone 2
 * Added `linux_setup.sh`
+* [Stable release build](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.6.1.0) 
 
 -------------------------
 
@@ -25,6 +28,7 @@
 
 #### build 1219
 * Translation files for 7 languages: _English_, _French_, _Spanish_, _German_, _Chinese_, _Japanese_, _Millennial_
+* Stable release for Windows
 
 `18 Dec 2025`
 
