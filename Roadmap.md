@@ -2,9 +2,11 @@
 
 GOAL: When a squid meets another squid via [multiplayer](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_LatestVersion/plugins/multiplayer), it has a small chance of coming back with a small egg `(images/egg.png)` which the squid will guard closely and **stop eating until he dies** , becoming a memorial `(images/memorial.png)` decoration object which cannot be deleted.
 
-The player is given no opportunity to save the squid, but existing saves can be restored
+The player is given no opportunity to save the squid, but existing saves can be restored. 
 
-The brain resets and "a squid is hatching!" begins again. This makes **every multiplayer activation potentially dooming for every squid**.
+A new random brain is generated and "a squid is hatching!" displays again. This makes **every multiplayer activation potentially dooming for every squid**.
+
+This would create a definitive "end game" goal
 
 Part of the uuid of the squid that died could live on in the new squid
 
