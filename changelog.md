@@ -4,6 +4,8 @@
 
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 
+* GOT A TATTOO to celebrate 2 years of this project!
+
 <img src="https://github.com/user-attachments/assets/fe50e8d8-cb76-4b20-830a-ea6af28bb608" width="250">
 
 
