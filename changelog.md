@@ -2,7 +2,7 @@
 `23 Feb 2026`
 * NEW: optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - auto-selects `DirectML`, `OpenVINO`, `QNN` or `numpy` (CPU) - if no packages are installed, silently defaults to `NumPy`. _This is an experimental feature_
 
-* FIXED: BrainTool Hebbian timers weren't in sync
+* FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 
 -------------------------
 
