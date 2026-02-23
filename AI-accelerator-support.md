@@ -26,7 +26,7 @@ Windows | _NVIDIA + AMD + Intel GPU + NPU (DirectML)_ | `pip install onnxruntime
 
 Windows | _NVIDIA only (maximum CUDA performance)_ | `pip install onnxruntime-gpu`
 
-Windows | _Qualcomm 8CX / Snapdragon (NPU)_ | `pip install onnxruntime-qnn`
+Windows | _Qualcomm 8CX / SQX / Snapdragon (NPU)_ | `pip install onnxruntime-qnn`
 
 macOS | _Apple Silicon (M1–M4) and Intel Macs_ | `pip install onnxruntime`
 
