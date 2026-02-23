@@ -1,6 +1,6 @@
 ### version 2.6.1.2_onnx
 `23 Feb 2026`
-* Added (optional) [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - will attempt to autoselect from `DirectML`, `OpenVINO`, `QNN`, or `numpy` (CPU). 
+* Added (optional) [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - auto-selects `DirectML`, `OpenVINO`, `QNN`, or `numpy` (CPU). 
 
 If no packages are installed, it silently defaults to `NumPy`.
 
