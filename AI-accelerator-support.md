@@ -22,7 +22,7 @@ backend = numpy
 
 (for 8CX/Snapdragon on Windows: `pip install onnxruntime-qnn`)
 
-(for NVIDIA on Windows/Linux: `pip install onnxruntime-gpu`)
+(for NVIDIA on Windows + Linux: `pip install onnxruntime-gpu`)
 
 Falls back to numpy silently if `onnxruntime` is not installed.
 
