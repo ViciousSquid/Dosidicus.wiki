@@ -16,7 +16,7 @@ backend = numpy
 
 ---------------------------------
 
-requires package to be installed (example `pip install onnxruntime`)
+requires package to be installed (see below:)
 
 #### Recommended packages by platform
 
