@@ -4,7 +4,7 @@
 
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 
-Small neural networks (**json** format) with applied inputs, learning, memories and neuron growth 
+Small neural networks ([custom **json** format](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_tattoo/headless#brain-json-format)) with applied inputs, learning, memories and neuron growth 
 
 * **No Tensorflow, No Pytorch**
 * Rejects the standard "black box" approach in favour of transparent, biologically inspired learning.
