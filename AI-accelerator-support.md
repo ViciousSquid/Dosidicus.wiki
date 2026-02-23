@@ -38,6 +38,7 @@ Linux | _AMD GPUs_ | Use the ROCm/MIGraphX build (see [ONNX Runtime docs](https:
 
 If no package is installed, the default `numpy` will be used (neural calculations performed on CPU)
 Any failure conditions will print to the console and we fall back to default `numpy`
+Detection should happen automatically.       ONNX SUPPORT IS NEW AND EXPERIMENTAL
 ```
 
 -------------------------------
