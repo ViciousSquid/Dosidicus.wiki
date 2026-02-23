@@ -1,5 +1,5 @@
 #### New in v2.6.1.2_onnx
-Added support for hardware AI accelerators via ONNX Runtime
+Support for hardware AI accelerators via ONNX Runtime
 
 in the config.ini file: 
 
