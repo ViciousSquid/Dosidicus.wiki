@@ -18,6 +18,7 @@ FROM LEFT TO RIGHT:
 5. -- Clear all connections
 6. -- Quick-generate a network from template
 
+--------------------------------------
 
 If designer mode is launched from within the simulation (default behaviour):
 
@@ -27,6 +28,8 @@ If designer mode is launched from within the simulation (default behaviour):
 ```
 Some buttons will not be available if the designer is launched standalone (main.py -designer)
 ```
+
+---------------------------------
 #### CONTROLS:
 
 * <img src="https://github.com/user-attachments/assets/0f9eb326-eee9-4ada-a1a9-2d70d4770765" width="100"> to add a neuron
