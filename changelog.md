@@ -3,7 +3,7 @@
 
 * NEW: optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - auto-selects `DirectML`, `OpenVINO`, `QNN` or `numpy` (CPU) - if no packages are installed, silently defaults to `NumPy`. _Experimental, disabled by default_
 
-* NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_tattoo/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - attempts to convert a Dosidicus brain.json to Keras v3 (experimental)
+* NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - attempts to convert a Dosidicus brain.json to Keras v3 (experimental)
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 
 
