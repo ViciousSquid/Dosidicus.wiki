@@ -1,4 +1,4 @@
-#### Access the neuron laboratory by double clicking on any neuron in the network view, or using the View menu (View > Neuron Laboratory)
+#### Access the neuron laboratory by double clicking on any neuron in the network view
 
 It can be used to inspect individual neurons. The 'Edit Sandbox' tab allows direct adjustment of the live brain state. 
 
