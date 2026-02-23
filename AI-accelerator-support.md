@@ -14,7 +14,7 @@ backend = numpy
 -    `numpy`  - default, no extra dependencies
 -    `onnx`   - enables hardware AI accelerator support via ONNX Runtime
 
-auto-selects DirectML, OpenVINO, QNN, or falls back to numpy if no runtime is present.
+auto-selects `DirectML`, `OpenVINO`, `QNN`, or falls back to `numpy` if no runtime is present.
 
 ---------------------------------
 
