@@ -1,5 +1,4 @@
 #### New in v2.6.1.2_onnx
-Support for hardware AI accelerators via ONNX Runtime
 
 in the config.ini file: 
 
@@ -12,8 +11,8 @@ backend = numpy
 
 
  Options:
--    numpy  - default, no extra dependencies
--    onnx   - enables hardware AI accelerator support via ONNX Runtime
+-    `numpy`  - default, no extra dependencies
+-    `onnx`   - enables hardware AI accelerator support via ONNX Runtime
 
 *  (requires: `pip install onnxruntime`)
 
