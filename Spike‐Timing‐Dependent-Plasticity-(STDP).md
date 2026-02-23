@@ -1,12 +1,14 @@
 # ToDo: STDP Implementation
 
+```
+NOTE: As of v2.6.1.2 STDP is NOT currently implemented due to being beyond the (current) needs for this project
+Here's a guide for forkers/cloners/contributors anyway x
+```
 ## Overview
 
-This document describes the Spike-Timing-Dependent Plasticity (STDP) implementation for the Dosidicus-2 neural network simulation. STDP adds **temporal causality** to learning, enabling the squid to learn cause-and-effect relationships rather than just correlations.
+This document describes Spike-Timing-Dependent Plasticity (STDP) implementation which will add **temporal causality** to learning, enabling the squid to learn cause-and-effect relationships rather than just correlations.
 
 ## What is STDP?
-
-### The Biological Inspiration
 
 In biological neurons, the timing of action potentials (spikes) relative to each other determines whether synaptic connections strengthen or weaken:
 
