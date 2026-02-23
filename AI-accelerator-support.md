@@ -18,7 +18,7 @@ backend = numpy
 *  (requires: `pip install onnxruntime`)
 
 * (for DirectML/NPU on Windows: `pip install onnxruntime-directml`)
-* (for Snapdragon: `pip install onnxruntime-qnn`
+* (for 8CX/Snapdragon on Windows: `pip install onnxruntime-qnn`
 
 Falls back to numpy silently if `onnxruntime` is not installed.
 
