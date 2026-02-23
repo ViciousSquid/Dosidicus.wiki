@@ -4,6 +4,8 @@
 
 If no packages are installed, it silently defaults to `NumPy`.
 
+This is an experimental feature
+
 -------------------------
 
 
