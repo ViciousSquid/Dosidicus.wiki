@@ -1,7 +1,7 @@
 ### version 2.6.1.2
 `23 Feb 2026`
 
-* Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - `DirectML`, `OpenVINO`, `QNN` or `numpy` (CPU) - if no packages are installed, silently defaults to `NumPy`. _Experimental, disabled by default_
+* Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - _Experimental, disabled by default_
 
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - _attempts to convert a Dosidicus brain.json to Keras v3 (experimental)_
 
@@ -18,7 +18,7 @@
 
 ### Milestone 2
 * Added `linux_setup.sh`
-* [Stable release build](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.6.1.0) 
+* Code optimisations & bug fixes
 
 -------------------------
 
@@ -28,7 +28,7 @@
 
 #### build 1219
 * Translation files for 7 languages: _English_, _French_, _Spanish_, _German_, _Chinese_, _Japanese_, _Millennial_
-* Stable release for Windows
+* [Stable release for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.6.1.0)
 
 `18 Dec 2025`
 
