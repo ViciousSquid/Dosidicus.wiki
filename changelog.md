@@ -5,11 +5,6 @@
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_tattoo/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - attempts to convert a Dosidicus brain.json to Keras v3 (experimental)
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 
-### **AUTHOR GOT A TATTOO** to celebrate 2 years of this project!
-
-<img src="https://github.com/user-attachments/assets/fe50e8d8-cb76-4b20-830a-ea6af28bb608" width="250">
-
-  <a href="https://www.buymeacoffee.com/vicioussquid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 -------------------------
 
@@ -118,3 +113,9 @@
 Milestone 1
 
 **Initial stable release**
+
+### **AUTHOR GOT A TATTOO** to celebrate 1 year of this project!
+
+<img src="https://github.com/user-attachments/assets/fe50e8d8-cb76-4b20-830a-ea6af28bb608" width="250">
+
+  <a href="https://www.buymeacoffee.com/vicioussquid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
