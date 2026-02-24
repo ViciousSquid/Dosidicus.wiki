@@ -7,7 +7,7 @@ Small neural networks ([custom **json** format](https://github.com/ViciousSquid/
 
 * **No Tensorflow, No Pytorch**
 * Rejects the standard "black box" approach in favour of transparent, biologically inspired learning.
-* We **start with 8 neurons** ; the network can grow via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-train via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
+* We **start with 8 neurons** ; the network grows via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-trains via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
 * Randomly generate neural connections for each squid
 * Automatic **pruning** of redundant neurons and weights (can be turned off)
 * [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
