@@ -30,6 +30,50 @@
 
 ---------------------------------
 
+### Architecture Diagram
+
+                               ┌───────────────────────┐
+                               │       main.py         │
+                               │  Application Entry    │
+                               └────────────┬──────────┘
+                                            │
+                                            ▼
+                      ┌─────────────────────────────────────┐
+                      │           Engine Core / Loop        │
+                      │                                     │
+                      │  • Game update tick (frame loop)    │
+                      │  • Calls Decision Engine            │
+                      │  • Processes actions & state changes│
+                      └──────────────────────┬──────────────┘
+                                                │
+       ┌────────────────────────────────────────┼────────────────────────────────────────┐
+       │                                        │                                        │
+       ▼                                        ▼                                        ▼
+    ┌────────────┐                     ┌──────────────────┐                     ┌───────────────────┐
+    │  Squid     │                     │ Decision Engine  │                     │ Needs & Stats     │
+    │  Agent     │                     │ (AI Behaviour)   │                     │ Management        │
+    │ (State)    │                     │                  │                     │                   │
+    │ • Stats    │                     │ • Gathers state  │                     │ • Hunger          │
+    │ • Memory   │                     │ • Computes urges │                     │ • Happiness       │
+    │ • Traits   │                     │ • Neural mods    │                     │ • Cleanliness     │
+    └─────┬──────┘                     └────────────┬─────┘                     └───────────┬───-───┘
+          │                                        │                                        │
+          ▼                                        ▼                                        ▼
+    ┌──────────────┐                    ┌──────────────────────┐               ┌─────────────────────────┐
+    │ Neural Brain │                    │ Learning Algorithms  │               │ Environment / Sensory   │
+    │ (Network)    │                    │                      │               │ Inputs (Vision Cone)    │
+    │ • Neurons    │                    │ • Hebbian learning   │               │ • Food detected         │
+    │ • Weights    │                    │ • Weight updates     │               │ • Objects nearby        │
+    └──────────────┘                    └────────────┬─────────┘               └─-───────────────────────┘
+                                                │
+                                                ▼
+                                      ┌─────────────────────────┐
+                                      │ Memory System           │
+                                      │ (Short & Long Term)     │
+                                      └─────────────────────────┘
+
+------------------------------------------------------------------------
+
 
 
 ## Read Next: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary) overview
