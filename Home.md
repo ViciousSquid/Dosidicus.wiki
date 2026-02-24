@@ -1,6 +1,3 @@
-"What if a Tamagotchi had a neural network and could learn stuff?"
-— [Gigazine](https://gigazine.net/gsc_news/en/20250505-dosidicus-electronicae/) , [Hackaday](https://hackaday.com/2025/04/26/digital-squids-behavior-shaped-by-neural-network/)
-
 # Dosidicus Wiki 
 
 | <img width="172" height="265" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/88a1655a-df38-406a-8b73-29e20bfaeee0" /> | <br>  LATEST VERSION IS 2.6.1.2  <br> Here [is changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) <br> ** *excited squid noises* ** <br><br> ![Wiki Visitors](https://api.visitorbadge.io/api/VisitorHit?user=ViciousSquid&repo=Dosidicus-Wiki&countColor=%230077be&label=Wiki%20Reads&style=flat) <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a> <br><br> 
