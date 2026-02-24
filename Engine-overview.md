@@ -18,7 +18,7 @@ Small neural networks ([custom **json** format](https://github.com/ViciousSquid/
 * Experimental and a work in progress
 * Probably not the best way to do this! 😃
 
-* START HERE: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
+## START HERE: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
 
 #### Components:
 
