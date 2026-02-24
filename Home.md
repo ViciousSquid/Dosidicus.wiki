@@ -4,7 +4,7 @@
 Digital pet squid with a dynamic neural network.
 
 <p align="left">
-  <img src="https://api.visitorbadge.io/api/VisitorHit?user=ViciousSquid&repo=Dosidicus&countColor=%237B1E7A&style=flat" height="20" alt="Visitors">
+  ![Wiki Visitors](https://api.visitorbadge.io/api/VisitorHit?user=ViciousSquid&repo=Dosidicus-Wiki&countColor=%230077be&label=Wiki%20Reads&style=flat)
   <img src="https://img.shields.io/badge/License-GPL_v2-blue.svg?style=flat" height="20" alt="GPL-2.0">
   <img src="https://img.shields.io/badge/Languages-7-228B22?style=flat&logo=google-translate&logoColor=white&labelColor=333333" height="20" alt="Translations">
     <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a>
