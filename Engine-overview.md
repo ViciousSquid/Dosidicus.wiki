@@ -5,7 +5,7 @@
 **brains**: small neural networks ([custom **json** format](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_tattoo/headless#brain-json-format)) with **applied inputs**, **learning**, **memories** and **neuron growth**.  
 
 * Default networks are a single layer perceptron with **8 core neurons** (no hidden layers)
-* rudimentary **hidden layers can be created** by the editor  ## _testing in progress, feel free to do it!_
+* **layers can be created** by the editor  ## _testing in progress, feel free to help!_
 
 ### * **No Tensorflow, No Pytorch**
 * Rejects the standard "black box" approach in favour of transparent, biologically inspired learning.
@@ -19,19 +19,19 @@
 
 3. Automatic **pruning** of redundant neurons and weights (can be turned off)
 4. [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
-5. [decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) uses neural data to weigh decisions
+5. [decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) uses neural data to make decisions
 
 
 ------------------
 
-* Beta (and completely optional) support for [AI accelerators via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support)
-* **Plugin system** create MODs using Python
+* Beta (and optional) support for [AI accelerators via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support)
+* **Plugin system** create MODs using Python - 50 achievements included
 * _Experimental and a work in progress_
 * _Probably not the best way to do this!_ 😃
 
 ---------------------------------
 
-## Start here: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
+## Engine Studies: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
 
 #### Further engine studies:
 
