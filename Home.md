@@ -9,8 +9,6 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 
 ---
 
-## The STRINg Simulation Engine
-The core logic that powers the autonomous life-form.
 
 ### Biological Autonomy
 * **[Vision System](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)** — Realistic foraging and food detection.
@@ -18,7 +16,7 @@ The core logic that powers the autonomous life-form.
 * **[Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** — How the squid creates new neurons based on environment.
 * **[Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)** — Making choices based on hunger, sleep, and memory.
 
-### Architecture & Logic
+### Engine Architecture & Logic
 * **[Engine Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)** — High-level system architecture.
 * **[main.py](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)** — The main simulation loop.
 * **[tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)** — Core needs and health management.
