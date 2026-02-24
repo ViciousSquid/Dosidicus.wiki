@@ -10,3 +10,9 @@ This would create a definitive "end game" goal
 
 Part of the uuid of the squid that died could live on in the new squid
 
+
+---------------------------------------------
+
+Consider implementation of [Spike-Timing-Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.1__b1220_(milestone-2)/extras)
+
+
