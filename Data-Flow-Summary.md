@@ -67,4 +67,4 @@ BrainRenderWorker ────┘
 | Direction | System | Function |
 |-----------|--------|----------|
 | **Game → Brain** | `BrainNeuronHooks` | Sensory input |
-| **Brain → Game** | `NeuronOutputMonitor` | Motor output |
+| **Brain → Game** | `NeuronOutputMonitor` | Sensory output |
