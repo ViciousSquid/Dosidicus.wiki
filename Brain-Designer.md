@@ -1,4 +1,4 @@
-### Design your own squid brain!
+### Design your own (GPL!) squid brain!
 
 Add new **neurons** / **layers** - see how they affect the squid's ability to process his environment
  
