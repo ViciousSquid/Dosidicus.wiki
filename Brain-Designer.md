@@ -1,10 +1,10 @@
-### Design your own squid brain using the Brain designer tool!
+### Design your own squid brain!
 
-Add new neurons or layers - see how they affect the squid's ability to process his environment
+Add new **neurons** / **layers** - see how they affect the squid's ability to process his environment
  
 <img src="https://github.com/user-attachments/assets/a488556a-1326-4a07-a0f0-b9c284d94af3" width="70">
 
-Just click the brain button in the bottom right of the 
+Click the brain button in the bottom right of the 
  [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
 
 <img src="https://github.com/user-attachments/assets/5b2d88f2-53c0-4af8-ab81-7e501cfcfbf1" width="800">
