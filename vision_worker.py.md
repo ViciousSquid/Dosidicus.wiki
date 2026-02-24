@@ -26,7 +26,7 @@ This is the computational engine of the squid's perception. It runs as a backgro
 
 #### "Producer-Consumer" model:
 
-1.  **Input**: `Squid.py` periodically sends its position to the `VisionWorker`.
+1.  **Input**: [`Squid.py`](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py) periodically sends its position to the `VisionWorker`.
 2.  **Processing**: `VisionWorker` (in the background) identifies what is visible and sends a `VisionResult` back to the Squid.
 3.  **Behaviour**: The Squid uses that result to decide if it should chase food or feel calm near a plant.
 4.  **Display**: If the VisionWindow is open, it reads those same results to display the "Visible Objects" list to the user.
