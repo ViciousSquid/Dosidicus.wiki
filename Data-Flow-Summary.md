@@ -1,12 +1,12 @@
 ## Data Flow Summary
 
-### Main Loop
+### [Main Loop](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
 
-**Game Loop** → `TamagotchiLogic` feeds stats → `BrainWidget.update_brain_state()`
+**Game Loop** → [`TamagotchiLogic`](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py) feeds stats → `BrainWidget.update_brain_state()`
 
 ---
 
-### Central Hub: BrainWidget
+### Central Hub: [BrainWidget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
 
 | Component | Description |
 |-----------|-------------|
@@ -42,20 +42,20 @@ BrainRenderWorker ────┘
 ### Complete Pipeline
 
 1. **Input Stage**
-   - `BrainNeuronHooks` converts game events → neuron activations
+   - [`BrainNeuronHooks`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_hooks.py) converts game events → neuron activations
    - Sensors: `can_see_food`, `plant_proximity`, `is_fleeing`, etc.
 
 2. **Processing Stage**
-   - `BrainWidget` updates state dictionary
-   - `BrainWorker` performs Hebbian learning (weight updates)
-   - `BrainWorker` checks neurogenesis triggers
+   - [`BrainWidget`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py) updates state dictionary
+   - [`BrainWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) performs Hebbian learning (weight updates)
+   - [`BrainWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) checks [neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) triggers
 
 3. **Output Stage**
-   - `NeuronOutputMonitor` checks activation thresholds
-   - Fires output hooks → game behaviors
-   - Actions: `flee`, `seek_food`, `sleep`, `change_color`, etc.
+   - [`NeuronOutputMonitor`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_outputs.py) checks activation thresholds
+   - Fires output hooks → game behaviours
+   - Actions: `flee`, `seek_food`, `sleep`, `change_colour`, etc.
 
 4. **Rendering Stage**
-   - `BrainRenderWorker` receives state snapshot
+   - [`BrainRenderWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py) receives state snapshot
    - Renders to offscreen QImage
    - Main thread blits cached image
