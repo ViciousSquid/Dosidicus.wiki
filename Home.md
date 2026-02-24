@@ -1,4 +1,4 @@
-| <img width="145" height="215" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/ecf3be94-3021-4112-a2e7-5a5631f9257c" /> | <br> ![Version](https://img.shields.io/badge/Version-2.6.1.2-0077be?style=for-the-badge) <br> Here [is changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) <br> Wiki still under construction <br><br>  <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a> <br><br> |
+| <img width="145" height="215" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/ecf3be94-3021-4112-a2e7-5a5631f9257c" /> | <br> ![Version](https://img.shields.io/badge/Version-2.6.1.2-0077be?style=for-the-badge) <br> Here [is changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) <br><br><br> Wiki still under construction <br><br>  <a href="https://buymeacoffee.com/vicioussquid"><br><br> |
 | :--- | :--- |
 
 ## Getting Started
