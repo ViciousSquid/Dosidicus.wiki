@@ -35,9 +35,9 @@ Small neural networks ([custom **json** format](https://github.com/ViciousSquid/
 Everything's as modular as I could make it and in the [`/src`](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_LatestVersion/src) folder.
 
 
-## Start here: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary) | [Main loop](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
+## Start here: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
 
-#### Components:
+#### Further engine studies:
 
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [Brain Widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
