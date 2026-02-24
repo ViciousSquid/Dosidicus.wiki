@@ -3,11 +3,42 @@
 | <img width="172" height="265" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/88a1655a-df38-406a-8b73-29e20bfaeee0" /> | <br>  LATEST VERSION IS 2.6.1.2  <br> Here [is changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) <br> ** *excited squid noises* ** <br><br> ![Wiki Visitors](https://api.visitorbadge.io/api/VisitorHit?user=ViciousSquid&repo=Dosidicus-Wiki&countColor=%230077be&label=Wiki%20Reads&style=flat) <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a> <br><br> 
 | :--- | :--- |
 
----
+### [Care Guide / Getting Started](https://github.com/ViciousSquid/Dosidicus/wiki/Care-Guide)
+STRINg simulation engine:
+* [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)
+* [main.py (Simulation loop)](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)
+* [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
+* [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)
+* [squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)
+* [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)
+* [Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality)
+* [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
+* [Memory system](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md) | [memory_manager.py](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py)
+* [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)
 
-| Engine & Logic | Brain Tools & Behaviour |
-| :--- | :--- |
-| **Core Documentation**<br> • [Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)<br> • [**Decision Engine**](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)<br> • [Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)<br> • [Save file format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)<br> • [Plugin system](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)<br> • [config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)<br><br> **Source Logic**<br> • [brain_worker.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py)<br> • [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)<br> • [squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)<br> • [memory_manager.py](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py) | **The Brain Tool**<br> • [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)<br> • [Learning tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)<br> • [Memory tab](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab)<br> • [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)<br> • [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)<br><br> **Systems & Labs**<br> • [Memory System](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Memory%20System.md)<br> • [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory)<br> • [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window) |
-| **Autonomous Behaviour**<br> • [Autonomous decisions](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) based on state.<br> • [Vision cone](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system) for food detection.<br> • [Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) (configurable timing).<br> • [Experience Buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) influence.<br> • [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) in response to environment. | |
+Brain Tool:
+* [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
+* [Learning tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)
+* [Memory tab](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab)
+* [Decisions tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)
+* [Personality tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)
 
----
+Environment:
+* [Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)
+
+------------------------------
+
+Autonomous Behaviour:
+* The squid makes autonomous decisions based on current state (hunger, sleepiness, etc.).
+* Implements a [vision](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system) cone for food detection, simulating realistic foraging behaviour.
+* [Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) algorithm runs every 30 seconds (configurable)
+* [Experiences](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) from short-term and long-term [memory](https://github.com/ViciousSquid/Dosidicus/wiki/memory_manager.py) can influence [decision-making](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
+* Squid can create new neurons in response to his environment ([Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis))
+
+Needs Management System:
+* Tracks various needs like hunger, sleepiness, happiness, and cleanliness.
+* Needs change over time and affect the pet's health and behaviour.
+* The squid can become sick and die if his needs are neglected.
+
+Personality system
+* Seven different [personality types](https://github.com/ViciousSquid/Dosidicus/blob/main/Docs/Personalities.md) which influence behaviour
