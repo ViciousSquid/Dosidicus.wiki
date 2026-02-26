@@ -1,5 +1,5 @@
 ### version 2.6.1.2
-`23 Feb 2026`
+`23 Feb 2026` _[current Windows release build]_
 
 * Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - _Experimental, disabled by default_
 
