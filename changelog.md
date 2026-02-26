@@ -8,7 +8,7 @@
 * Improved Brain Tool short-term and long-term memory tabs: **more varied and verbose memories**
 * **Random Humboldt squid facts** can occasionally appear in status bar
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
-* FIXED squid now properly goes to sleep when sleepiness=max
+* FIXED a bug that prevented squid from sleeping sometimes when sleepiness was high
 
 -------------------------
 
