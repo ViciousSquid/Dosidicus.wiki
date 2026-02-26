@@ -23,8 +23,7 @@
 `21 Jan 2026`
 
 #### build 1219
-* Translation files for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
-(_bestie is literally starving rn_)
+* Translationsfor 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
 
 `18 Dec 2025`
 
