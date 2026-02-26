@@ -117,6 +117,8 @@ Milestone 1
 
 **Initial stable release**
 
+---------------------
+
 ### **AUTHOR GOT A TATTOO** to celebrate 1 year of this project!
 
 <img src="https://github.com/user-attachments/assets/fe50e8d8-cb76-4b20-830a-ea6af28bb608" width="250">
