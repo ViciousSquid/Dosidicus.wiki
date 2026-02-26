@@ -16,7 +16,6 @@
 ### version 2.6.1.1
 `20 Feb 2026`
 
-### Milestone 2
 * Added `linux_setup.sh`
 * Code optimisations & bug fixes
 
