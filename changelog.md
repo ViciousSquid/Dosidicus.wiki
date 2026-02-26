@@ -23,15 +23,15 @@
 `21 Jan 2026`
 
 #### build 1219
-* Translation files for 7 languages: _English_, _French_, _Spanish_, _German_, _Chinese_, _Japanese_, _Millennial_
-* [Stable release for Windows](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.6.1.0)
+* Translation files for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
+(_bestie is literally starving rn_)
 
 `18 Dec 2025`
 
 #### build 1218 **Milestone 2** Release 
 * Integrated Designer into Brain Tool
 * Added ability to create custom neurons
-* NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md) with accelerated time epochs
+* NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md)
 * NEW: Global preferences window
 * Added an additional 4 custom brains
 * French and Spanish Translations (_does not currently include Designer_)
