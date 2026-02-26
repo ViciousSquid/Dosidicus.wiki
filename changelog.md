@@ -2,7 +2,7 @@
 `23 Feb 2026` _[current release build]_
 
 * Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - _Experimental, disabled by default_
-* NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) (from the dev branch) in the `extras` folder - _attempts to convert a Dosidicus brain.json to Keras v3 (experimental)_
+* NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) in the `extras` folder - _convert a brain.json to Keras v3 (experimental)_
 * Improved Brain Tool short-term and long-term memory tabs: **more varied and verbose memories**
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 * FIXED a bug that prevented squid from sleeping sometimes when sleepiness was high
