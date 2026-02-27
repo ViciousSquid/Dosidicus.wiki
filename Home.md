@@ -20,7 +20,7 @@
   </tr>
 </table>
 
-### _A transparent neural sandbox disguised as a digital pet_
+### _A transparent neural sandbox disguised as a digital pet squid with a neural network_
 
 A micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure when exposed to novelty.
 
