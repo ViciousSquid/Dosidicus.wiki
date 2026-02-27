@@ -1,5 +1,4 @@
 ## Cognitive Sandbox Manifesto / Artificial Life and Transparent Neural Systems
- by Rufus Pearce (ViciousSquid) 27/02/26
 
 ----------------------------------------
 ## 1. Why This Exists
