@@ -1,5 +1,11 @@
 Personality affects squid needs and behaviour. A random personality is assigned every time a new squid is born, and could be thought of as a sort of "difficulty level" with 'Lazy' being the easiest and 'Stubborn' being hardest.
 
+---------------------------
+
+#### Personality is a **foundational layer** that sits "above" the neural network logic.
+#### By defining these traits in `personality_traits.py` we define the environmental physics of that specific squid’s mind. In a standard neural network, every node is usually treated equal at the start; this approach creates "Cognitive Profiles" that dictate how the network is allowed to function.
+---------------------------------
+
 There are seven different squid personalities that affect their needs and how they behave: 
 
 * `Timid`: Higher chance of becoming anxious 
@@ -14,7 +20,7 @@ One of these is randomly chosen at launch
 
 A personality type can be forced at launch using the `-p` flag followed by the personality name above (example: `main.py -p lazy`) 
 
-Each personality type presents unique challenges and requirements for the player to manage. Understanding and accommodating the specific needs and behaviors of each personality type is crucial for the player's success in caring for the squid and maintaining its well-being.
+Each personality type presents unique challenges and requirements for the player to manage. Understanding and accommodating the specific needs and behaviours of each personality type is crucial for the player's success in caring for the squid and maintaining its well-being.
 
 Here's a description of the different personality types and their corresponding behaviors in the game:
 
