@@ -24,7 +24,7 @@
 `21 Jan 2026`
 
 #### build 1219
-* Translationsfor 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
+* Translations for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
 
 `18 Dec 2025`
 
