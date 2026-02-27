@@ -7,7 +7,7 @@ A headless training tool is included in the `headless` folder. This can be used 
 * **Training Scenarios**: Predefined scenarios for different training goals
 * **Export Trained Brains**: Save trained brains back to JSON for use in the main game
 
-Documentation for this tool can be found here: https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md
+Documentation for this tool can be found here: https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/headless/README.md
 
 #### WORK IN PROGRESS, BUGGY, WORK IN PROGRESS [(23)](https://github.com/ViciousSquid/Dosidicus/issues/23)
 
