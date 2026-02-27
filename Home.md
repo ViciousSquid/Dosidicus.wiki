@@ -4,15 +4,19 @@
       <img width="145" height="215" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/ecf3be94-3021-4112-a2e7-5a5631f9257c" />
     </td>
     <td valign="top">
-      <br />
       <img src="https://img.shields.io/badge/Version-2.6.1.2-0077be?style=for-the-badge" alt="Version" />
+      <img src="https://img.shields.io/github/license/ViciousSquid/Dosidicus?style=for-the-badge&color=orange" alt="License" />
       <br /><br />
-      📂 <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki/changelog">View Changelog</a></b>
+      📂 <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki/changelog">Changelog</a></b> | 🛠️ <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki">Wiki</a></b>
       <br />
-      🛠️ <i>Wiki under construction</i>
-      <br /><br /><br />
+      <b>Status:</b> Milestone 2 stable release
+      <br /><br />
+      Launch with <code>python main.py</code>
+      <br /><br />
       ☕ <b><a href="https://buymeacoffee.com/vicioussquid">Support the Project</a></b>
     </td>
+  </tr>
+</table>
   </tr>
 </table>
 
@@ -20,7 +24,7 @@
 
 A micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure when exposed to novelty.
 
-### 🧠 Read the [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems): On Artificial Life and Transparent Neural Systems
+#### 🧠 Read the [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems): On Artificial Life and Transparent Neural Systems
 
 
 ## Getting Started
