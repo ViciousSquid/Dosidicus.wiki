@@ -4,6 +4,7 @@ Personality affects squid needs and behaviour. A random personality is assigned 
 
 #### Personality is a **foundational layer** that sits "above" the neural network logic.
 #### By defining these traits in `personality_traits.py` we define the environmental physics of that specific squid’s mind. In a standard neural network, every node is usually treated equal at the start; this approach creates "Cognitive Profiles" that dictate how the network is allowed to function.
+#### This effectively solves the "Cold Start" problem in AI: Instead of a squid sitting still while its weights are zeroed out, these base_modifiers give it an immediate "instinct" to move, hide, or eat from frame one.
 ---------------------------------
 
 There are seven different squid personalities that affect their needs and how they behave: 
