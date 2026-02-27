@@ -22,7 +22,7 @@
 
 ### _A transparent neural sandbox disguised as a digital pet squid with a neural network_
 
-A micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure when exposed to novelty.
+A micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure!
 
 #### 🧠 Read the [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems): On Artificial Life and Transparent Neural Systems
 
