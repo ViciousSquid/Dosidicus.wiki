@@ -26,7 +26,6 @@ The architecture of Dosidicus is a "Bottom-Up" sensory system where raw environm
 ------------------
 
 * Beta (and optional) support for [AI accelerators via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support)
-* **Plugin system** create MODs using Python - 50 achievements included
 * _Experimental and a work in progress_
 * _Probably not the best way to do this!_ 😃
 
