@@ -1,6 +1,10 @@
 
 The Experience Buffer is a core component in the system's learning and [neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) (neuron creation) module that functions as a memory for recent, significant events. It maintains a time-ordered log of the squid's context and uses this data to identify recurring patterns, which helps the system decide when and how to create new, functionally specialized neurons.
 
+```
+TIP: View the experience buffer using the Debug menu
+```
+
 #### How the Experience Buffer Works
 The experience buffer is technically implemented as the `ExperienceBuffer` class, which operates in two main ways: maintaining a rolling log and tracking pattern recurrence.
 
