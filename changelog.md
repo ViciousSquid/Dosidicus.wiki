@@ -6,6 +6,7 @@
 * Improved Brain Tool short-term and long-term memory tabs: **more varied and verbose memories**
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
 * FIXED a bug that prevented squid from sleeping sometimes when sleepiness was high
+* Cleaned up [Wiki](https://github.com/ViciousSquid/Dosidicus/wiki), added `Docs` folder
 
 -------------------------
 
