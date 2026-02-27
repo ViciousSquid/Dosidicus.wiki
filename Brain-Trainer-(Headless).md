@@ -9,7 +9,7 @@ A headless training tool is included in the `headless` folder. This can be used 
 
 Documentation for this tool can be found here: https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md
 
-#### WORK IN PROGRESS, BUGGY, WORK IN PROGRESS, BUGGY, WORK IN PROGRESS, BUGGY
+#### WORK IN PROGRESS, BUGGY, WORK IN PROGRESS [(23)](https://github.com/ViciousSquid/Dosidicus/issues/23)
 
 
 #### `headless_launcher.html` is a user-friendly launcher for this tool: drag and drop or Browse for a brain and then select how to train it and for how long
