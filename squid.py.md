@@ -1,4 +1,8 @@
-`squid.py` file defines the Squid class, integrating various functionalities to simulate a living creature. It handles its own visual rendering and animation, calculates its movement, makes decisions based on its internal states and personality, and interacts with objects like food and decorations.
+View source: [squid.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/squid.py) version 2.6.1.2
+
+
+
+Defines the Squid class, integrating various functionalities to simulate a living creature. It handles its own visual rendering and animation, calculates its movement, makes decisions based on its internal states and personality, and interacts with objects like food and decorations.
 
 #### Core Responsibilities:
 
