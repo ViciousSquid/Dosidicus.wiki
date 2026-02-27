@@ -97,7 +97,7 @@ Instead of caring for a scripted creature you are shaping a developing structure
 * Responsibility becomes more concrete.
 * Every interaction leaves a trace.
 
-## 6. Retro as Constraint
+## 6. Retro as Constraint / computational meta-art
 
 Dosidicus uses minimal animation.
 Two tentacle frames.
