@@ -4,11 +4,7 @@
 
 ## Simulation engine overview:
 
-The architecture of Dosidicus is a "Bottom-Up" sensory system where raw environmental data is distilled into neural inputs, which are then filtered through the squid's [personality](https://github.com/ViciousSquid/Dosidicus/wiki/Personality) to produce behavior.
-
-**brains**: small neural networks ([custom **json** format](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_tattoo/headless#brain-json-format)) with **applied inputs**, **learning**, **memories** and **neuron growth**.  
-
-* Default networks are [biologically-inspired](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer#generate-sparse-network) semi-random single layers with **8 core neurons**
+The architecture of Dosidicus is a "Bottom-Up" sensory system where raw environmental data is distilled into neural inputs, which are then filtered through the squid's [personality](https://github.com/ViciousSquid/Dosidicus/wiki/Personality) to produce behaviour.
 
 ### * **No Tensorflow, No Pytorch**
 * Rejects the standard "black box" approach in favour of transparent, biologically inspired learning.
@@ -75,6 +71,7 @@ Random weak connections are added to the new row/column. This is why your squids
 * Long-term: periodic consolidation into weights + a separate episodic memory array (experience buffer) that can be replayed for offline Hebbian updates.
 
 
+-----------------------------------------
 
 ## Read Next: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary) overview
 
