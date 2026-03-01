@@ -31,7 +31,8 @@ All of this is saved/loaded via custom JSON + NumPy `save/load` for the arrays.
 
 ### 2. Forward pass (inference) — pure NumPy vectorized
 
-```Python# Inside the step() loop
+```Python
+# Inside the step() loop
 inputs = sensory_vector  # e.g. hunger, touch, visual, etc. (also np.array)
 net_input = np.dot(weights.T, neurons) + inputs
 activations = np.tanh(net_input - thresholds)   # or sigmoid / ReLU
@@ -43,8 +44,8 @@ neurons = np.clip(activations, 0.0, 1.0)
 ### 3. Hebbian learning (the rewiring)
 After every step (or every few steps):
 
-```
-Python# Classic Hebbian + decay
+```python
+# Classic Hebbian + decay
 delta_w = learning_rate * np.outer(neurons, neurons)   # Hebb’s rule: “cells that fire together wire together”
 weights += delta_w
 weights *= decay_factor                            # forget unused connections
