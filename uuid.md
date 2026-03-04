@@ -1,4 +1,4 @@
-Every squid is assigned a unique fingerprint at birth, it is stored in his brain (_permanent, non editable_) and is also the name of his save file
+Every squid is assigned a unique fingerprint at birth, it is stored as metadata in (and shares name with) the save file
 
 It looks like this:
 ```example
