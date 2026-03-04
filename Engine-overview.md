@@ -16,9 +16,9 @@ Built from scratch using NumPy.
 * Dual memory system (short-term and long-term)
 * Headless training capability
 * Plugin extensibility
-* STRINg is optimised for interpretability not scale.
+* Optimised for interpretability not scale.
 
-It treats neural networks not as static architectures, but as evolving structures.
+Treats neural networks not as static architectures, but as evolving structures.
 
 ---------------------
 
