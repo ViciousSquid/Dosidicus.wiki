@@ -1,6 +1,4 @@
-## Cognitive Sandbox Manifesto / Artificial Life and Transparent Neural Systems
 
-----------------------------------------
 ## 1. Why This Exists
 
 Most artificial intelligence today is powerful, fast, and opaque: Large neural networks are trained on vast datasets producing remarkable outputs.
