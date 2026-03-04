@@ -1,4 +1,4 @@
-Every squid is assigned a unique fingerprint (UUID v4) at birth, it is stored as metadata in (and shares name with) the save file
+Every squid is assigned a unique `UUID v4` fingerprint at birth, it is stored as metadata in (and shares name with) the save file
 
 It looks like this:
 ```example
