@@ -11,5 +11,5 @@ This currently serves no purpose but in future it will be used for any/all/none 
 * DNA / Genetic code
 * Encoding personality traits/behaviours
 * Use as node name in multiplayer
-* seed to always generate the exact same squid
+* seed (for sharing) to always generate the exact same squid
 * Verification (used as a 'magic number' or checksum)
