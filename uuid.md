@@ -1,4 +1,4 @@
-When a squid is created at the start of a new game he is assigned a unique fingerprint (also the name of his save file)
+Every squid is assigned a unique fingerprint at birth (also the name of his save file)
 
 It looks like this:
 ```example
