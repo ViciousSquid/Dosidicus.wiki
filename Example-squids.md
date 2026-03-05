@@ -1,6 +1,8 @@
-```
-The example_squids folder contains saved brains that have already accumulated some experiences:
-```
+
+### The `example_squids` folder contains saves of squids that have already accumulated some experiences.
+#### Place the ZIP files in the `saves` folder to use them
+This will only work if the file is the **only** file in the saves folder
+
 -------------------------
 
 
@@ -18,5 +20,19 @@ The example_squids folder contains saved brains that have already accumulated so
 <img src="https://github.com/user-attachments/assets/4d1381d2-2afc-4893-a101-d2c45e6cf597" width="500">
 
 
+
+
 -------------------------
+
+
+### [b0dbff59_b209_465f_bc95_4a65c9567628.zip](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/example_squids/b0dbff59_b209_465f_bc95_4a65c9567628.zip)
+
+#### Squid name: Gaspard | Age: 43 | Number of neurons: 12
+
+* Mature squid (age 43) with default brain type (7 core neurons)
+* This squid has developed an aversion to the `big rock` in his tank. - it is simply **TOO BIG** and he does not like it
+
+
+
+<img src="https://github.com/user-attachments/assets/06e92928-28ce-4962-8609-086094659446" width="700">
 
