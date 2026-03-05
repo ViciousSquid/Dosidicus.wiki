@@ -32,6 +32,7 @@ This will only work if the file is the **only** file in the saves folder
 * Mature squid (age 43) with default brain type (7 core neurons)
 * This squid has developed an aversion to the `big rock` in his tank. - it is simply **TOO BIG** and he does not like it
 * Observe his "threat response (avoiding threat)"
+* Making the rock smaller reduces his response but the behaviour has already been learned by the network
 
 
 
