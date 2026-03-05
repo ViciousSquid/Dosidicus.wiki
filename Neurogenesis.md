@@ -34,7 +34,7 @@ If a cap is hit, the system boosts an existing neuron (strength_multiplier, util
 
 #### Pruning & housekeeping
 * `intelligent_pruning()` – removes the lowest-utility neuron that is > 5 min old, considering activation recency, uniqueness of specialization, and total synaptic weight.
-* `_rebuild_new_neurons_details_for_lab()` – guarantees the Laboratory “newest neurogenesis neurons” card always has origin data.
+* `_rebuild_new_neurons_details_for_lab()` – guarantees the [Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory) “newest neurogenesis neurons” card always has origin data.
 
 #### State integration & runtime updates
 * `update_neuron_activations()` – every tick, functional neurons compute their value from incoming weights; stress neurons collectively suppress anxiety (bi-directional feedback).
