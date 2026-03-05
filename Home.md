@@ -1,30 +1,15 @@
-<table>
-  <tr>
-    <td width="160">
-      <img width="145" height="215" alt="Dosidicus Squid" src="https://github.com/user-attachments/assets/ecf3be94-3021-4112-a2e7-5a5631f9257c" />
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Version-2.6.1.2-0077be?style=for-the-badge" alt="Version" />
-      
-      <br /><br />
-      📂 <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki/changelog">Changelog</a></b> | 🛠️ <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki">Wiki</a></b>
-      <br />
-      <b>Status:</b> Milestone 2 stable release
-      <br /><br />
-      Launch with <code>python main.py</code>
-      <br /><br />
-      ☕ <b><a href="https://buymeacoffee.com/vicioussquid">Support the Project</a></b>
-    </td>
-  </tr>
-</table>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://img.shields.io/badge/AI-Neural_Network-9C27B0?style=flat&logo=mindmeister&logoColor=white" height="20" alt="AI">
+  <img src="https://img.shields.io/badge/License-GPL_v2-blue.svg?style=flat" height="20" alt="GPL-2.0">
+  <img src="https://img.shields.io/badge/Translations-7-228B22?style=flat&logo=google-translate&logoColor=white&labelColor=333333" height="20" alt="Translations">
+    <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a>
+</p>
 
-### _A transparent neural sandbox disguised as a digital pet squid with a neural network_
+# _Dosidicus electronicus_
 
-A micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure!
+🦑 _A transparent cognitive sandbox disguised as a digital pet squid with a neural network you can **see thinking**_
 
-#### 🧠 Read the [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems): On Artificial Life and Transparent Neural Systems
+Micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure
 
 
 ## Getting Started
