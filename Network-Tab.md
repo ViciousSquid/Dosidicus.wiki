@@ -1,4 +1,4 @@
-The <strong>Network Tab</strong> provides a live, visual representation of the overall structure and health of the neural network in real-time. 
+The <strong>Network Tab</strong> provides a real-time, visual representation of the overall structure of the neural network. 
 
 <img src="https://github.com/user-attachments/assets/0e5ecc7e-9b15-47d7-a454-276769635b58" width="600">
 
