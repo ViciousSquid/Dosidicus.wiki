@@ -71,3 +71,5 @@ The 'generate sparse network' button creates biologically-inspired neural networ
 
 
 <img src="https://github.com/user-attachments/assets/d15321ca-cc53-44f8-bc45-c4f787995f38" width="300">
+
+see [`src/designer_network_generator.py`](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.1__b1220_(milestone-2)/src/designer_network_generator.py)
