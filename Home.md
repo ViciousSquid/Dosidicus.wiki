@@ -13,6 +13,12 @@ Micro neural engine for small autonomous agents that learn via Hebbian dynamics 
 
  <img src="https://github.com/user-attachments/assets/23e98046-23a6-44a1-b4c8-a57abfff5501" width="180">
 
+----------------------------------
+
+##  [Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems) |   [Wiki](https://github.com/ViciousSquid/Dosidicus/wiki) | [Changelog](https://github.com/ViciousSquid/Dosidicus/wiki/changelog) 
+
+----------------------------
+
 
 ## Getting Started
 New to Dosidicus? Start here to understand how to interact with your squid.
