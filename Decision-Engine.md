@@ -2,9 +2,9 @@
 
 ## Overview
 
-```
- exploration of emergent behavioural complexity via dynamic, biologically-inspired neural architecture rather than a static state machine. 
-```
+
+#### _exploration of emergent behavioural complexity via dynamic, biologically-inspired neural architecture rather than a static state machine._
+
 
 The **Decision Engine** is the core action-selection system for Dosidicus. It is responsible for selecting and executing behaviour based on the squid’s *current neural state*, *physiological drives*, *memory influences*, and *personality modifiers*. 
 
