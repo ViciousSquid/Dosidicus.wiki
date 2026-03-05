@@ -1,6 +1,8 @@
 ### version 2.6.1.2
 `23 Feb 2026` _[ current release build ]_ then updated **again** `05 Mar 2026`
 
+
+* Added [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems)
 * Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - 🔵 _Experimental, disabled by default_
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) in the `extras` folder - _convert a brain.json to Keras v3 _(_ 🔵 _experimental )_
 * Improved Brain Tool short-term and long-term memory tabs: **more varied and verbose memories**
