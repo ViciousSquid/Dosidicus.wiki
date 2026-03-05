@@ -3,7 +3,7 @@ The <strong>Network Tab</strong> provides a real-time, visual representation of 
 <img src="https://github.com/user-attachments/assets/0e5ecc7e-9b15-47d7-a454-276769635b58" width="600">
 
 
-- Each neural network is unique and randomly generated (with rules) when the squid is hatched
+- Each neural network is unique and randomly [generated (with rules)](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.1__b1220_(milestone-2)/src/designer_network_generator.py) when the squid is hatched
 - Red lines represent Excitory (positive) connections between neurons
 - Green lines represent Inhibitory (negative) connections
 - The thicker the line, the stronger the connection
