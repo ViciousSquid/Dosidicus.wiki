@@ -119,8 +119,7 @@ Actions include:
 * Exploring
 * Eating
 * Approaching plants (comfort-seeking)
-* Playing
-* Throwing objects
+* Playing (throwing or pushing objects)
 * Sleeping
 * Fleeing
 
