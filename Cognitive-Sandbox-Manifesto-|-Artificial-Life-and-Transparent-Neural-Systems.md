@@ -1,4 +1,7 @@
 
+ <img src="https://github.com/user-attachments/assets/315aac09-f08e-422a-92f1-636af59ccc01" width="200">
+
+
 ## 1. Why This Exists
 
 Most artificial intelligence today is powerful, fast, and opaque: Large neural networks are trained on vast datasets producing remarkable outputs.
