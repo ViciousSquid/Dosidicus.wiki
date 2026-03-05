@@ -3,7 +3,7 @@
 #### Data Persistence and Initialization
 * File Storage: Memory is persisted in two JSON files within a _memory directory: `ShortTerm.json` and `LongTerm.json`.
 
-* `__init__` Method: Initializes memory paths, loads existing memory using _load_and_convert_timestamps, and sets operational limits:
+* `__init__` Method: Initializes memory paths, loads existing memory using `_load_and_convert_timestamps`, and sets operational limits:
 
 * `self.short_term_limit` = 50: Maximum number of items in short-term memory (STM).
 
