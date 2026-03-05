@@ -1,4 +1,4 @@
-#### **Double click on any neuron** to view the Neuron Laboratory
+### **Double click on any neuron** to view the Neuron Laboratory
 It can be used to inspect individual neurons. The 'Edit Sandbox' tab allows direct adjustment of the live brain state. 
 
 This window also displays the Neurogenesis Experience buffer and neural patterns (last tab) that determine the squid's learned responses.
