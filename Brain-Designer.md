@@ -1,6 +1,6 @@
 ### Design your own (GPL!) squid brain!
 
-Add new **neurons** / **layers** - see how they affect the squid's ability to process his environment
+Add & Remove **neurons** / **layers** - see how they affect the squid's ability to process his environment
  
 <img src="https://github.com/user-attachments/assets/a488556a-1326-4a07-a0f0-b9c284d94af3" width="70">
 
