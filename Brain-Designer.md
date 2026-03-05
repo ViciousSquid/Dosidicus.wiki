@@ -58,8 +58,10 @@ IF .. anxiety = >60 .. THEN .. seek plant
 
 These can be combined to create reactive behaviours (simulated _biological drives/**urges**_)
 
+
 <img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
+[`brains/change_colour_when_see_food.json`](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/custom_brains/Change_colour_when_see_food.json) is an example squid that turns green when he can see food
 
 ------------------------
 
