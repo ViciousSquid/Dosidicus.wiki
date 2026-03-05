@@ -5,7 +5,7 @@
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Version-2.6.1.2-0077be?style=for-the-badge" alt="Version" />
-      <img src="https://img.shields.io/github/license/ViciousSquid/Dosidicus?style=for-the-badge&color=orange" alt="License" />
+      
       <br /><br />
       📂 <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki/changelog">Changelog</a></b> | 🛠️ <b><a href="https://github.com/ViciousSquid/Dosidicus/wiki">Wiki</a></b>
       <br />
