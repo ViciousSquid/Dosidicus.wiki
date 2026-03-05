@@ -27,7 +27,7 @@ This will only work if the file is the **only** file in the saves folder
 
 ### [b0dbff59_b209_465f_bc95_4a65c9567628.zip](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/example_squids/b0dbff59_b209_465f_bc95_4a65c9567628.zip)
 
-#### Squid name: Gaspard | Age: 43 | Number of neurons: 12
+#### Squid name: Gaspard | Age: 43 | Number of neurons: 8
 
 * Mature squid (age 43) with default brain type (7 core neurons)
 * This squid has developed an aversion to the `big rock` in his tank. - it is simply **TOO BIG** and he does not like it
