@@ -9,7 +9,7 @@ Defines the Squid class, integrating various functionalities to simulate a livin
 * **Physical Simulation**: Handles movement, animation frames, collision with boundaries, and "Inking" behaviors.
 * **Internal State**: Tracks "Needs" (Hunger, Happiness, etc.) and "Goal Neurons" (Satisfaction, Anxiety, Curiosity).
 * **Interaction Engine**: Manages picking up/throwing rocks, eating food, and reacting to other squids in a multiplayer environment.
-* **Perception**: Acts as the primary interface for the VisionWorker, translating raw geometric vision data into behavioral triggers.
+* **Perception**: Acts as the primary interface for the [VisionWorker](https://github.com/ViciousSquid/Dosidicus/wiki/vision_worker.py), translating raw geometric vision data into behavioral triggers.
 
 #### Key Functions:
 
