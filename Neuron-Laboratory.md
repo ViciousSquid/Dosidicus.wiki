@@ -13,5 +13,5 @@ This window also displays the Neurogenesis Experience buffer and neural patterns
  
 
 
-<img src="https://github.com/user-attachments/assets/72f4e759-82b5-4e55-9f2b-23324a91bf82" width="400">
+<img src="https://github.com/user-attachments/assets/72f4e759-82b5-4e55-9f2b-23324a91bf82" width="450">
 
