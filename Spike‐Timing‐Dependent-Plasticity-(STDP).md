@@ -4,7 +4,7 @@ New with **version 2.1.2.0**
 
 ---------------------------------
 
-- STDP is **disabled by default** - this means that squid **always learns via pure Hebbian** unless STDP is explicitly enabled
+- STDP is **disabled by default** - this means the squid **ALWAYS learns via pure Hebbian** unless STDP is explicitly enabled
 
 - STDP can be enabled via the Plugin manager
 
