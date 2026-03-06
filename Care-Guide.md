@@ -6,12 +6,14 @@
 
 - View his brain in real-time with the Brain Tool
 
-- Observe how learning cycles happen every 30 seconds
+- [Observe](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab) how learning cycles happen every 30 seconds
 
-- Open the Decorations window (press D) to add items for your squid to interact with. -
+- Open the [Decorations window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window) (**press D**) to add items for your squid to interact with. -
 Drag a decoration into the tank. Click to select, Mouse wheel changes size, DEL to delete a decoration item.
 
-- Observe the squid's memories to see how he reacts to the environment
+- Observe the squid's [memories](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab) to see how he reacts to the environment
+
+- **Double click any neuron** to open the [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory)
 
 - Press V at any time to toggle the squid's Viewcone
 
