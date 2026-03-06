@@ -1,12 +1,6 @@
 Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
 
-```
-NOTE: As of v2.6.1.2 STDP is NOT currently implemented 
-```
-
-### STDP will be fully implemented via plugin soon ( [Milestone goal](https://github.com/ViciousSquid/Dosidicus/milestone/3) )
-
-
+STDP can be enabled via the Plugin manager in version 2.1.2.0 and greater
 
 -----------------------------------
 
@@ -265,25 +259,3 @@ With STDP enabled:
 
 4. **LTP/LTD balance**: Stats will show both potentiation and depression events
 
-## Debugging
-
-### Check STDP Statistics
-
-```python
-stats = brain_widget.get_stdp_stats()
-print(f"LTP events: {stats['ltp_events']}")
-print(f"LTD events: {stats['ltd_events']}")  
-print(f"Active spikes: {stats['spike_stats']['total_spikes']}")
-```
-
-### Visualize Spike Activity
-
-The `stdp_event` signal emits spike detections:
-
-```python
-def debug_spikes(event):
-    if event['type'] == 'spike':
-        print(f"🔥 {event['neuron']} spiked at {event['activation']:.1f}")
-
-brain_worker.stdp_event.connect(debug_spikes)
-```
