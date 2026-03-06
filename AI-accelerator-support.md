@@ -43,4 +43,4 @@ Detection should happen automatically.       ONNX SUPPORT IS NEW AND EXPERIMENTA
 
 -------------------------------
 
-The Brain Tool Network Tab displays which backend is being used in (top right)
+The Brain Tool **About Tab** displays which `backend` is being used
