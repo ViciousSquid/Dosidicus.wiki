@@ -1,7 +1,7 @@
 ### version 2.6.2.0
 `6 Mar 2026`
 
-* Stable test release
+* #### Stable test release
 * Improved tutorial animations
 * `sleepiness` now increases more slowly 
 * Added **new system hooks** and [whitelist](https://github.com/ViciousSquid/Dosidicus/blob/2.6.2.0_LatestVersion/plugins/whitelist.txt) to **plugin_manager**
