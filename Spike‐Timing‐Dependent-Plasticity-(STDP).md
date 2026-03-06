@@ -1,6 +1,10 @@
-Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
+New with **version 2.1.2.0** 
 
-STDP can be enabled via the Plugin manager in version 2.1.2.0 and greater
+#### Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
+
+- STDP is **disabled by default** - this means that squid **always learns via pure Hebbian** unless STDP is explicitly enabled
+
+- STDP can be enabled via the Plugin manager
 
 -----------------------------------
 
@@ -18,7 +22,7 @@ Post-synaptic neuron fires BEFORE pre-synaptic neuron
 → "Correlation without causation"
 ```
 
-This is fundamentally different from classical Hebbian learning (current implementation), which only considers whether neurons are simultaneously active.
+This is fundamentally different from classical Hebbian learning exclusively (_default behaviour, STDP plugin disabled_) which only considers whether neurons are **simultaneously active**.
 
 ### Why STDP Matters for Dosidicus
 
