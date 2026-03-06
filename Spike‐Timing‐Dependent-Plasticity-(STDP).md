@@ -1,6 +1,3 @@
-## Spike-Timing-Dependent Plasticity (STDP)
-
-
 Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
 
 Full overview here (page moved) : https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/Readme.md
