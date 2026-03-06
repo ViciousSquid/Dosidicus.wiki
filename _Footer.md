@@ -1,1 +1,1 @@
-#### 🦑 **Dosidicus** is released under the GPL 2.0 license
+#### 🦑 **Dosidicus** is proudly GPL 2.0
