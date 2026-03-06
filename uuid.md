@@ -14,4 +14,4 @@ This currently serves no purpose but in future it will be used for any/all/none 
 * seed (for sharing) to always generate the exact same squid
 * Verification (used as a 'magic number' or checksum)
 
-(see milestone [4](https://github.com/ViciousSquid/Dosidicus/milestone/4))
+see milestone [(4)](https://github.com/ViciousSquid/Dosidicus/milestone/4)
