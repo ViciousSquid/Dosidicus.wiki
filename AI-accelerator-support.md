@@ -18,7 +18,7 @@ auto-selects `DirectML`, `OpenVINO`, `QNN`, or falls back to `numpy` if no runti
 
 ---------------------------------
 
-requires package to be installed (refer to the following list:)
+requires runtime to be installed (refer to the following list:)
 
 #### Recommended packages by platform:
 
@@ -36,8 +36,7 @@ requires package to be installed (refer to the following list:)
 
 ```
 
-If no package is installed, the default `numpy` will be used (neural calculations performed on CPU)
-Any failure conditions will print to the console and we fall back to default `numpy`
+If no runtime is installed, the default `numpy` will be used (neural calculations performed on CPU)
 Detection should happen automatically.       ONNX SUPPORT IS NEW AND EXPERIMENTAL
 ```
 
