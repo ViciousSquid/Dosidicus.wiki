@@ -1,4 +1,4 @@
-New with **version 2.1.2.0** 
+New with **version 2.1.2.0**
 
 #### Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
 
