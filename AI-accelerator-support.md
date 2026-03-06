@@ -43,4 +43,8 @@ Detection should happen automatically.       ONNX SUPPORT IS NEW AND EXPERIMENTA
 
 -------------------------------
 
-The Brain Tool **About Tab** displays which `backend` is being used
+The Brain Tool **About Tab** displays which `backend` is being used:
+
+<img src="https://github.com/user-attachments/assets/ab5dcdc7-c224-43e1-ab01-59ef5480d0aa" width="250">
+
+
