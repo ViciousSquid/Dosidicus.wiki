@@ -2,6 +2,8 @@ New with **version 2.1.2.0**
 
 #### Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
 
+---------------------------------
+
 - STDP is **disabled by default** - this means that squid **always learns via pure Hebbian** unless STDP is explicitly enabled
 
 - STDP can be enabled via the Plugin manager
@@ -251,15 +253,14 @@ With STDP enabled:
 - Causal chains emerge (see food → pursue → eat → satisfy)
 - Earlier neurons can "predict" later outcomes
 - Stress neurons connect to anxiety in the right direction
-- Reward neurons strengthen successful behavior sequences
+- Reward neurons strengthen successful behaviour sequences
 
 ### Observable Changes
 
 1. **Asymmetric weight development**: `hunger → pursuing_food` becomes stronger than `pursuing_food → hunger`
 
-2. **Predictive activation**: Neurons earlier in behavioral chains will activate neurons later in the chain
+2. **Predictive activation**: Neurons earlier in behavioural chains will activate neurons later in the chain
 
 3. **Directional animations**: Visual pulses travel in the learned direction during Hebbian learning cycles
 
-4. **LTP/LTD balance**: Stats will show both potentiation and depression events
-
+4. The [**Learning tab**](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab) will show **LTP/LTD events** and directional arrows
