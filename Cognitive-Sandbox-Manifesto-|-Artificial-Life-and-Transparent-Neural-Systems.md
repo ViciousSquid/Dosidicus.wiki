@@ -120,9 +120,9 @@ a drawn creature whose behaviour emerges from real learning dynamics.
 
 ## 7. STRINg: The Simulation Engine
 
-Under the hood runs a custom engine:
+Under the hood runs a [custom engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview):
 
-STRINg
+[STRINg](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)
 `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis
 
 Built from scratch using NumPy.
