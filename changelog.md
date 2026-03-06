@@ -1,3 +1,15 @@
+### version 2.6.2.0
+`6 Mar 2026`
+
+* Stable test release
+* Improved tutorial animations
+* `sleepiness` now increases more slowly 
+* Added some new system hooks to plugin_manager
+* NEW: [STDP](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) plugin ([m3](https://github.com/ViciousSquid/Dosidicus/milestone/3))
+* Learning tab is now STDP aware
+
+----------------------
+
 ### version 2.6.1.2
 `23 Feb 2026` _[ current release build ]_ then updated **again** `05 Mar 2026`
 
