@@ -1,1 +1,1 @@
-#### 🦑 **Dosidicus** is proudly GPL 2.0
+### 🦑 **Dosidicus** is proudly GPL 2.0
