@@ -23,7 +23,7 @@ Micro neural engine for small autonomous agents that learn via Hebbian dynamics 
 ----------------------------
 
 
-## Getting Started
+# Getting Started
 New to Dosidicus? Start here to understand how to interact with your squid.
 * **[Care Guide / Getting Started](https://github.com/ViciousSquid/Dosidicus/wiki/Care-Guide)**
 * **[Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality)** — How different squid types behave.
