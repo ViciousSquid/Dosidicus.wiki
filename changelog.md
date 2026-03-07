@@ -132,9 +132,11 @@
 
 ### version 2.4.3
 
+`June 2024`
+
 Milestone 1
 
-**Initial stable release**
+**Initial public release**
 
 ---------------------
 
