@@ -1,4 +1,4 @@
-### version 2.6.2.0
+### version 2.6.2.0 (Milestone 3)
 `7 Mar 2026`
 
 * Adjusted `base_learning_rate` from `0.1` to `0.12`
