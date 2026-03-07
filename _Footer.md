@@ -1,1 +1,1 @@
-### 🦑 **Dosidicus** is proudly GPL 2.0 | _spread the squids!_
+### 🦑 **Dosidicus** is proudly GPL 2.0 | _Sharing of squid brains is encouraged_
