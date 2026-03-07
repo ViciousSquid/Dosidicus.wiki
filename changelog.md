@@ -1,7 +1,6 @@
 ### version 2.6.2.0
 `7 Mar 2026`
 
-* #### Stable test release
 * Adjusted `base_learning_rate` from `0.1` to `0.12`
 * Improved tutorial animations
 * `sleepiness` now increases more slowly 
@@ -10,6 +9,7 @@
 * Added **new system hooks** and [whitelist](https://github.com/ViciousSquid/Dosidicus/blob/2.6.2.0_LatestVersion/plugins/whitelist.txt) to **plugin_manager**
 * NEW: [STDP](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) plugin ([m3](https://github.com/ViciousSquid/Dosidicus/milestone/3))
 * Learning tab is now STDP aware
+* Nuitka binaries for Windows, Linux and MacOS
 
 ----------------------
 
