@@ -54,6 +54,12 @@ Treats neural networks not as static architectures, but as evolving structures.
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [Brain Widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
 
+----------------------
+
+----------------------
+
+----------------------
+
 External links
 
 * https://medium.com/@reutdayan1/hebbian-learning-biologically-plausible-alternative-to-backpropagation-6ee0a24deb00
