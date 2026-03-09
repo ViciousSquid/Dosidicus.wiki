@@ -41,6 +41,9 @@ With pure Hebbian learning, all neurons active during these sequences get connec
 
 This creates a predictive network where early signals can anticipate later outcomes.
 
+
+---------------------
+
 ## Implementation Components
 
 ### 1. SpikeTracker
@@ -119,23 +122,6 @@ brain_widget.apply_reward_signal(0.5)
 
 This allows the squid to learn from outcomes that happen slightly after the causal actions.
 
-## Files Structure
-
-```
-├── stdp.py                         # Core STDP module
-│   ├── STDPConfig                  # Configuration dataclass
-│   ├── SpikeEvent                  # Single spike record
-│   ├── SpikeTracker               # Tracks neuron spikes  
-│   └── STDPLearner                # Main learning engine
-│
-├── brain_worker_stdp.py           # Updated BrainWorker with STDP
-│   └── BrainWorker                # Background thread with STDP integration
-│
-└── brain_widget_stdp_integration.py # Integration guide for brain_widget.py
-```
-
-## Configuration Guide
-
 ### STDPConfig Parameters
 
 | Parameter | Default | Description | Tuning Notes |
@@ -151,7 +137,7 @@ This allows the squid to learn from outcomes that happen slightly after the caus
 
 ### Recommended Starting Configuration
 
-For Dosidicus-2's game timescale:
+For Dosidicus's game timescale:
 
 ```python
 config = STDPConfig(
@@ -175,7 +161,7 @@ config = STDPConfig(
 )
 ```
 
-### Tuning for Different Behaviors
+### Tuning for Different Behaviours
 
 **For faster learning (more responsive squid):**
 ```python
@@ -199,45 +185,7 @@ config.tau_minus = 0.3
 config.eligibility_window = 3.0  # 3 second trace
 ```
 
-## Integration Points
-
-### 1. State Updates (High Frequency)
-
-Every time neuron state changes, spikes should be recorded:
-
-```python
-# In brain_widget.update_state():
-self._update_worker_cache()  # This triggers spike recording
-```
-
-### 2. Learning Cycles (Every 30 seconds)
-
-The existing Hebbian learning cycle now computes combined STDP+Hebbian:
-
-```python
-# In BrainWorker._perform_hebbian_learning():
-combined_delta, metadata = self.stdp_learner.compute_combined_learning(
-    n1, n2, v1, v2,
-    base_learning_rate=lr
-)
-```
-
-### 3. Behavioral Outcomes (Event-Driven)
-
-When significant events happen, apply reward signals:
-
-```python
-# Positive outcomes
-brain_widget.apply_reward_signal(0.5)   # Ate food successfully
-brain_widget.apply_reward_signal(0.3)   # Escaped danger
-brain_widget.apply_reward_signal(0.2)   # Environment cleaned
-
-# Negative outcomes  
-brain_widget.apply_reward_signal(-0.3)  # Got sick
-brain_widget.apply_reward_signal(-0.2)  # Hunger critical
-```
-
-## Expected Behaviors
+## Expected Behaviours
 
 ### Before STDP
 
@@ -264,3 +212,5 @@ With STDP enabled:
 3. **Directional animations**: Visual pulses travel in the learned direction during Hebbian learning cycles
 
 4. The [**Learning tab**](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab) will show **LTP/LTD events** and directional arrows
+
+
