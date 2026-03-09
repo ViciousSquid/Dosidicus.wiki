@@ -1,6 +1,7 @@
 ### version 2.6.2.0 (Milestone 3)
 `7 Mar 2026`
 
+*
 * Adjusted `base_learning_rate` from `0.1` to `0.12`
 * Improved tutorial animations
 * `sleepiness` now increases more slowly 
@@ -16,7 +17,7 @@
 ### version 2.6.1.2 
 `05 Mar 2026` [[2.6.1.2_Stable_March2026]](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_Stable_March2026) branch
 
-#### * CURRENT WINDOWS RELEASE VERSION
+* 
 * Added [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems)
 * Optional [hardware AI accelerator support via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support) - 🔵 _Experimental, disabled by default_
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) in the `extras` folder - _convert a brain.json to Keras v3 _(_ 🔵 _experimental )_
@@ -32,6 +33,7 @@
 ### version 2.6.1.1
 `20 Feb 2026`
 
+*
 * Added `linux_setup.sh`
 * Code optimisations & bug fixes
 
@@ -42,11 +44,15 @@
 `21 Jan 2026`
 
 #### build 1219
+
+*
 * Translations for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
 
 `18 Dec 2025`
 
 #### build 1218 **Milestone 2** Release 
+
+*
 * Integrated Designer into Brain Tool
 * Added ability to create custom neurons
 * NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md)
@@ -59,6 +65,7 @@
 ### version 2.6.0.3
 `11 Dec 2025`
 
+*
 * Added FEED, CLEAN, MEDICINE buttons to UI
 * Added 5 example [custom brains](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.2_latest_release/custom_brains)
 * Neuron/font sizes and other UI elements now configurable via config.ini
@@ -71,6 +78,7 @@
 ### version 2.6.0.2
 `8 Dec 2025`
 
+*
 * NEW: [Brain Designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) - create your own custom squid brains!
 * NEW: 5 custom brain templates that can be edited however you like [[dir](https://github.com/ViciousSquid/Dosidicus/tree/2.6.0.1_latest_release/custom_brains)]
 * NEW: [Example squid](https://github.com/ViciousSquid/Dosidicus/wiki/Example-squids) **Miroslav**
@@ -80,6 +88,7 @@
 ### version 2.5.0.0
 `3 Dec 2025`
 
+*
 * New [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/SaveViewer.html)
 * Added 8 additional plant decorations & associated stats
 * Brain Network tab now has buttons for Experience Buffer and Neuron Laboratory
@@ -93,6 +102,7 @@
 ### version 2.4.5.1 _patch_
 `25 Nov 2025`
 
+*
 * [Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview) update - Neurogenesis and hebbian calculations now in own thread so UI remains responsive
 * **New**: Improved [multiplayer](https://github.com/ViciousSquid/Dosidicus/wiki/Multiplayer) plugin!!
 * **New**: [Achievements](https://github.com/ViciousSquid/Dosidicus/wiki/Achievements) (50 to collect)
@@ -107,6 +117,7 @@
 ### version 2.4.5.0
 `15 Nov 2025`
 
+*
 * Improved [plugin manager](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)
 * Massively overhauled and [improved](https://github.com/ViciousSquid/Dosidicus/wiki/neurogenesis_show.py) neurogenesis
 * Track statistics such as squid age, distance travelled, total foods eaten, etc
@@ -123,6 +134,7 @@
 ### version 2.4.4.1
 `04 Sept 2025`
 
+*
 * Code cleanup and stability improvements
 * WIP: Track statistics such as squid age, distance travelled, total foods eaten, etc
 * ADDED: Small chance of squid creating an ink cloud when startled
