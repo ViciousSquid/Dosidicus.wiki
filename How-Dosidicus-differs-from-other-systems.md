@@ -1,5 +1,3 @@
-# How Dosidicus differs from other systems
-
 Dosidicus implements a unique form of artificial neurogenesis that sets it apart from typical neural network or digital pet systems in several ways:
 
 ### 1. Domain-Specific Functional Neurons
