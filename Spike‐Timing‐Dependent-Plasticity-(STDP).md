@@ -1,6 +1,7 @@
-New with **version 2.1.2.0**
+### **Synaptic Plasticity and STDP**
+The simulation supports continuous Hebbian dynamics by default, but it also features an implementation of S**pike-Timing-Dependent Plasticity (STDP)**, which can be explicitly enabled by the user. STDP is a** more granular and biologically accurate model** where the temporal relationship between the firing of pre-synaptic and post-synaptic neurons determines whether a connection is strengthened (long-term potentiation) or weakened (long-term depression).The logic for a neural "spike" within the engine is defined by a rigorous set of mathematical conditions. 
 
-#### Adds **temporal causality** to learning, enabling the squid to learn **cause-and-effect** relationships rather than just correlations.
+These spike events are stored in a history buffer, allowing the Hebbian algorithm to analyse recent activity and adjust the network's topology accordingly.
 
 ---------------------------------
 
