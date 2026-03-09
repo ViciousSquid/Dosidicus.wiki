@@ -50,6 +50,7 @@ Treats neural networks not as static architectures, but as evolving structures.
 
 #### Further engine studies:
 
+- [How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [Brain Widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
 
