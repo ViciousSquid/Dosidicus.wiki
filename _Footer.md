@@ -1,1 +1,1 @@
-### 🦑 **Dosidicus** | _A sandbox for raising digital squids whose brains grow and rewire themselves through learning._ | <img width="290" height="174" alt="image" src="https://github.com/user-attachments/assets/922dfccc-8fc7-4df0-9933-02a7db76b8a4" />
+### 🦑 **Dosidicus** | _A sandbox for raising digital squids whose brains grow and rewire themselves through learning._ |
