@@ -1,8 +1,8 @@
 ## `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
 
-Rather than a fixed architecture, Neurons are **continuously created and removed** based on experience patterns. 
+- Rather than a fixed architecture, Neurons are **continuously [created](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) and removed** based on experience patterns - this allows the network to dynamically reshape itself over time.
 
-This allows the network to dynamically reshape itself over time.
+- Neurons aren’t generic units: they are labelled by function such as `novelty`, `stress`, and `reward` neurons — meaning that neural growth reflects the type of experience that produced them.
 
 ### simulation engine overview:
 
