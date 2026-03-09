@@ -2,7 +2,9 @@ Dosidicus implements a unique form of artificial neurogenesis that sets it apart
 
 ### 1. Domain-Specific Functional Neurons
 
-Unlike most systems that treat neurons as generic units, Dosidicus organizes neurons into three core functional domains:
+Unlike most systems that treat neurons as generic units, Dosidicus organizes neurons into four functional domains:
+
+* **Core neurons** - happiness, sleepiness, anxiety, etc
 
 * **Novelty neurons** – respond to unfamiliar stimuli and drive exploration.
 
