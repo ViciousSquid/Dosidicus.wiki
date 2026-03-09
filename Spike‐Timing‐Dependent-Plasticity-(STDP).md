@@ -135,31 +135,6 @@ This allows the squid to learn from outcomes that happen slightly after the caus
 | `stdp_weight` | 0.4 | STDP vs Hebbian balance | 0 = pure Hebbian, 1 = pure STDP |
 | `burst_bonus` | 1.5 | Multiplier for burst activity | Rewards sustained activation |
 
-### Recommended Starting Configuration
-
-For Dosidicus's game timescale:
-
-```python
-config = STDPConfig(
-    # Time constants scaled for game speed (not milliseconds)
-    tau_plus=0.15,      # 150ms
-    tau_minus=0.15,
-    
-    # Conservative learning amplitudes
-    A_plus=0.08,
-    A_minus=0.05,       # Asymmetric for stability
-    
-    # Wide window for game-speed events  
-    time_window=0.5,    # 500ms
-    
-    # Spike detection
-    spike_threshold=60.0,
-    refractory_period=0.08,
-    
-    # Balanced with Hebbian
-    stdp_weight=0.4,    # 40% STDP, 60% Hebbian
-)
-```
 
 ### Tuning for Different Behaviours
 
