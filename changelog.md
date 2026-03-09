@@ -6,7 +6,8 @@
 * Improved tutorial animations
 * `sleepiness` now increases more slowly 
 * Added an extra digit to score counter
-* UI fixes for high DPI displays
+* Fixes throughout the UI for high DPI displays
+* NEW: Debug menu options to export neurons and weights
 * Added **new system hooks** and [whitelist](https://github.com/ViciousSquid/Dosidicus/blob/2.6.2.0_LatestVersion/plugins/whitelist.txt) to **plugin_manager**
 * NEW: [STDP](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) plugin ([m3](https://github.com/ViciousSquid/Dosidicus/milestone/3))
 * Learning tab is now STDP aware
