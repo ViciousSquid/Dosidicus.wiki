@@ -191,4 +191,4 @@ Evolving.
 
 ----------------------
 
-Continue reading: [How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)
+## Continue reading: [How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)
