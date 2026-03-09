@@ -1,5 +1,9 @@
 ## `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
 
+Rather than a fixed architecture, Neurons are **continuously created and removed** based on experience patterns. 
+
+This allows the network to dynamically reshape itself over time.
+
 ### simulation engine overview:
 
 A "Bottom-Up" sensory system where raw environmental data is distilled into neural inputs, which are then filtered through the squid's [Decision engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) and [personality](https://github.com/ViciousSquid/Dosidicus/wiki/Personality) to produce behaviour.
