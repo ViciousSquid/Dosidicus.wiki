@@ -1,7 +1,11 @@
-View source file: [neurogenesis.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/neurogenesis.py) version 2.6.1.2
 
+Dosidicus implements **neurogenesis** - the birth of entirely new neurons. This process is triggered when the squid encounters environmental pressures or persistent needs that the current network cannot adequately address. As the squid grows, its brain becomes a literal history of its experiences; a squid raised in a barren environment will possess a significantly different neural structure than one raised in a tank filled with complex stimuli and varied food sources. Users can export these save files, allowing others to explore the unique "cognitive history" of a specific specimen.
+
+--------------------
 
 `neurogenesis.py` is the brains’ stem-cell layer: it decides when, why, and how new neurons appear, makes sure they are immediately functional, keeps the network within size & specialization limits, and cleans up the least useful ones—all through a single, auditable pipeline.
+
+View source file: [neurogenesis.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/neurogenesis.py) version 2.6.1.2
 
 #### Unified neuron creation
 * `create_neuron()` – the only public entry-point used by the UI, BrainWorker, save-load, etc.
