@@ -33,6 +33,7 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 
 
 ### Biological Autonomy
+
 * **[Vision System](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)** — Realistic foraging and food detection.
 * **[Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)** — The algorithm behind 30-second learning cycles.
 * **[Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** — How the squid creates new neurons based on environment.
@@ -40,6 +41,7 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 
 ### `STRINg Engine` Architecture & Logic
 * **[Engine Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)** — High-level system architecture.
+* **[How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)** - A unique take on transparent small AI
 * **[main.py](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)** — The main simulation loop.
 * **[tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)** — Core needs and health management.
 * **[squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)** — The physical squid class.
