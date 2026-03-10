@@ -14,7 +14,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 Micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure
 
- <img src="https://github.com/user-attachments/assets/23e98046-23a6-44a1-b4c8-a57abfff5501" width="180">
+<img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.2.0_LatestVersion/images/SQUID.gif" width="200" height="auto">
 
 ----------------------------------
 
