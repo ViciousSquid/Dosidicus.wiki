@@ -38,7 +38,7 @@ requires runtime to be installed (refer to the following list:)
 ```
 
 If no runtime is installed, the default `numpy` will be used (neural calculations performed on CPU)
-ONNX support is NEW and EXPERIMENTAL - Please report issues!
+ONNX/Torch support is NEW and EXPERIMENTAL - Please report issues!
 ```
 
 -------------------------------
