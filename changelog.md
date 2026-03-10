@@ -12,7 +12,7 @@
 * NEW: [STDP](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) plugin ([m3](https://github.com/ViciousSquid/Dosidicus/milestone/3))
 * Learning tab is now STDP aware
 * Nuitka binaries for Windows, Linux and MacOS
-* Added docker support [pull [32](https://github.com/ViciousSquid/Dosidicus/pull/32) ] (_thanks_ **oxyec**)
+* Added docker support [ pull #[32](https://github.com/ViciousSquid/Dosidicus/pull/32) ] (_thanks_ **oxyec**)
 
 ----------------------
 
