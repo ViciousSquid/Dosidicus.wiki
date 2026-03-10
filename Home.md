@@ -8,13 +8,14 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
     <a href="https://buymeacoffee.com/vicioussquid"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="20" alt="Buy Me A Coffee"></a>
 </p>
 
-# _Dosidicus electronicus_
 
 🦑 _A transparent cognitive sandbox disguised as a digital pet squid with a neural network you can **see thinking**_
 
 Micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure
 
 <img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.2.0_LatestVersion/images/SQUID.gif" width="200">
+
+Species name **Dosidicus electronicus**
 
 ----------------------------------
 
