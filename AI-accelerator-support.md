@@ -13,7 +13,6 @@ backend = numpy
  Options:
 -    `numpy`  - default, no extra dependencies
 -    `onnx`   - enables hardware AI accelerator support via ONNX Runtime
--    `torch`  - supported (if installed)
 
 auto-selects `DirectML`, `OpenVINO`, `QNN`, or falls back to `numpy` if no runtime is present.
 
@@ -38,7 +37,7 @@ requires runtime to be installed (refer to the following list:)
 ```
 
 If no runtime is installed, the default `numpy` will be used (neural calculations performed on CPU)
-ONNX/Torch support is NEW and EXPERIMENTAL - Please report issues!
+ONNX support is NEW and EXPERIMENTAL - Please report issues!
 ```
 
 -------------------------------
