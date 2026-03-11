@@ -57,7 +57,7 @@
 *
 * Integrated Designer into Brain Tool
 * Added ability to create custom neurons
-* NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md)
+* NEW: [Headless brain trainer](https://github.com/ViciousSquid/Dosidicus/tree/2.6.2.0_LatestVersion/headless)
 * NEW: Global preferences window
 * Added an additional 4 custom brains
 * French and Spanish Translations (_does not currently include Designer_)
