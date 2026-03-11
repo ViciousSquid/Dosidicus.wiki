@@ -33,7 +33,7 @@
 
 
 ### version 2.6.1.1
-`20 Feb 2026`
+`20 Feb 2026`  [[2.6.1.1__b1220_(milestone-2)]](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.1__b1220_(milestone-2)) branch
 
 *
 * Added `linux_setup.sh`
@@ -52,7 +52,7 @@
 
 `18 Dec 2025`
 
-#### build 1218 **Milestone 2** Release 
+#### build 1218 
 
 *
 * Integrated Designer into Brain Tool
@@ -144,9 +144,9 @@
 
 -------------------
 
-### version 2.4.3
+### version 2.4.3.0
 
-`June 2024`
+`June 2024`  [[2.4.3.0__legacy_(milestone-1)]](https://github.com/ViciousSquid/Dosidicus/tree/2.4.3.0__legacy_(milestone-1)) branch
 
 Milestone 1
 
