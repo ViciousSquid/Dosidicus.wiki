@@ -25,7 +25,8 @@
 * NEW: [brain_to_keras.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/extras/brain_to_keras.py) in the `extras` folder - _convert a brain.json to Keras v3 _(_ 🔵 _experimental )_
 * Improved Brain Tool short-term and long-term memory tabs: **more varied and verbose memories**
 * FIXED: BrainTool Hebbian timers weren't in sync [(20)](https://github.com/ViciousSquid/Dosidicus/issues/20)
-* FIXED a bug that prevented squid from sleeping sometimes when sleepiness was high
+* FIXED a bug that prevented squid from sleeping sometimes when sleepiness was high _(see below)_
+* NEW BUG: sleepiness increases too fat - squid goes to sleep quickly _(see above)_
 * NEW: Squid-related educational facts in UI (can be disabled via settings)
 * Cleaned up [Wiki](https://github.com/ViciousSquid/Dosidicus/wiki), added `Docs` folder
 
