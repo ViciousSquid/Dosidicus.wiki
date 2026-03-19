@@ -1,6 +1,7 @@
 #### SaveViewer.html
 
 * Quickly and easily open save files and view the contents.
+* Instant squid developmental history
 * `Network` tab visualises entire network
 * No need to open the game
 
