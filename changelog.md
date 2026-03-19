@@ -13,7 +13,7 @@
 * Learning tab is now STDP aware
 * Nuitka binaries for Windows, Linux and MacOS
 * Added docker support [ pull #[32](https://github.com/ViciousSquid/Dosidicus/pull/32) ] (_thanks_ **oxyec**)
-* Updated Save Viewer
+* Updated [Save Viewer](https://github.com/ViciousSquid/Dosidicus/wiki/SaveViewer.html)
 
 ----------------------
 
