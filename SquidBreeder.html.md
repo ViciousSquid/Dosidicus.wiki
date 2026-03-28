@@ -9,3 +9,10 @@ It creates offspring by **averaging connection weights** between two parents and
 * **Visual Lineage**: Colour-codes the network to show if parts were inherited from Parent A (green), Parent B (blue), or both (white).
 
 * Download the resulting offspring as a timestamped JSON file.
+
+### Saved game files (ZIP) or brain json files can be loaded
+
+
+```
+TIP: Ready-made brains can be found in the custom_brains folder
+```
