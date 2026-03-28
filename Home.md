@@ -15,7 +15,7 @@ Micro neural engine for small autonomous agents that learn via Hebbian dynamics 
 
 <img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.2.0_LatestVersion/images/SQUID.gif" width="200">
 
-Species name **Dosidicus electronicus**
+### Scientific name _**Dosidicus electronicus**_
 
 ----------------------------------
 
