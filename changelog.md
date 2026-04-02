@@ -1,6 +1,7 @@
 ### version 2.6.3.0
 `28 March 2026`
 
+*
 * NEW: [Squid Breeder tool](https://github.com/ViciousSquid/Dosidicus/wiki/SquidBreeder.html)
 * No changes to any code
 
