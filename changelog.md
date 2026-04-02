@@ -29,7 +29,7 @@
 ----------------------
 
 ### version 2.6.1.2 
-`05 Mar 2026` [[2.6.1.2_Stable_March2026]](https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.2_Stable_March2026) branch
+`05 Mar 2026`
 
 * 
 * Added [Cognitive Sandbox Manifesto](https://github.com/ViciousSquid/Dosidicus/wiki/Cognitive-Sandbox-Manifesto-%7C-Artificial-Life-and-Transparent-Neural-Systems)
