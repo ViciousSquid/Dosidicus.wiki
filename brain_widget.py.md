@@ -1,4 +1,4 @@
-View source file: [brain_widget.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/brain_widget.py) version 2.6.2.0
+View source file: [brain_widget.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/brain_widget.py) _(version 2.6.2.0)_
 
 
 Main neural network visualization and coordination hub. It serves as the central controller that owns the authoritative brain state, coordinates background worker threads, and integrates all the subsystems that make the neural network function. Everything flows through this widget—stat updates from the game, rendering requests, learning signals, and neurogenesis events all converge here before being dispatched to the appropriate handlers.
