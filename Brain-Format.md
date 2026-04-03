@@ -1,4 +1,4 @@
-### The Dosidicus 2.0 brain format defines a network of "neurons" using a dictionary for quick access.<BR> Connections between these neurons are mapped using a simple `"Source->Target"` text format.
+### The Dosidicus 2.0 brain format defines a network of `neurons` using a dictionary for quick access.<BR> Connections between these neurons are mapped using a simple `"Source->Target"` text format.
 
 Ten example brains are included in the [custom brains folder](https://github.com/ViciousSquid/Dosidicus/tree/2.6.3.0_LatestVersion/custom_brains)
 
