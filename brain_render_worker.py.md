@@ -11,5 +11,5 @@ An offscreen rendering engine running in its own QThread that paints the entire 
 
 #### Rendering Pipeline:
 
-`request_render(state)` — throttled to 10 FPS
+`request_render(state)` — throttled to 10 FPS (is all we need)
 * Draws and animates neurons and connections
