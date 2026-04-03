@@ -163,16 +163,15 @@ config.eligibility_window = 3.0  # 3 second trace
 
 ## Expected Behaviours
 
-### Before STDP
+### STDP disabled (default behaviour)
 
-With pure Hebbian learning:
+Pure Hebbian learning:
 - Neurons active together form bidirectional connections
 - Network learns correlations, not causation
 - Prediction is limited
 
-### After STDP
+### STDP enabled
 
-With STDP enabled:
 - Connections encode temporal order (A→B vs B→A)
 - Causal chains emerge (see food → pursue → eat → satisfy)
 - Earlier neurons can "predict" later outcomes
