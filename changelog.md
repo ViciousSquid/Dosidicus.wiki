@@ -3,7 +3,7 @@
 
 *
 * NEW: [Squid Breeder tool](https://github.com/ViciousSquid/Dosidicus/wiki/SquidBreeder.html)
-* No changes to any code
+* No changes to any code _(version still reports as 2.6.2)_
 
 
 ----------------------------
