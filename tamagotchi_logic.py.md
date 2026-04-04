@@ -43,6 +43,6 @@ A **god-object** serving as the central game logic controller. Its primary purpo
 * `TamagotchiLogic.save_game`() asks `squid.save_state`() for the pet slice, then bundles it with brain data, memories, decorations, achievements.
 On load the reverse happens; afterwards `sync_state_from_squid`() is called so the squid remains the single source of truth for core stats.
 
-#### Plugin hooks:
+#### [Plugin hooks](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-Hooks):
 Any time a Squid property changes (via its setters) it fires tamagotchi_logic.plugin_manager.trigger_hook("on_hunger_change", …)
 so plugins (achievements, multiplayer, etc.) can react.
