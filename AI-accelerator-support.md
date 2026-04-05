@@ -16,6 +16,8 @@ backend = numpy
 
 auto-selects `DirectML`, `OpenVINO`, `QNN`, or falls back to `numpy` if no runtime is present.
 
+#### _This is totally unnecessary unless dealing with a hypothetical simulation with hundreds of thousands of neurons_
+
 ---------------------------------
 
 requires runtime to be installed (refer to the following list:)
