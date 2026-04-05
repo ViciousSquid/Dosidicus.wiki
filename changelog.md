@@ -1,4 +1,4 @@
-### [::Canary build::](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete
+### [::Canary build::](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete<br> and this is how we are getting there:
 
 
 -----------------
