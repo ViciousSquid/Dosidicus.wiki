@@ -1,4 +1,4 @@
-#### New in v2.6.1.2 (experimental)
+#### New in v2.6.1.2 - NPU support (experimental)
 
 [compute_backend.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/compute_backend.py) allows hardware acceleration for neural calculations by changing one line:
 
@@ -16,7 +16,6 @@ backend = numpy
 
 auto-selects `DirectML`, `OpenVINO`, `QNN`, or falls back to `numpy` if no runtime is present.
 
-#### _This is totally unnecessary unless dealing with a hypothetical simulation with hundreds of thousands of neurons_
 
 ---------------------------------
 
