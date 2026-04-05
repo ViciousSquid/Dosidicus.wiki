@@ -3,7 +3,7 @@
 #### [`Hebbian learning`](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) is a principle grounded in the functioning of biological neural networks
 
 
-<p> The <strong>Learning Tab</strong> is your window into understanding how your squid learns. It focuses on the Hebbian learning principle: "neurons that fire together, wire together." 
+<p> The <strong>Learning Tab</strong> focuses on the Hebbian learning principle: "neurons that fire together, wire together." 
 
 This tab visualizes **neuron pairs** that were selected for learning (happens every 30 seconds by default)
  The connection strength between them (weight) was either **strengthened** or **weakened**, meaning they became more or less associated with each other.
