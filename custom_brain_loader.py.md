@@ -1,6 +1,4 @@
-View source: [custom_brain_loader.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/custom_brain_loader.py) version 2.6.1.2
-
-
+View source:[ custom_brain_loader.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/custom_brain_loader.py) version 2.6.2.0
 
 
 The brain architecture import/export system that allows custom neural network designs from the Brain Designer tool to be loaded into the live simulation. It handles parsing various brain file formats, applying the architecture to the running BrainWidget, and integrating with the save/load system so custom brains persist across game sessions. This is what makes the Brain Designer's output actually playable.
