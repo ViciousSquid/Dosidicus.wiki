@@ -42,8 +42,8 @@ The state object mirrors the neurons' current activation values. It serves as a 
 
 Specific sections to handle how the brain appears when running in the simulator:
 
-* `neuron_shapes`: Maps neuron IDs to geometric shapes like "circle", "square", "diamond", or "pentagon".
-* `neuron_positions`: Position data for the brain tool
+* `neuron_shapes`: Maps neuron IDs to geometric shapes: `circle`, `square`, `diamond`, or `pentagon`.
+* `neuron_positions`: Position data for the brain tool [Network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
 
 ## Output Bindings (Implicit Outputs)
 
