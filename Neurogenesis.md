@@ -5,7 +5,7 @@ Dosidicus implements **neurogenesis** - the birth of entirely new neurons. This 
 
 `neurogenesis.py` is the brains’ stem-cell layer: it decides when, why, and how new neurons appear, makes sure they are immediately functional, keeps the network within size & specialization limits, and cleans up the least useful ones—all through a single, auditable pipeline.
 
-View source file: [neurogenesis.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/neurogenesis.py) version 2.6.1.2
+View source file: [neurogenesis.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/neurogenesis.py) _(version 2.6.3.0)_
 
 #### Unified neuron creation
 * `create_neuron()` – the only public entry-point used by the UI, BrainWorker, save-load, etc.
