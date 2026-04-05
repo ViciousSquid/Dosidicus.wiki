@@ -1,3 +1,8 @@
+#### [::Canary build::](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 98% complete
+
+
+-----------------
+
 ### version 2.6.3.0
 `28 March 2026`
 
