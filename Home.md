@@ -72,7 +72,7 @@ Fine-tune the simulation and monitor the squid's neural activity.
 ----------------------
 ----------------------
 
-External links (Research and inspiration for this project)
+### External links (Research and inspiration for this project)
 
 * https://medium.com/@reutdayan1/hebbian-learning-biologically-plausible-alternative-to-backpropagation-6ee0a24deb00
 * https://informatics.ed.ac.uk/sites/default/files/2024-03/Qiuye%20Zhang%20Lovelace%20Colloquium%20Poster.pdf
