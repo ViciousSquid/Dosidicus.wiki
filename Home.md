@@ -63,3 +63,19 @@ Fine-tune the simulation and monitor the squid's neural activity.
 * **[config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)** — Adjusting simulation parameters.
 * **[Save File Format](https://github.com/ViciousSquid/Dosidicus/wiki/Save-file-format)** — Structure of persisted data.
 * **[Plugin System](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system)** — Extending the engine's capabilities.
+
+
+
+-------------------------
+----------------------
+----------------------
+----------------------
+----------------------
+
+External links (Research and inspiration for this project)
+
+* https://medium.com/@reutdayan1/hebbian-learning-biologically-plausible-alternative-to-backpropagation-6ee0a24deb00
+* https://informatics.ed.ac.uk/sites/default/files/2024-03/Qiuye%20Zhang%20Lovelace%20Colloquium%20Poster.pdf
+* https://en.wikipedia.org/wiki/Hebbian_theory
+* https://www.youtube.com/watch?v=TvTQQO5yTa4
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC7781593/
