@@ -67,6 +67,7 @@
 
 *
 * Translations for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
+* _Change language from the Preferences window_
 
 `18 Dec 2025`
 
