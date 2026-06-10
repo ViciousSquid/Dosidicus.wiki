@@ -1,6 +1,6 @@
 ### version 2.7.0.0
 
-#### [Canary branch](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete<br> 
+#### [Canary branch](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : Pre-release [download](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.7.0.0)<br> 
 
 #### * Squid is fully NN-driven
 * All brains now inherit from `Emergent_brain.json`
