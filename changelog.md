@@ -5,7 +5,7 @@
 #### * Squid is fully NN-driven
 * All brains now inherit from `Emergent_brain.json`
 * When hatched, squid must learn how to move towards food
-* Not suitable as a "game" in the way that 2.6.3 is
+* Not suitable as a "game" in the way that 2.6 is
 
 -----------------
 
