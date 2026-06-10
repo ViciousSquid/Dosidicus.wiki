@@ -3,9 +3,10 @@
 #### [Canary branch](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete<br> 
 
 #### * Squid is fully NN-driven
-* Gutted the Decision_Engine. No longer uses weighted choices.
 * All brains now inherit from `Emergent_brain.json`
-* Stable but still testing
+* When hatched, the squid does nothing except swim around:
+* He has to learn how to move towards food
+* Boring gameplay but fascinating biological observation
 
 -----------------
 
