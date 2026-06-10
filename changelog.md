@@ -1,6 +1,11 @@
 ### version 2.7.0.0
 
-### [::Canary build::](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete<br> 
+#### [Canary branch](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : working on fully Neural-Network driven squid- 95% complete<br> 
+
+#### * Squid is fully NN-driven
+* Gutted the Decision_Engine. No longer uses weighted choices.
+* All brains now inherit from `Emergent_brain.json`
+* Stable but still testing
 
 -----------------
 
