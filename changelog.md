@@ -4,8 +4,7 @@
 
 #### * Squid is fully NN-driven
 * All brains now inherit from `Emergent_brain.json`
-* When hatched, the squid does nothing except swim around:
-* He has to learn how to move towards food
+* When hatched, squid must learn how to move towards food
 * Boring gameplay but fascinating biological observation
 
 -----------------
