@@ -1,7 +1,7 @@
 **Basic Multiplayer functionality** has been implemented as a plugin (`plugins/multiplayer`) enabled via the Plugin manager
 
 
-_source code: https://github.com/ViciousSquid/Dosidicus/tree/2.5.0.0_latest_release/plugins/multiplayer_
+_source code: https://github.com/ViciousSquid/Dosidicus/tree/2.6.1.1__b1220_(milestone-2)/plugins/multiplayer_
 
 
 
