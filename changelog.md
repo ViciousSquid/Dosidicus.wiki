@@ -9,6 +9,15 @@
 
 -----------------
 
+### version 2.6.4.0
+`18 July 2026`
+
+*
+* NEW: sleep_replay plugin - memories are replayed/consolidated and weights updated during sleep
+
+
+----------------------------
+
 ### version 2.6.3.0
 `28 March 2026`
 
