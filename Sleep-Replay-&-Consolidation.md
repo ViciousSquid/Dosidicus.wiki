@@ -15,8 +15,7 @@ console prints each ripple burst and the pruning summary.
 
 ## Design
 
-- **Purely additive** – no core files are modified. Weights are mutated on the
-  main thread (the same pattern the STDP plugin uses), so it's thread-safe.
+- **Additive** – Weights are mutated on the  main thread
 - **Robust sleep detection** – polls `squid.is_sleeping` for edges, so it works
   for every sleep path, including forced sleep at 100% sleepiness (which fires
   no hook).
