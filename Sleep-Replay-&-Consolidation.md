@@ -1,5 +1,3 @@
-# 🌙 Sleep Replay & Consolidation
-
 Makes the squid's sleep cognitively meaningful. Instead of only restoring stats,
 sleep now **consolidates the day's experience** and **renormalises the network**.
 
