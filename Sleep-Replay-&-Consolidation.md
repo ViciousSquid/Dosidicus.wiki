@@ -46,9 +46,3 @@ Enabled by default. Open **Plugins → Sleep Replay**:
 | `prune_threshold` | 0.06 | Connections with `|weight|` below this are prunable. |
 | `prune_min_age_sec` | 240 | Spare connections whose endpoints are younger than this. |
 | `synaptic_downscale` | 0.0 | Optional global down-scaling of non-replayed weights (off by default). |
-
-## Files
-
-- `replay_core.py` — `ReplayConfig`, `CoactivationTracker`, `SleepReplayEngine` (Qt-free).
-- `main.py` — `SleepReplayPlugin`: lifecycle, timers, sleep state machine, weight application, UI.
-- `replay_control_panel.py` — runtime control panel.
