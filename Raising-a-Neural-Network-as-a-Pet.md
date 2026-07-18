@@ -1,4 +1,3 @@
-# Raising a Neural Network as a Pet
 
 ### What Happens When Machine Learning Becomes a Creature?
 
