@@ -1,19 +1,11 @@
-### version 2.7.0.0
 
-#### [Canary branch](https://github.com/ViciousSquid/Dosidicus/tree/Canary) : Pre-release [download](https://github.com/ViciousSquid/Dosidicus/releases/tag/v2.7.0.0)<br> 
-
-#### * Squid is fully NN-driven
-* All brains now inherit from `Emergent_brain.json`
-* When hatched, squid must learn how to move towards food
-* Not really suitable as a "game" in the way that 2.6 is
-
------------------
-
-### version 2.6.4.0 (Milestone 4)
+### version 2.6.4.0 (Milestone 4) _LATEST RELEASE_
 `18 July 2026`
 
 *
 * NEW: [sleep_replay plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Sleep-Replay-&-Consolidation) - memories are replayed/consolidated and weights updated during sleep
+
+* Working macOS build!
 
 
 ----------------------------
