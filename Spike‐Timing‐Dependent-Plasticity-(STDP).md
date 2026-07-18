@@ -5,12 +5,6 @@ These spike events are stored in a history buffer, allowing the Hebbian algorith
 
 ---------------------------------
 
-- STDP is **disabled by default** - this means the squid **ALWAYS learns via pure Hebbian** unless STDP is explicitly enabled
-
-- STDP can be enabled via the Plugin manager
-
------------------------------------
-
 ## What is STDP?
 
 In biological neurons, the timing of action potentials (spikes) relative to each other determines whether synaptic connections strengthen or weaken:
@@ -25,7 +19,7 @@ Post-synaptic neuron fires BEFORE pre-synaptic neuron
 → "Correlation without causation"
 ```
 
-This is fundamentally different from classical Hebbian learning exclusively (_default behaviour, STDP plugin disabled_) which only considers whether neurons are **simultaneously active**.
+This is fundamentally different from classical Hebbian learning exclusively (_STDP plugin disabled_) which only considers whether neurons are **simultaneously active**.
 
 ### Why STDP Matters for Dosidicus
 
@@ -163,14 +157,14 @@ config.eligibility_window = 3.0  # 3 second trace
 
 ## Expected Behaviours
 
-### STDP disabled (default behaviour)
+### STDP disabled
 
 Pure Hebbian learning:
 - Neurons active together form bidirectional connections
 - Network learns correlations, not causation
 - Prediction is limited
 
-### STDP enabled
+### STDP enabled (default behaviour)
 
 - Connections encode temporal order (A→B vs B→A)
 - Causal chains emerge (see food → pursue → eat → satisfy)
