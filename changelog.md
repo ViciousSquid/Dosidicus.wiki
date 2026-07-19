@@ -74,7 +74,7 @@
 #### build 1219
 
 *
-* Translations for 7 languages: `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese`, `Millennial`
+* Translations for `English`, `French`, `Spanish`, `German`, `Chinese`, `Japanese` and `Millennial`
 * _Change language from the Preferences window_
 
 `18 Dec 2025`
