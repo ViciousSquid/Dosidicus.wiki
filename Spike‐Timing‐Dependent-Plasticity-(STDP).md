@@ -1,5 +1,5 @@
 ### **Synaptic Plasticity and STDP**
-The simulation features an implementation of **Spike-Timing-Dependent Plasticity (STDP)**, which can be explicitly enabled by the user. STDP is a **granular and biologically accurate model** where the temporal relationship between the firing of pre-synaptic and post-synaptic neurons determines whether a connection is strengthened (long-term potentiation) or weakened (long-term depression).The logic for a neural "spike" within the engine is defined by a rigorous set of mathematical conditions. 
+STDP is a **biologically accurate model** where the temporal relationship between the firing of pre-synaptic and post-synaptic neurons determines whether a connection is strengthened (long-term potentiation) or weakened (long-term depression).The logic for a neural "spike" within the engine is defined by a rigorous set of mathematical conditions. 
 
 These spike events are stored in a history buffer, allowing the Hebbian algorithm to analyse recent activity and adjust the network's topology accordingly.
 
