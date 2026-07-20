@@ -8,9 +8,11 @@
 This tab visualizes **neuron pairs** that were selected for learning (happens every 30 seconds by default)
  The connection strength between them (weight) was either **strengthened** or **weakened**, meaning they became more or less associated with each other.
 
- For example: if Hunger and Satisfaction both happened to be firing at the same time (perhaps the squid just had a positive eating experience) these two neurons would have their connection strengthened when the counter reaches zero
+ For example: if Hunger and Satisfaction both happened to be firing at the same time (perhaps the squid just had a positive eating experience) these two neurons would have their connection strengthened.
 
 Over time the same useful connections will keep strengthening and strong pathways will develop. This is how the squid 'learns' favourable behaviours
+
+This system works in combination with [Spike‐Timing‐Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) to create a predictive network where early signals can anticipate later outcomes.
 
 
 ----------------------------
