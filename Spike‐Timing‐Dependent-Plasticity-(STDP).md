@@ -176,6 +176,8 @@ Pure Hebbian learning:
 
 1. **Asymmetric weight development**: `hunger → pursuing_food` becomes stronger than `pursuing_food → hunger`
 
+> Use [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory) to examine weights
+
 2. **Predictive activation**: Neurons earlier in behavioural chains will activate neurons later in the chain
 
 3. **Directional animations**: Visual pulses travel in the learned direction during Hebbian learning cycles
