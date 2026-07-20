@@ -8,7 +8,7 @@ Traditional backpropagation is not used for learning, instead relying on [Hebbia
 
 ...
 
-<h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 7 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
+<h4>1. Core Architecture</h4> <ul><li>The network starts as a single-layer perceptron with 8 core, named neurons. These neurons represent the fundamental emotional and physical states of the squid:
 
 * Circular (Basic Needs): hunger, happiness, cleanliness, sleepiness
 * Square (Complex States): satisfaction, anxiety, curiosity
