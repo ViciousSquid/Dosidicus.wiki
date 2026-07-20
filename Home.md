@@ -36,7 +36,8 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 ### Biological Autonomy
 
 * **[Vision System](https://github.com/ViciousSquid/Dosidicus/wiki/Vision-system)** — Realistic foraging and food detection.
-* **[Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)** — The algorithm behind 30-second learning cycles.
+* **[Hebbian Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)** — 30-second learning cycles.
+* **[Spike‐Timing‐Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP))**
 * **[Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** — How the squid creates new neurons based on environment.
 * **[Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)** — Making choices based on hunger, sleep, and memory.
 
