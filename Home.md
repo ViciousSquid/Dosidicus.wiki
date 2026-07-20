@@ -42,6 +42,7 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 
 ### `STRINg Engine` Architecture & Logic
 * **[Engine Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)** — High-level system architecture.
+* **[Neural Network: Technical Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network:-Technical-Overview)**
 * **[Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)**
 * **[How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)** - a unique form of artificial neurogenesis 
 * **[main.py](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)** — The main simulation loop.
