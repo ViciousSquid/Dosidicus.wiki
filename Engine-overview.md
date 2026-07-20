@@ -51,7 +51,7 @@ Treats neural networks not as static architectures, but as evolving structures.
 
 ## Read Next: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary) overview
 
-#### Further engine studies:
+#### Further STRINg engine studies:
 
 - [Neural Network: Technical Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network:-Technical-Overview)
 - [Brain Format (json)](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Format)
