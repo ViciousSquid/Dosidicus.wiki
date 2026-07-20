@@ -1,5 +1,8 @@
 ## `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
 
+
+<img src="https://github.com/user-attachments/assets/bced93bd-da15-448f-885d-3f84c4b59803" width="700">
+
 - Neurons are **dynamically [created](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) and removed** based on experience patterns - this allows the network to dynamically reshape itself over time.
 
 - Neurons are labelled by function such as `novelty`, `stress`, and `reward` <br> **neural growth reflects the type of experience that produced them.**
