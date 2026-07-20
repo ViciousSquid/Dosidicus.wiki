@@ -4,7 +4,7 @@
 
 <p> The system's neural network is a unique, single-layer, fully-connected network architecture that dynamically grows through a process of neurogenesis.
 
-Traditional backpropagation is not used for learning, instead relying on a hybrid [Hebbian](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) susyem with [Spike‐Timing‐Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) (60/40 split)
+Traditional backpropagation is not used for learning, instead relying on [Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning) and [Spike‐Timing‐Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) (60/40 split)
 
 ...
 
