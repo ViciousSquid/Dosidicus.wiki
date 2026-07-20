@@ -11,6 +11,8 @@ This tab visualizes **neuron pairs** that were selected for learning (happens ev
  For example: if Hunger and Satisfaction both happened to be firing at the same time (perhaps the squid just had a positive eating experience) these two neurons would have their connection strengthened.
 
 Over time the same useful connections will keep strengthening and strong pathways will develop. This is how the squid 'learns' (good OR bad!)
+
+
 This system works in combination with [Spike‐Timing‐Dependent Plasticity (STDP)](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) to create a predictive network where early signals can anticipate later outcomes.
 
 
