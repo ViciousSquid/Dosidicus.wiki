@@ -13,7 +13,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 Micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure
 
-<img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.2.0_LatestVersion/images/SQUID.gif" width="200">
+<img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.5.0_LatestVersion/images/SQUID.gif" width="200">
 
 ### Scientific name _**Dosidicus electronicus**_
 
