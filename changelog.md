@@ -2,13 +2,16 @@
 ### version 2.6.5.0 (Milestone 4) _LATEST RELEASE_
 `24 July 2026`
 
-*
+* **Bug Fixes**
+
+  - Corrected boolean value handling across neural and tool interfaces.
+  - Improved decoration-based vision input and external-state rendering updates.
+  - Fixed tooltip binary-neuron detection and connection effect application.
 * NEW: [sleep_replay plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Sleep-Replay-&-Consolidation) - memories are replayed/consolidated and weights updated during sleep
 * STDP is now enabled by default
 * Optimised hot-paths
 * FIX: Decorations were invisible to the async vision worker
-* Bug fixes and improvements
-
+* Redesigned Decisions tab with confidence gauges, action rankings, drive meters and live thought narration.
 * Working macOS build (_needs testers_)
 
 
