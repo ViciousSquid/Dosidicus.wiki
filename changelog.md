@@ -1,6 +1,6 @@
 
 ### version 2.6.5.0 (Milestone 4) _LATEST RELEASE_
-`18 July 2026`
+`24 July 2026`
 
 *
 * NEW: [sleep_replay plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Sleep-Replay-&-Consolidation) - memories are replayed/consolidated and weights updated during sleep
