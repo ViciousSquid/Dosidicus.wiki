@@ -10,7 +10,6 @@
 * NEW: [sleep_replay plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Sleep-Replay-&-Consolidation) - memories are replayed/consolidated and weights updated during sleep
 * STDP is now enabled by default
 * Optimised hot-paths
-* FIX: Decorations were invisible to the async vision worker
 * Redesigned Decisions tab with confidence gauges, action rankings, drive meters and live thought narration.
 * Working macOS build (_needs testers_)
 
