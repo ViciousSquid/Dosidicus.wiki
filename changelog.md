@@ -1,10 +1,13 @@
 
-### version 2.6.4.0 (Milestone 4) _LATEST RELEASE_
+### version 2.6.5.0 (Milestone 4) _LATEST RELEASE_
 `18 July 2026`
 
 *
 * NEW: [sleep_replay plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Sleep-Replay-&-Consolidation) - memories are replayed/consolidated and weights updated during sleep
 * STDP is now enabled by default
+* Optimised hot-paths
+* FIX: Decorations were invisible to the async vision worker
+* Bug fixes and improvements
 
 * Working macOS build (_needs testers_)
 
