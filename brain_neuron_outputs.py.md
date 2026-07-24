@@ -1,7 +1,7 @@
 #### brain_neuron_outputs.py
 **output system** that bridges neuron activations to game behaviours (bindings)
 
-When neurons fire above configurable thresholds, this system triggers corresponding game actions (hooks) like fleeing, seeking food, or changing colour. It completes the sensorimotor loop—inputs flow in through hooks, propagate through the network, and outputs emerge here to drive the squid's behaviour.
+When neurons fire above configurable thresholds, this system triggers corresponding game actions (hooks) like fleeing, seeking food, or changing colour. It completes the sensorimotor loop—inputs flow in through [hooks](https://github.com/ViciousSquid/Dosidicus/wiki/brain_neuron_hooks.py), propagate through the network, and outputs emerge here to drive the squid's behaviour.
 
 #### NeuronOutputBinding Dataclass:
 
