@@ -1,5 +1,7 @@
 
-<img src="https://github.com/user-attachments/assets/59a58368-23ad-464d-866f-ade3ae90fbdb" width="600">
+<img src="https://github.com/user-attachments/assets/c2d33509-dac3-45e7-831d-fd46acedd15a" width="600">
+
+
 
 
  <p> The <strong>Decisions Tab</strong> provides a fascinating, step-by-step visualization of your squid's thought process. It breaks down how the squid goes from assessing his environment and internal needs to making a final, actionable decision. This view is updated every time the squid makes a new choice. </p> 
