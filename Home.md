@@ -28,6 +28,7 @@ A digital cephalopod exhibiting emergent behaviour through artificial neural pla
 
 # Getting Started
 New to Dosidicus? Start here to understand how to interact with your squid.
+* **[Raising a Neural Network as a Pet](https://github.com/ViciousSquid/Dosidicus/wiki/Raising-a-Neural-Network-as-a-Pet)**
 * **[Care Guide / Getting Started](https://github.com/ViciousSquid/Dosidicus/wiki/Care-Guide)**
 * **[Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality)** — How different squid types behave.
 * **[Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)** — Managing the squid's environment.
