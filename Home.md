@@ -17,6 +17,7 @@ Micro neural engine for small autonomous agents that learn via Hebbian dynamics 
 
 ### Scientific name _**Dosidicus electronicus**_
 A digital cephalopod exhibiting emergent behaviour through artificial neural plasticity.
+### 📚 53 wiki pages documenting its anatomy, behaviour and neural architecture
 
 ----------------------------------
 
