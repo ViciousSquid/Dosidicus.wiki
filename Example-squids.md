@@ -1,5 +1,8 @@
 
 ### The `example_squids` folder contains saves of squids that have already accumulated some experiences.
+
+## Check out the [Squid Exchange](https://github.com/ViciousSquid/Squid-Exchange) repository
+
 #### Place the ZIP files in the `saves` folder to use them
 This will only work if the file is the **only** file in the saves folder
 
