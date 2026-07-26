@@ -16,6 +16,7 @@ Micro neural engine for small autonomous agents that learn via Hebbian dynamics 
 <img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.5.0_LatestVersion/images/SQUID.gif" width="200">
 
 ### Scientific name _**Dosidicus electronicus**_
+A digital cephalopod exhibiting emergent cognitive behaviour through artificial neural plasticity.
 
 ----------------------------------
 
