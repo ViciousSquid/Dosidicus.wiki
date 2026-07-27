@@ -12,7 +12,7 @@
 * Optimised hot-paths
 * Redesigned Decisions tab with confidence gauges, action rankings, drive meters and live thought narration.
 * Working macOS build (_needs testers_)
-
+* Early preview of Android version (made with Claude Opus 4.8)
 
 ----------------------------
 
