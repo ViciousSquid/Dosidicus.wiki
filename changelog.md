@@ -11,7 +11,7 @@
 * STDP is now enabled by default
 * Optimised hot-paths
 * Redesigned Decisions tab with confidence gauges, action rankings, drive meters and live thought narration.
-* Working macOS build (_needs testers_)
+* Working macOS and Android debug APK builds (_need testers_)
 
 ----------------------------
 
