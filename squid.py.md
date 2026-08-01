@@ -1,4 +1,4 @@
-View source: [squid.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/squid.py) version 2.6.1.2
+View source: [squid.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.5.0_LatestVersion/src/squid.py) _version 2.6.5.0_
 
 
 
