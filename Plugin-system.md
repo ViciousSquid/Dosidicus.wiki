@@ -80,7 +80,7 @@ def trigger_hook(self, hook_name, **kwargs):
 
 ### A Quick Guide to Creating a Plugin
 
-#### A really good starting place would be to look at [multiplayer main.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.5.0_LatestVersion/plugins/multiplayer/main.py) and [achievements main.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.5.0_LatestVersion/plugins/achievements/main.py) and then refer back to this guide
+#### Look at [multiplayer main.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.5.0_LatestVersion/plugins/multiplayer/main.py) and [achievements main.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.5.0_LatestVersion/plugins/achievements/main.py) and then refer back to this guide
 
 This guide will walk you through the essential steps to create a basic plugin that correctly initializes and registers with the system's `PluginManager` _(src/plugin_manager.py)_
 
