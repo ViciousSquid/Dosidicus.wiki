@@ -32,7 +32,7 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 * **[Care Guide / Getting Started](https://github.com/ViciousSquid/Dosidicus/wiki/Care-Guide)**
 * **[Personalities](https://github.com/ViciousSquid/Dosidicus/wiki/Personality)** — How different squid types behave.
 * **[Decoration Window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window)** — Managing the squid's environment.
-
+* **[BRAIN DESIGNER](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer)** — Wire your own squid brain, add or erase entire behaviours
 ---
 
 
