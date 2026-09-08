@@ -1,14 +1,13 @@
-### version 3.0.0 (Milestone 5) _LATEST RELEASE_
+### version 3.0.0 (Milestone 5) *LATEST RELEASE*
 
-### Learning and plasticity
-
-* Hebbian learning now uses accumulated neural activity over time rather than periodic snapshots.
-* Synaptic changes are based on correlations between neuron activity, allowing both positive and negative associations to be learned.
-* Sensory neurons can now act as sources for learned associations.
-* Learned synaptic weights are applied to the squid's internal state and decision-making.
-* STDP is integrated into the core plasticity system
-* Added **tests** covering positive associations, negative associations, sensory learning, consolidation, and the effect of different experiences on the resulting neural network.
-* Removed the previous parallel plugin implementations of core learning algorithms.
+* **Learning and plasticity:**
+   * **Hebbian learning is now continuous-window based**: neural activity is accumulated every simulation tick rather than learned from periodic snapshots.
+   * **Correlation-based learning** now measures how neurons vary together over the learning window, allowing both positive and negative associations to emerge.
+   * **Sensory neurons can now act as learning sources**, allowing experiences originating in the world to form persistent neural associations.
+   * **Learned synaptic changes now feed through neural propagation and modulation into the squid's internal state and behaviour.**
+   * **STDP is now integrated into the core plasticity system**, including directed potentiation and depression based on spike timing.
+   * Added **tests** covering positive/negative associations, sensory learning, STDP, consolidation, and the effect of different experiences on the resulting network.
+   * Removed the previous **parallel plugin implementations of core learning algorithms**, leaving the core engine as the authoritative implementation.
 
 ### Learning loop
 
@@ -21,12 +20,13 @@ Plasticity
     ↓
 Changed synapses
     ↓
-Changed internal state
+Changed neural processing
     ↓
-Changed behaviour
+Changed internal state / behaviour
     ↓
 New experience
 ```
+
 
 
 ---
