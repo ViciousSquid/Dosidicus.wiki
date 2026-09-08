@@ -11,7 +11,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 🦑 _A transparent cognitive sandbox disguised as a digital pet squid with a neural network you can **see thinking**_
 
-Micro neural engine for small autonomous agents that learn via Hebbian dynamics and grow new structure
+* ongoing synaptic plasticity driven by lived neural activity
 
 <img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.5.0_LatestVersion/images/SQUID.gif" width="200">
 
