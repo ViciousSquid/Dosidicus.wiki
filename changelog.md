@@ -6,10 +6,8 @@
 * Synaptic changes are based on correlations between neuron activity, allowing both positive and negative associations to be learned.
 * Sensory neurons can now act as sources for learned associations.
 * Learned synaptic weights are applied to the squid's internal state and decision-making.
-* STDP is integrated into the core plasticity system.
-* Sleep consolidation replays and strengthens important associations and prunes weak connections.
-* Newly generated neurons participate in the plasticity system.
-* Added tests covering positive associations, negative associations, sensory learning, consolidation, and the effect of different experiences on the resulting neural network.
+* STDP is integrated into the core plasticity system
+* Added **tests** covering positive associations, negative associations, sensory learning, consolidation, and the effect of different experiences on the resulting neural network.
 * Removed the previous parallel plugin implementations of core learning algorithms.
 
 ### Learning loop
