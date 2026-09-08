@@ -9,24 +9,78 @@
    * Added **tests** covering positive/negative associations, sensory learning, STDP, consolidation, and the effect of different experiences on the resulting network.
    * Removed the previous **parallel plugin implementations of core learning algorithms**, leaving the core engine as the authoritative implementation.
 
+* **Causal learning and temporal credit assignment:**
+   * Added **action → consequence learning**, allowing the squid to associate its own actions with their subsequent outcomes.
+   * Added **delayed-outcome credit assignment**, so consequences arriving after an action can still modify the neural structures responsible for producing it.
+   * Added an **Action/Outcome Ledger** that records actions, outcomes, evidence and causal relationships.
+   * Causal learning now distinguishes genuine consequences from background changes rather than treating every simultaneous change as an association.
+
+* **Sleep and memory consolidation:**
+   * Added **sleep-time neural consolidation**, allowing waking experiences to be replayed and strengthened into more durable associations.
+   * Strong experiences can be preferentially consolidated rather than treating all neural activity equally.
+   * Consolidation is integrated with the same underlying plasticity/provenance system rather than maintaining a separate learning implementation.
+
+* **Capability-driven neurogenesis:**
+   * Neurogenesis is now driven by **capability deficits and unmet functional requirements**, rather than relying solely on simple stress/novelty triggers.
+   * Added capability monitoring to determine what the squid's existing brain is unable to accomplish.
+   * New neural structure can therefore be grown in response to a **persistent functional deficit**.
+   * Newly generated neurons receive appropriate learning/plasticity treatment as they become part of the network.
+
+* **Neural provenance and transparency:**
+   * Added a **neural provenance system** that records why neural changes occurred and the experience/evidence responsible for them.
+   * Plasticity, STDP, causal learning, consolidation, neurogenesis and the Brain Designer can now contribute to the same provenance record.
+   * Provenance is **saved with the squid**, allowing learned structure to remain explainable across sessions.
+   * The brain's inspection tools can read the organism's recorded history rather than reconstructing an approximation from current weights.
+
+* **Brain inspection and knowledge tools:**
+   * Added the **Knowledge** view for inspecting what the squid has learned and why.
+   * Learning and neuron inspection tools now expose the recorded evidence behind neural changes.
+   * Improved transparency of neural activity, learned connections, causal relationships and structural changes.
+
+* **Core architecture:**
+   * Consolidated neural learning into the core STRINg engine, removing competing plugin implementations of mechanisms that must operate on the same live neural state.
+   * Plasticity, causal learning, consolidation, neurogenesis and provenance now operate as interconnected parts of the organism rather than isolated parallel systems.
+   * Added broader **organism-level tests** covering perception, propagation, action/consequence learning, plasticity, neurogenesis, persistence, behaviour and provenance.
+
 ### Learning loop
 
 ```text
-Experience
-    ↓
-Neural activity
-    ↓
-Plasticity
-    ↓
-Changed synapses
-    ↓
-Changed neural processing
-    ↓
-Changed internal state / behaviour
-    ↓
-New experience
-```
+                    EXPERIENCE
+                        ↓
+                 Neural activity
+                        ↓
+              ┌─────────┴─────────┐
+              ↓                   ↓
+         Plasticity          Causal learning
+       Hebbian / STDP        Action → outcome
+              ↓                   ↓
+              └─────────┬─────────┘
+                        ↓
+                 Changed synapses
+                        ↓
+               Neural propagation
+                        ↓
+              Internal state / action
+                        ↓
+                  New experience
+                        ↓
+              ┌─────────────────┐
+              │ Sleep / replay  │
+              │ consolidation   │
+              └────────┬────────┘
+                       ↓
+                Durable learning
 
+        Persistent capability deficit
+                       ↓
+                Neurogenesis
+                       ↓
+                 New structure
+                       ↓
+               Further learning
+
+       Every change → neural provenance
+```
 
 
 ---
