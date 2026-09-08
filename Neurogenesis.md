@@ -1,16 +1,161 @@
-<html>
-<body>
-<p>Dosidicus does not grow neurons simply because an event happened or because a drive crossed an arbitrary threshold.</p><p>In v3.0, neurogenesis is <strong>capability-driven</strong>.</p><p>A new neuron appears when the existing network has a persistent functional deficiency that ordinary learning cannot resolve.</p><p>The division of responsibility is:</p><ul><li><p><code inline="">src/capability.py</code> — determines <strong>whether the brain needs new structure</strong></p></li><li><p><code inline="">src/neurogenesis.py</code> — determines <strong>what structure to grow and how to wire it</strong></p></li></ul><p>The fundamental question is:</p><blockquote><p><strong>What can the squid currently not represent, regulate, express or distinguish?</strong></p></blockquote><p>A neuron is grown to remedy that limitation.</p><hr><h2>Functional deficits</h2><p>The capability monitor currently recognises six structural problems:</p>
-Deficit | Meaning | Structural remedy
--- | -- | --
-Representation | The network cannot distinguish a recurring situation | A neuron representing that situation
-Regulation | A drive remains outside its comfortable range and is not recovering | A regulatory neuron
-Expression | The squid has learned a cue → action → outcome relationship but has no useful pathway to express it | A relay neuron
-Differentiation | A neuron is being driven by incompatible sources | A new differentiated representation
-Causal differentiation | Two actions are permanently confounded and the network has nowhere to represent their distinction | An action-specific neuron
-Connectivity | A neuron has no useful working connections | A connector neuron
+# Neurogenesis
 
+Dosidicus does not grow neurons simply because an event happened or because a drive crossed an arbitrary threshold.
 
-<p>These are diagnosed from the live network rather than from event counters.</p><hr><h2>Persistent deficiency</h2><p>A diagnosis does not immediately produce a neuron.</p><p>A deficit must persist.</p><p><code inline="">CapabilityMonitor.actionable()</code> requires:</p><ul><li><p>a minimum number of observations;</p></li><li><p>a minimum age;</p></li><li><p>sufficient severity;</p></li><li><p>and evidence that the deficit is <strong>not already resolving</strong>.</p></li></ul><p>This prevents neurogenesis from competing with ordinary plasticity.</p><p>If existing learning is already reducing a deficiency, the brain does not need to grow additional structure merely because the problem has not disappeared yet.</p><hr><h2>Perfectly confounded actions</h2><p>Causal learning introduces an especially interesting case.</p><p>Suppose two actions always occur together:</p><blockquote><p>wiggling + fluttering → satisfaction</p></blockquote><p>The squid cannot honestly determine which action caused the outcome.</p><p>The causal ledger therefore splits the credit rather than inventing a winner.</p><p>If the actions have never been observed separately, the causal system reports an <strong>open question</strong>.</p><p>Neurogenesis only intervenes if the network also lacks the ability to represent the distinction.</p><p>In that situation, a new neuron is created representing one of the actions.</p><p>It is:</p><ul><li><p>driven directly by the action;</p></li><li><p>treated as externally driven;</p></li><li><p>given a single outgoing connection to the disputed outcome;</p></li><li><p>and that connection begins at <strong>zero weight</strong>.</p></li></ul><p>The neuron does not encode a guessed causal relationship.</p><p>It provides somewhere for future evidence to go.</p><p>When the two actions eventually occur separately, ordinary plasticity and causal learning can determine which pathway deserves strengthening.</p><p>Neurogenesis therefore cannot manufacture evidence. It can only provide the structural capacity to represent evidence when the environment eventually supplies it.</p><hr><h2>Growth pacing</h2><p>Neurogenesis is also deliberately paced.</p><p>The brain must:</p><ul><li><p>have existed long enough to grow;</p></li><li><p>remain below its maximum neuron count;</p></li><li><p>satisfy the deficit persistence requirements;</p></li><li><p>and respect the growth cooldown.</p></li></ul><p>Acute deficits can shorten the cooldown, but growth is never allowed to happen as an instantaneous burst.</p><p>The engine uses a clock abstraction so the same timing rules work in both the GUI and the headless trainer.</p><hr><h2>Deepening instead of duplicating</h2><p>When a structural type has reached its cap, the engine does not simply create more copies.</p><p>It can <strong>deepen existing neurons</strong> by increasing their <code inline="">strength_multiplier</code>.</p><p>The multiplier is capped at <code inline="">4.0</code>.</p><p>This means a mature brain can become better at an existing capability without unlimited structural expansion.</p><hr><h2>Every neuron has provenance</h2><p>Every grown neuron has an originating deficit recorded in its provenance.</p><p>The record survives save/load.</p><p>The Brain Tool can therefore answer:</p><blockquote><p><strong>Why does this neuron exist?</strong></p></blockquote><p>The answer comes from the actual diagnostic evidence that caused its creation rather than from the neuron's name or from a retrospective guess.</p><hr><h2>Pruning</h2><p>Structural growth is balanced by structural pruning.</p><p><code inline="">intelligent_pruning()</code> can remove low-utility grown neurons once they are old enough.</p><p>Utility considers factors including:</p><ul><li><p>activation recency;</p></li><li><p>usefulness;</p></li><li><p>uniqueness of specialisation;</p></li><li><p>synaptic structure.</p></li></ul><p>Connector neurons are protected.</p><p>Neuron removal is also recorded in the provenance ledger.</p><hr><h2>The important principle</h2><p>Neurogenesis is not an event-response system.</p><p>It is a form of <strong>structural plasticity</strong>:</p><blockquote><p><strong>experience exposes a persistent limitation → the network diagnoses the limitation → structural growth provides the missing capability.</strong></p></blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+In v3.0, neurogenesis is **capability-driven**.
+
+A new neuron appears when the existing network has a persistent functional deficiency that ordinary learning cannot resolve.
+
+The division of responsibility is:
+
+- `src/capability.py` — determines **whether the brain needs new structure**
+- `src/neurogenesis.py` — determines **what structure to grow and how to wire it**
+
+The fundamental question is:
+
+> **What can the squid currently not represent, regulate, express or distinguish?**
+
+A neuron is grown to remedy that limitation.
+
+---
+
+## Functional deficits
+
+The capability monitor currently recognises six structural problems:
+
+| Deficit | Meaning | Structural remedy |
+|---|---|---|
+| **Representation** | The network cannot distinguish a recurring situation | A neuron representing that situation |
+| **Regulation** | A drive remains outside its comfortable range and is not recovering | A regulatory neuron |
+| **Expression** | The squid has learned a cue → action → outcome relationship but has no useful pathway to express it | A relay neuron |
+| **Differentiation** | A neuron is being driven by incompatible sources | A new differentiated representation |
+| **Causal differentiation** | Two actions are permanently confounded and the network has nowhere to represent their distinction | An action-specific neuron |
+| **Connectivity** | A neuron has no useful working connections | A connector neuron |
+
+These are diagnosed from the live network rather than from event counters.
+
+---
+
+## Persistent deficiency
+
+A diagnosis does not immediately produce a neuron.
+
+A deficit must persist.
+
+`CapabilityMonitor.actionable()` requires:
+
+- a minimum number of observations;
+- a minimum age;
+- sufficient severity;
+- and evidence that the deficit is **not already resolving**.
+
+This prevents neurogenesis from competing with ordinary plasticity.
+
+If existing learning is already reducing a deficiency, the brain does not need to grow additional structure merely because the problem has not disappeared yet.
+
+---
+
+## Perfectly confounded actions
+
+Causal learning introduces an especially interesting case.
+
+Suppose two actions always occur together:
+
+> wiggling + fluttering → satisfaction
+
+The squid cannot honestly determine which action caused the outcome.
+
+The causal ledger therefore splits the credit rather than inventing a winner.
+
+If the actions have never been observed separately, the causal system reports an **open question**.
+
+Neurogenesis only intervenes if the network also lacks the ability to represent the distinction.
+
+In that situation, a new neuron is created representing one of the actions.
+
+It is:
+
+- driven directly by the action;
+- treated as externally driven;
+- given a single outgoing connection to the disputed outcome;
+- and that connection begins at **zero weight**.
+
+The neuron does not encode a guessed causal relationship.
+
+It provides somewhere for future evidence to go.
+
+When the two actions eventually occur separately, ordinary plasticity and causal learning can determine which pathway deserves strengthening.
+
+Neurogenesis therefore cannot manufacture evidence. It can only provide the structural capacity to represent evidence when the environment eventually supplies it.
+
+---
+
+## Growth pacing
+
+Neurogenesis is also deliberately paced.
+
+The brain must:
+
+- have existed long enough to grow;
+- remain below its maximum neuron count;
+- satisfy the deficit persistence requirements;
+- and respect the growth cooldown.
+
+Acute deficits can shorten the cooldown, but growth is never allowed to happen as an instantaneous burst.
+
+The engine uses a clock abstraction so the same timing rules work in both the GUI and the headless trainer.
+
+---
+
+## Deepening instead of duplicating
+
+When a structural type has reached its cap, the engine does not simply create more copies.
+
+It can **deepen existing neurons** by increasing their `strength_multiplier`.
+
+The multiplier is capped at `4.0`.
+
+This means a mature brain can become better at an existing capability without unlimited structural expansion.
+
+---
+
+## Every neuron has provenance
+
+Every grown neuron has an originating deficit recorded in its provenance.
+
+The record survives save/load.
+
+The Brain Tool can therefore answer:
+
+> **Why does this neuron exist?**
+
+The answer comes from the actual diagnostic evidence that caused its creation rather than from the neuron's name or from a retrospective guess.
+
+---
+
+## Pruning
+
+Structural growth is balanced by structural pruning.
+
+`intelligent_pruning()` can remove low-utility grown neurons once they are old enough.
+
+Utility considers factors including:
+
+- activation recency;
+- usefulness;
+- uniqueness of specialisation;
+- synaptic structure.
+
+Connector neurons are protected.
+
+Neuron removal is also recorded in the provenance ledger.
+
+---
+
+## The important principle
+
+Neurogenesis is not an event-response system.
+
+It is a form of **structural plasticity**:
+
+> **experience exposes a persistent limitation → the network diagnoses the limitation → structural growth provides the missing capability.**
