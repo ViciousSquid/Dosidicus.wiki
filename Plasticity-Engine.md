@@ -10,7 +10,7 @@ There is no backpropagation, gradient descent, or offline training phase.
 
 ---
 
-## 1. What the Plasticity Engine does
+## What the Plasticity Engine does
 
 The engine performs four main jobs:
 
@@ -61,48 +61,7 @@ Activity is cheap to collect every tick; the more expensive synaptic update happ
 
 ---
 
-# 2. Why v3 needed a new plasticity engine
-
-The previous learning implementation sampled the network periodically and attempted to learn from whatever activations happened to be visible at that instant.
-
-That creates a serious problem for event-driven neurons.
-
-For example, a sensor such as `can_see_food` may only be active for a small fraction of a learning interval.
-
-A periodic snapshot can therefore completely miss the event.
-
-The v3 engine instead accumulates evidence continuously:
-
-```text
-OLD
-
-tick ────────────────────────────────┐
-                                      │
-                                      ▼
-                              take one snapshot
-                                      │
-                                      ▼
-                                  learn
-
-
-V3
-
-tick  tick  tick  tick  tick  tick  tick ...
- │     │     │     │     │     │     │
- └─────┴─────┴─────┴─────┴─────┴─────┘
-                  │
-                  ▼
-          accumulate evidence
-                  │
-                  ▼
-             commit window
-```
-
-The learning interval therefore becomes primarily a **pacing parameter**, rather than determining whether an experience was seen at all.
-
----
-
-# 3. Per-tick observation
+# Per-tick observation
 
 `PlasticityEngine.observe()` is called every simulation tick.
 
@@ -125,7 +84,7 @@ The observation path is therefore lightweight enough to run continuously.
 
 ---
 
-# 4. Running statistics
+# Running statistics
 
 The engine calculates correlation from running statistics rather than storing a complete activity matrix.
 
@@ -147,7 +106,7 @@ The sign is important.
 
 ---
 
-# 5. Why correlation instead of raw activation products?
+# Why correlation instead of raw activation products?
 
 A simple Hebbian rule such as:
 
@@ -181,7 +140,7 @@ This makes the learned weight represent a relationship rather than simply the ma
 
 ---
 
-# 6. Signed learning
+# Signed learning
 
 Pearson correlation gives the Plasticity Engine three important outcomes.
 
@@ -233,7 +192,7 @@ It can emerge from experience.
 
 ---
 
-# 7. The equilibrium property
+# The equilibrium property
 
 The default engine uses matching values for:
 
@@ -285,7 +244,7 @@ Weights are therefore not arbitrary opaque parameters.
 
 ---
 
-# 8. Constant neurons do not teach
+# Constant neurons do not teach
 
 Correlation requires variance.
 
@@ -312,7 +271,7 @@ This prevents inactive or invariant neurons from generating artificial associati
 
 ---
 
-# 9. Learning sources and learning targets
+# Learning sources and learning targets
 
 A crucial v3 distinction is between **where learning can originate** and **where a learned synapse can terminate**.
 
@@ -340,7 +299,7 @@ This distinction allows the brain to learn from its environment without allowing
 
 ---
 
-# 10. Synapse orientation
+# Synapse orientation
 
 Learning observes pairs without initially assuming a direction.
 
@@ -356,7 +315,7 @@ This prevents the creation of technically valid but functionally inert synapses.
 
 ---
 
-# 11. Pair selection
+# Pair selection
 
 A growing brain can contain a large number of possible neuron pairs.
 
@@ -386,7 +345,7 @@ bounded computation
 
 ---
 
-# 12. New neurons learn faster
+# New neurons learn faster
 
 Newly generated neurons receive a temporary learning-rate multiplier.
 
@@ -404,7 +363,7 @@ It is a temporary adjustment to the same plasticity mechanism.
 
 ---
 
-# 13. STDP integration
+# STDP integration
 
 Version 3 integrates **Spike-Timing Dependent Plasticity** directly into the Plasticity Engine.
 
@@ -452,7 +411,7 @@ to affect the actual synaptic direction correctly.
 
 ---
 
-# 14. Hebbian + STDP blending
+# Hebbian + STDP blending
 
 Hebbian correlation remains the baseline learning signal.
 
@@ -493,7 +452,7 @@ This is important because a zero STDP contribution should not dilute an otherwis
 
 ---
 
-# 15. The complete weight update
+# The complete weight update
 
 For a synapse with current weight `w`, the engine conceptually performs:
 
@@ -550,7 +509,7 @@ The engine records the details of each update, including:
 
 ---
 
-# 16. Eligibility traces
+# Eligibility traces
 
 STDP timing information also provides an eligibility mechanism for later causal learning.
 
@@ -587,7 +546,7 @@ The Plasticity Engine therefore provides the low-level neural machinery that cau
 
 ---
 
-# 17. Commit cycle
+# Commit cycle
 
 The engine separates learning into two phases.
 
@@ -628,7 +587,7 @@ This gives the simulation a cheap per-tick observation path and a bounded learni
 
 ---
 
-# 18. Learning is not the same as propagation
+# Learning is not the same as propagation
 
 The Plasticity Engine **changes the network**.
 
@@ -668,7 +627,7 @@ Propagation answers:
 
 ---
 
-# 19. Provenance
+# Provenance
 
 Every committed neural change passes through the project's recorded neural write path.
 
@@ -694,7 +653,7 @@ Consequently, the Knowledge and Learning tools can explain how a learned connect
 
 ---
 
-# 20. Configuration
+# Configuration
 
 The principal plasticity parameters are represented by `PlasticityConfig`.
 
@@ -719,7 +678,7 @@ The engine can also construct its configuration from the game's existing learnin
 
 ---
 
-# 21. The v3 learning model
+# The v3 learning model
 
 The Plasticity Engine can therefore be summarised as:
 
@@ -766,7 +725,7 @@ The Plasticity Engine can therefore be summarised as:
 
 ---
 
-# 22. Why this architecture matters
+# Why this architecture matters
 
 The Plasticity Engine is deliberately not a generic machine-learning optimiser.
 
