@@ -1,5 +1,7 @@
 sleep **consolidates the day's experience** and **renormalises the network**.
 
+#### > Plugin was promoted to a core engine feature with v3.0
+
 ## What it does
 
 | Phase | Behaviour | Biological analogue |
