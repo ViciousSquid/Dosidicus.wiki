@@ -1,4 +1,3 @@
-# Spike-Timing-Dependent Plasticity
 
 STDP is a core component of Dosidicus' synaptic learning system.
 
