@@ -97,7 +97,7 @@ STDP does not replace the correlation rule.
 
 It contributes where it has an actual timing signal.
 
-See **Spike-Timing-Dependent Plasticity** for details.
+See [**Spike-Timing-Dependent Plasticity**](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)) for details.
 
 ---
 
