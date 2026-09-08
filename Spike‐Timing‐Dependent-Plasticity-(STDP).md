@@ -1,5 +1,7 @@
 **STDP** is a **biologically accurate model** where the temporal relationship between the firing of pre-synaptic and post-synaptic neurons determines whether a connection is strengthened (long-term potentiation) or weakened (long-term depression).
 
+#### > Plugin was promoted to a core engine feature with v3.0
+
 https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity
 
 The logic for a neural "spike" within the engine is defined by a rigorous set of mathematical conditions. 
