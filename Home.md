@@ -17,7 +17,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 ### Scientific name _**Dosidicus electronicus**_
 A digital cephalopod exhibiting emergent behaviour through artificial neural plasticity.
-### 📚 53 wiki pages documenting its anatomy, behaviour and neural architecture
+### 📚 55 wiki pages documenting its anatomy, behaviour and neural architecture
 
 ----------------------------------
 
@@ -49,7 +49,6 @@ New to Dosidicus? Start here to understand how to interact with your squid.
 * **[Engine Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Engine-overview)** — High-level system architecture.
 * **[Neural Network: Technical Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network:-Technical-Overview)**
 * **[Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)**
-* **[How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)** - a unique form of artificial neurogenesis 
 * **[main.py](https://github.com/ViciousSquid/Dosidicus/wiki/main.py)** — The main simulation loop.
 * **[tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)** — Core needs and health management.
 * **[squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py)** — The physical squid class.
