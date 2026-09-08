@@ -1,6 +1,6 @@
-## `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
+# `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
 
-```
+```text
                     WORLD
                       │
                       ▼
@@ -26,7 +26,7 @@
               CAUSAL LEARNING
                       │
                       ▼
-             OUTCOME / REWARD
+                OUTCOME / REWARD
                       │
                       ▼
                 PROVENANCE
@@ -36,62 +36,178 @@
    Learning       Knowledge       Laboratory
 ```
 
+# STRINg Engine Overview
 
-- Neurons are **dynamically [created](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) and removed** based on experience patterns - this allows the network to dynamically reshape itself over time.
+STRINg is the simulation engine underneath Dosidicus.
 
-- Neurons are labelled by function such as `novelty`, `stress`, and `reward` <br> **neural growth reflects the type of experience that produced them.**
+Its purpose is to simulate a small, inspectable adaptive neural organism rather than a conventional trained machine-learning model.
 
-### simulation engine overview:
+There is no backpropagation and no separate training phase.
 
-A "Bottom-Up" sensory system where raw environmental data is distilled into neural inputs, which are then filtered through the squid's [Decision engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) and [personality](https://github.com/ViciousSquid/Dosidicus/wiki/Personality) to produce behaviour.
+The squid learns while it lives.
 
-Built from scratch using NumPy.
+---
 
-- No TensorFlow.
-- No PyTorch.
+## Single-source architecture
 
-### Core properties:
-* Explicit neuron-level simulation
-* Hebbian plasticity
-* Structural growth (neurogenesis)
-* Dual memory system (short-term and long-term)
-* Headless training capability
-* Plugin extensibility
-* Optimised for interpretability not scale.
+Each major neural mechanism has one implementation.
 
-Treats neural networks not as static architectures, but as evolving structures.
+| Mechanism | Core implementation |
+|---|---|
+| Forward propagation | `src/propagation.py` |
+| Synaptic plasticity | `src/plasticity.py` |
+| Spike timing | `src/stdp.py` |
+| Causal learning | `src/causal_learning.py` |
+| Sleep consolidation | `src/consolidation.py` / `src/sleep_consolidation.py` |
+| Capability diagnosis | `src/capability.py` |
+| Structural growth | `src/neurogenesis.py` |
+| Provenance | `src/neural_provenance.py` |
 
----------------------
+The GUI and headless trainer use the same mechanisms.
 
+Plugins are therefore control surfaces and inspectors rather than parallel implementations of the brain.
 
-- Network grows via **[neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)** and self-trains via **[Hebbian learning](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning)**
+---
 
-- Built-in support for **Spike‐Timing‐Dependent Plasticity** ([STDP](https://github.com/ViciousSquid/Dosidicus/wiki/Spike%E2%80%90Timing%E2%80%90Dependent-Plasticity-(STDP)))
-- Automatic **pruning** of redundant neurons and weights (can be turned off)
-- [Experience buffer](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) records and encodes learned experiences
-- [decision_engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine) uses neural data to make decisions
+## Initial brain
 
+A newborn squid contains seven core drives plus the mandatory food-visibility sensor:
 
-------------------
+- `hunger`
+- `happiness`
+- `cleanliness`
+- `sleepiness`
+- `satisfaction`
+- `anxiety`
+- `curiosity`
+- `can_see_food`
 
-* Beta (and optional) support for [AI accelerators via ONNX Runtime](https://github.com/ViciousSquid/Dosidicus/wiki/AI-accelerator-support)
-* _Experimental and a work in progress_
-* _Probably not the best way to do this!_ 😃
+The drives are physiological state.
 
----------------------------------
+The sensor is environmental input.
 
+---
 
+## Neuron roles
 
+The engine distinguishes four important roles.
 
-## Read Next: [Data flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary) overview
+### Pure input
 
-#### Further STRINg engine studies:
+The world writes the value every tick.
+
+Examples:
+
+```text
+can_see_food
+```
+
+Synapses should not target these neurons because propagation cannot meaningfully overwrite them.
+
+### Core drive
+
+The squid model owns the value.
+
+Neural connections can influence drives through neural modulation rather than directly overwriting them.
+
+### Network-driven
+
+The value is produced by neural propagation.
+
+This includes grown neurons, connector neurons and Designer-created neurons.
+
+### Externally driven
+
+The environment or an action currently being performed supplies the value.
+
+Propagation does not overwrite these neurons.
+
+---
+
+## Propagation
+
+Network-driven neurons are updated from a consistent snapshot.
+
+Conceptually:
+
+```text
+target =
+    50
+    + Σ((source − 50) × weight × strength)
+
+new =
+    old + (target − old) × smoothing
+```
+
+Values are clamped to the valid activation range.
+
+A grown neuron's `strength_multiplier` can increase when neurogenesis deepens an existing capability.
+
+---
+
+## Learning
+
+Plasticity collects evidence continuously.
+
+Hebbian learning measures signed correlation.
+
+STDP contributes spike-order information.
+
+Causal learning adds action → consequence information.
+
+Eligibility traces connect delayed outcomes back to the neural activity that preceded them.
+
+Sleep consolidation replays important associations and removes weak structure.
+
+---
+
+## Capability-driven growth
+
+The brain is continuously monitored for persistent functional deficits.
+
+A deficit may concern:
+
+- representation;
+- regulation;
+- expression;
+- differentiation;
+- causal differentiation;
+- connectivity.
+
+Only persistent unresolved deficiencies can trigger structural growth.
+
+---
+
+## Provenance
+
+Every important neural change is recorded.
+
+The provenance ledger records:
+
+- weight changes;
+- neuron births;
+- neuron origins;
+- structural wiring;
+- pruning;
+- learning mechanisms;
+- causal evidence.
+
+The user-facing inspection tools read this record directly.
+
+The result is that a save file is not merely a snapshot of the current brain.
+
+It is a record of how that brain came to exist.
+
+---
+
+## Read Next
+
+[Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
+
+### Further STRINg engine studies
 
 - [Neural Network: Technical Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network:-Technical-Overview)
 - [Brain Format (json)](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Format)
 - [How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)
 - [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
 - [Brain Widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
-
-----------------------
-
