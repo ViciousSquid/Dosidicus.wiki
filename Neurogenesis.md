@@ -1,52 +1,16 @@
+<html>
+<body>
+<p>Dosidicus does not grow neurons simply because an event happened or because a drive crossed an arbitrary threshold.</p><p>In v3.0, neurogenesis is <strong>capability-driven</strong>.</p><p>A new neuron appears when the existing network has a persistent functional deficiency that ordinary learning cannot resolve.</p><p>The division of responsibility is:</p><ul><li><p><code inline="">src/capability.py</code> — determines <strong>whether the brain needs new structure</strong></p></li><li><p><code inline="">src/neurogenesis.py</code> — determines <strong>what structure to grow and how to wire it</strong></p></li></ul><p>The fundamental question is:</p><blockquote><p><strong>What can the squid currently not represent, regulate, express or distinguish?</strong></p></blockquote><p>A neuron is grown to remedy that limitation.</p><hr><h2>Functional deficits</h2><p>The capability monitor currently recognises six structural problems:</p>
+Deficit | Meaning | Structural remedy
+-- | -- | --
+Representation | The network cannot distinguish a recurring situation | A neuron representing that situation
+Regulation | A drive remains outside its comfortable range and is not recovering | A regulatory neuron
+Expression | The squid has learned a cue → action → outcome relationship but has no useful pathway to express it | A relay neuron
+Differentiation | A neuron is being driven by incompatible sources | A new differentiated representation
+Causal differentiation | Two actions are permanently confounded and the network has nowhere to represent their distinction | An action-specific neuron
+Connectivity | A neuron has no useful working connections | A connector neuron
 
-Dosidicus implements **neurogenesis** - the birth of entirely new neurons. This process is triggered when the squid encounters environmental pressures or persistent needs that the current network cannot adequately address. As the squid grows, its brain becomes a literal history of its experiences; a squid raised in a barren environment will possess a significantly different neural structure than one raised in a tank filled with complex stimuli and varied food sources. Users can export these save files, allowing others to explore the unique "cognitive history" of a specific specimen.
 
---------------------
-
-`neurogenesis.py` is the brains’ stem-cell layer: it decides when, why, and how new neurons appear, makes sure they are immediately functional, keeps the network within size & specialization limits, and cleans up the least useful ones—all through a single, auditable pipeline.
-
-View source file: [neurogenesis.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/neurogenesis.py) _(version 2.6.3.0)_
-
-#### Unified neuron creation
-* `create_neuron()` – the only public entry-point used by the UI, BrainWorker, save-load, etc.
-* `create_functional_neuron()` – internal helper that always produces a FunctionalNeuron.
-* All neurons are converted into FunctionalNeuron objects
-
-#### Context-aware experience tracking
-* `ExperienceContext` – a snapshot of why the neuron is being made (trigger type, brain state, environment, outcome, recent actions).
-* `ExperienceBuffer` – rolling FIFO buffer (≈ 50 experiences) that counts how often each specific / parent / core pattern recurs; used to decide when a neuron should actually be spawned.
-* `NeurogenesisTriggerSystem` – state-delta detection (novelty spikes, stress surges, reward rebounds).
-
-#### Functional specialization & wiring
-* Every neuron gets a specialization string (feeding_satisfaction, filth_avoidance, object_investigation, …) derived from the context.
-* `get_functional_connections()` – returns a weighted connection list to existing neurons so the new cell is immediately useful instead of random.
-* `_make_reciprocal_connections()` – guarantees that any outgoing connection ≥ 0.2 gets a matching incoming link so the new neuron can activate/be activated.
-
-#### Placement & visuals
-* `_calculate_functional_position()` – places the neuron near the neurons it will influence, not at random.
-* `_set_neuron_appearance()` – shape (diamond / square / triangle) and color palette encode type and specialization so users can “read” the brain at a glance.
-
-#### Soft & hard limits
-* Per-type caps (max_per_type) – e.g. max 3 stress, 5 novelty, 4 reward.
-* Per-specialization caps (max_per_specialization) – prevents 20 identical “hunger_stress_response” clones.
-* Global neuron cap (max_neurons) – total network size ceiling.
-* Cooldown – minimum seconds between any creation event.
-* Pattern-recurrence thresholds – neuron spawns only after a pattern has repeated 2–5× (depending on specificity).
-
-#### Strengthening instead of duplication
-If a cap is hit, the system boosts an existing neuron (strength_multiplier, utility_score) rather than creating a redundant one.
-
-#### Pruning & housekeeping
-* `intelligent_pruning()` – removes the lowest-utility neuron that is > 5 min old, considering activation recency, uniqueness of specialization, and total synaptic weight.
-* `_rebuild_new_neurons_details_for_lab()` – guarantees the [Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory) “newest neurogenesis neurons” card always has origin data.
-
-#### State integration & runtime updates
-* `update_neuron_activations()` – every tick, functional neurons compute their value from incoming weights; stress neurons collectively suppress anxiety (bi-directional feedback).
-* Emits pulse animations for weights ≥ 0.15 (can be disabled).
-
-#### Persistence & save/load
-* `to_dict()` / `from_dict()` – serializes the entire `ExperienceBuffer`, every `FunctionalNeuron`, counters, and creation history.
-* `ensure_all_neurons_functional()` – on load, converts any legacy neurons discovered in [brain_widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py) into FunctionalNeuron instances so the system stays unified.
-
-#### Achievement hooks
-`set_achievement_callbacks()` – lets the Achievements module receive “neuron created” and “neuron leveled” events for trophies.
+<p>These are diagnosed from the live network rather than from event counters.</p><hr><h2>Persistent deficiency</h2><p>A diagnosis does not immediately produce a neuron.</p><p>A deficit must persist.</p><p><code inline="">CapabilityMonitor.actionable()</code> requires:</p><ul><li><p>a minimum number of observations;</p></li><li><p>a minimum age;</p></li><li><p>sufficient severity;</p></li><li><p>and evidence that the deficit is <strong>not already resolving</strong>.</p></li></ul><p>This prevents neurogenesis from competing with ordinary plasticity.</p><p>If existing learning is already reducing a deficiency, the brain does not need to grow additional structure merely because the problem has not disappeared yet.</p><hr><h2>Perfectly confounded actions</h2><p>Causal learning introduces an especially interesting case.</p><p>Suppose two actions always occur together:</p><blockquote><p>wiggling + fluttering → satisfaction</p></blockquote><p>The squid cannot honestly determine which action caused the outcome.</p><p>The causal ledger therefore splits the credit rather than inventing a winner.</p><p>If the actions have never been observed separately, the causal system reports an <strong>open question</strong>.</p><p>Neurogenesis only intervenes if the network also lacks the ability to represent the distinction.</p><p>In that situation, a new neuron is created representing one of the actions.</p><p>It is:</p><ul><li><p>driven directly by the action;</p></li><li><p>treated as externally driven;</p></li><li><p>given a single outgoing connection to the disputed outcome;</p></li><li><p>and that connection begins at <strong>zero weight</strong>.</p></li></ul><p>The neuron does not encode a guessed causal relationship.</p><p>It provides somewhere for future evidence to go.</p><p>When the two actions eventually occur separately, ordinary plasticity and causal learning can determine which pathway deserves strengthening.</p><p>Neurogenesis therefore cannot manufacture evidence. It can only provide the structural capacity to represent evidence when the environment eventually supplies it.</p><hr><h2>Growth pacing</h2><p>Neurogenesis is also deliberately paced.</p><p>The brain must:</p><ul><li><p>have existed long enough to grow;</p></li><li><p>remain below its maximum neuron count;</p></li><li><p>satisfy the deficit persistence requirements;</p></li><li><p>and respect the growth cooldown.</p></li></ul><p>Acute deficits can shorten the cooldown, but growth is never allowed to happen as an instantaneous burst.</p><p>The engine uses a clock abstraction so the same timing rules work in both the GUI and the headless trainer.</p><hr><h2>Deepening instead of duplicating</h2><p>When a structural type has reached its cap, the engine does not simply create more copies.</p><p>It can <strong>deepen existing neurons</strong> by increasing their <code inline="">strength_multiplier</code>.</p><p>The multiplier is capped at <code inline="">4.0</code>.</p><p>This means a mature brain can become better at an existing capability without unlimited structural expansion.</p><hr><h2>Every neuron has provenance</h2><p>Every grown neuron has an originating deficit recorded in its provenance.</p><p>The record survives save/load.</p><p>The Brain Tool can therefore answer:</p><blockquote><p><strong>Why does this neuron exist?</strong></p></blockquote><p>The answer comes from the actual diagnostic evidence that caused its creation rather than from the neuron's name or from a retrospective guess.</p><hr><h2>Pruning</h2><p>Structural growth is balanced by structural pruning.</p><p><code inline="">intelligent_pruning()</code> can remove low-utility grown neurons once they are old enough.</p><p>Utility considers factors including:</p><ul><li><p>activation recency;</p></li><li><p>usefulness;</p></li><li><p>uniqueness of specialisation;</p></li><li><p>synaptic structure.</p></li></ul><p>Connector neurons are protected.</p><p>Neuron removal is also recorded in the provenance ledger.</p><hr><h2>The important principle</h2><p>Neurogenesis is not an event-response system.</p><p>It is a form of <strong>structural plasticity</strong>:</p><blockquote><p><strong>experience exposes a persistent limitation → the network diagnoses the limitation → structural growth provides the missing capability.</strong></p></blockquote></body></html><!--EndFragment-->
+</body>
+</html>
