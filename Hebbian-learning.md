@@ -1,24 +1,163 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Hebbian Learning</h1><p>Dosidicus does not use backpropagation.</p><p>Its ordinary synaptic plasticity is a biologically-inspired correlation rule implemented by the core <code inline="">PlasticityEngine</code>.</p><p>There is one learning implementation shared by:</p><ul><li><p>the GUI;</p></li><li><p>the headless trainer;</p></li><li><p>tests;</p></li><li><p>and the other learning mechanisms.</p></li></ul><p>The brain therefore does not learn differently depending on which interface is running it.</p><hr><h2>Evidence is collected every tick</h2><p>The network is observed on every simulation tick.</p><p>The learner accumulates statistics continuously and commits synaptic changes on its configured learning interval.</p><p>This distinction matters.</p><p>The learning interval controls <strong>when learning is committed</strong>, not when evidence is collected.</p><p>Fast event neurons such as <code inline="">can_see_food</code> can therefore participate in learning even though slow physiological drives may change over tens of seconds.</p><hr><h2>Correlation</h2><p>The Hebbian component is based on the Pearson correlation between the activity of two neurons over the observation window.</p><p>Conceptually:</p><pre><code class="language-text">positive correlation → strengthen
+# Hebbian Learning
+
+Dosidicus does not use backpropagation.
+
+Its ordinary synaptic plasticity is a biologically-inspired correlation rule implemented by the core `PlasticityEngine`.
+
+There is one learning implementation shared by:
+
+- the GUI;
+- the headless trainer;
+- tests;
+- and the other learning mechanisms.
+
+The brain therefore does not learn differently depending on which interface is running it.
+
+---
+
+## Evidence is collected every tick
+
+The network is observed on every simulation tick.
+
+The learner accumulates statistics continuously and commits synaptic changes on its configured learning interval.
+
+This distinction matters.
+
+The learning interval controls **when learning is committed**, not when evidence is collected.
+
+Fast event neurons such as `can_see_food` can therefore participate in learning even though slow physiological drives may change over tens of seconds.
+
+---
+
+## Correlation
+
+The Hebbian component is based on the Pearson correlation between the activity of two neurons over the observation window.
+
+Conceptually:
+
+```text
+positive correlation → strengthen
 negative correlation → weaken / inhibit
 no correlation       → decay toward zero
-</code></pre><p>The correlation is calculated relative to each neuron's own observed mean.</p><p>This means that a neuron does not need to sit around an arbitrary midpoint to be learnable.</p><hr><h2>Signed weights</h2><p>Synaptic weights range from:</p><pre><code class="language-text">-1.0 ... +1.0
-</code></pre><p>Positive weights are excitatory.</p><p>Negative weights are inhibitory.</p><p>This is important because avoidance can now be learned as genuine inhibitory structure.</p><p>For example:</p><pre><code class="language-text">food → happiness
-</code></pre><p>and:</p><pre><code class="language-text">food → anxiety
-</code></pre><p>can both be learned from different experiences.</p><p>Two squids exposed to the same stimulus can therefore develop opposite associations.</p><hr><h2>Convergence</h2><p>With the configured learning rate and weight decay aligned, a synapse converges toward the measured correlation between its endpoints.</p><p>The weight therefore has an interpretable meaning:</p><blockquote><p><strong>the strength and direction of the observed relationship between these two signals.</strong></p></blockquote><p>The network is not learning an opaque numerical representation.</p><hr><h2>Spike timing</h2><p>Hebbian correlation is combined with STDP when spike timing contains additional information.</p><p>STDP does not replace the correlation rule.</p><p>It contributes where it has an actual timing signal.</p><p>See <strong>Spike-Timing-Dependent Plasticity</strong> for details.</p><hr><h2>Coverage</h2><p>The learner does not permanently restrict itself to two synapses per cycle.</p><p>Candidate pairs are ranked by evidence and the number committed per cycle scales with the available candidate pool, subject to a safety cap.</p><p>This prevents a growing brain from becoming progressively slower to learn simply because it has acquired more neurons.</p><hr><h2>Sensors</h2><p>Sensors can be <strong>sources</strong> of learning.</p><p>They cannot be targets because the world overwrites their activation each tick.</p><p>For example:</p><pre><code class="language-text">can_see_food → satisfaction
-</code></pre><p>is valid.</p><p>The reverse direction into <code inline="">can_see_food</code> is not useful because the environment owns that value.</p><hr><h2>Other mechanisms that can change weights</h2><p>Synaptic changes can originate from several mechanisms:</p>
-Mechanism | Meaning
--- | --
-hebbian | Correlated activity
-stdp | Spike timing
-causal_reward | An action produced a consequence worth learning from
-consolidation | Sleep replay
-neurogenesis | Structural wiring
-reflex | Innate behaviour
-designer | User-created connection
-prune | Removal of an obsolete connection
+```
 
-<p>All changes pass through the common provenance path.</p><hr><h2>Transparency</h2><p>The Learning tab does not reconstruct learning by comparing cached weights.</p><p>The mechanism that changes the synapse records what it did and why.</p><p>This allows Dosidicus to answer:</p><blockquote><p>Why did this weight change?</p></blockquote><p>with the actual mechanism, evidence and experience responsible.</p></body></html><!--EndFragment-->
-</body>
-</html>
+The correlation is calculated relative to each neuron's own observed mean.
+
+This means that a neuron does not need to sit around an arbitrary midpoint to be learnable.
+
+---
+
+## Signed weights
+
+Synaptic weights range from:
+
+```text
+-1.0 ... +1.0
+```
+
+Positive weights are excitatory.
+
+Negative weights are inhibitory.
+
+This is important because avoidance can now be learned as genuine inhibitory structure.
+
+For example:
+
+```text
+food → happiness
+```
+
+and:
+
+```text
+food → anxiety
+```
+
+can both be learned from different experiences.
+
+Two squids exposed to the same stimulus can therefore develop opposite associations.
+
+---
+
+## Convergence
+
+With the configured learning rate and weight decay aligned, a synapse converges toward the measured correlation between its endpoints.
+
+The weight therefore has an interpretable meaning:
+
+> **the strength and direction of the observed relationship between these two signals.**
+
+The network is not learning an opaque numerical representation.
+
+---
+
+## Spike timing
+
+Hebbian correlation is combined with STDP when spike timing contains additional information.
+
+STDP does not replace the correlation rule.
+
+It contributes where it has an actual timing signal.
+
+See **Spike-Timing-Dependent Plasticity** for details.
+
+---
+
+## Coverage
+
+The learner does not permanently restrict itself to two synapses per cycle.
+
+Candidate pairs are ranked by evidence and the number committed per cycle scales with the available candidate pool, subject to a safety cap.
+
+This prevents a growing brain from becoming progressively slower to learn simply because it has acquired more neurons.
+
+---
+
+## Sensors
+
+Sensors can be **sources** of learning.
+
+They cannot be targets because the world overwrites their activation each tick.
+
+For example:
+
+```text
+can_see_food → satisfaction
+```
+
+is valid.
+
+The reverse direction into `can_see_food` is not useful because the environment owns that value.
+
+---
+
+## Other mechanisms that can change weights
+
+Synaptic changes can originate from several mechanisms:
+
+| Mechanism | Meaning |
+|---|---|
+| `hebbian` | Correlated activity |
+| `stdp` | Spike timing |
+| `causal_reward` | An action produced a consequence worth learning from |
+| `consolidation` | Sleep replay |
+| `neurogenesis` | Structural wiring |
+| `reflex` | Innate behaviour |
+| `designer` | User-created connection |
+| `prune` | Removal of an obsolete connection |
+
+All changes pass through the common provenance path.
+
+---
+
+## Transparency
+
+The Learning tab does not reconstruct learning by comparing cached weights.
+
+The mechanism that changes the synapse records what it did and why.
+
+This allows Dosidicus to answer:
+
+> Why did this weight change?
+
+with the actual mechanism, evidence and experience responsible.
