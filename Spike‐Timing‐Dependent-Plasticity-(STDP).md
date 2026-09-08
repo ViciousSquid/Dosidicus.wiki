@@ -1,192 +1,151 @@
-**STDP** is a **biologically accurate model** where the temporal relationship between the firing of pre-synaptic and post-synaptic neurons determines whether a connection is strengthened (long-term potentiation) or weakened (long-term depression).
+# Spike-Timing-Dependent Plasticity
 
-#### > Plugin was promoted to a core engine feature with v3.0
+STDP is a core component of Dosidicus' synaptic learning system.
 
-https://en.wikipedia.org/wiki/Spike-timing-dependent_plasticity
+It is implemented in `src/stdp.py` and owned by the core `PlasticityEngine`.
 
-The logic for a neural "spike" within the engine is defined by a rigorous set of mathematical conditions. 
+The STDP plugin does not implement a second learning system. It provides controls and visualisation for the same engine used by the game and headless trainer.
 
-These spike events are stored in a history buffer, allowing the Hebbian algorithm to analyse recent activity and adjust the network's topology accordingly.
+---
 
----------------------------------
+## Spike timing
 
-## What is STDP?
+A spike is recorded when a neuron crosses its spike threshold on a rising edge, subject to its refractory period.
 
-In biological neurons, the timing of action potentials (spikes) relative to each other determines whether synaptic connections strengthen or weaken:
+For a directed synapse:
 
-```
-Pre-synaptic neuron fires BEFORE post-synaptic neuron
-→ Connection STRENGTHENS (Long-Term Potentiation / LTP)
-→ "This input helped cause the output"
-
-Post-synaptic neuron fires BEFORE pre-synaptic neuron  
-→ Connection WEAKENS (Long-Term Depression / LTD)
-→ "Correlation without causation"
+```text
+Δt = post spike time − pre spike time
 ```
 
-This is fundamentally different from classical Hebbian learning exclusively (_STDP plugin disabled_) which only considers whether neurons are **simultaneously active**.
+### Pre before post
 
-### Why STDP Matters for Dosidicus
-
-The simulation involves **behavioural sequences**:
-
-1. See food → Pursue food → Eat food → Feel satisfied
-2. Feel anxious → Flee → Reach safety → Calm down
-3. Get dirty → Feel uncomfortable → Get cleaned → Feel happy
-
-With pure Hebbian learning, all neurons active during these sequences get connected bidirectionally. With STDP, the connections encode **direction**:
-
-- `can_see_food` → `pursuing_food` (seeing food *causes* pursuit)
-- `pursuing_food` → `satisfaction` (pursuit *leads to* satisfaction)
-
-This creates a predictive network where early signals can anticipate later outcomes.
-
-
----------------------
-
-## Implementation Components
-
-### 1. SpikeTracker
-
-Monitors neuron activations and detects "spikes" - moments when activation crosses a threshold.
-
-```python
-# A spike is detected when:
-# 1. Activation crosses above spike_threshold (default: 60)
-# 2. Activation was rising (not just staying high)  
-# 3. Sufficient time since last spike (refractory period)
-
-spike_tracker.record_activation("hunger", 75.0)
+```text
+Δt > 0
 ```
 
-**Key Parameters:**
-- `spike_threshold`: Activation level to trigger spike (default: 60)
-- `spike_rising_threshold`: Minimum activation increase (default: 8)
-- `refractory_period`: Minimum time between spikes (default: 0.08s)
+The presynaptic neuron fired before the postsynaptic neuron.
 
-### 2. STDPLearner
+This produces **LTP**:
 
-Computes weight changes based on spike timing.
-
-```python
-# If "hunger" spiked 100ms before "pursuing_food":
-delta = stdp_learner.compute_stdp_delta("hunger", "pursuing_food")
-# Returns positive value (LTP) - strengthen this connection
-
-# If "satisfaction" spiked before "hunger":
-delta = stdp_learner.compute_stdp_delta("satisfaction", "hunger")  
-# Returns negative value (LTD) - weaken this connection
+```text
+positive weight change
 ```
 
-**The STDP Curve:**
+### Post before pre
 
-```
-Weight Change (Δw)
-      ^
-  LTP |    ****
-      |   *    *
-      |  *      *
-------+--*--------*----------------→ Time Difference (Δt)
-      | *          *
-  LTD |*            *****
-      |
-      
-      Pre fires    Post fires
-      first        first
+```text
+Δt < 0
 ```
 
-### 3. Combined Learning
+This produces **LTD**:
 
-STDP is integrated with existing Hebbian learning via a weighted combination:
-
-```python
-combined_delta = (1 - stdp_weight) * hebbian_delta + stdp_weight * stdp_delta
+```text
+negative weight change
 ```
 
-Default `stdp_weight = 0.4` means:
-- 60% contribution from rate-based Hebbian
-- 40% contribution from timing-based STDP
+### Same sample
 
-### 4. Eligibility Traces
+If both neurons fire on the same simulation sample, there is no ordering information and STDP contributes nothing.
 
-For delayed reward learning (three-factor learning):
+The ordinary correlation rule can already account for simultaneous activity.
 
-```python
-# Squid sees food, pursues it, eats it...
-# Connection spike timing is tracked as "eligibility"
+---
 
-# Later, when satisfaction increases:
-brain_widget.apply_reward_signal(0.5)
-# All recently-active connections with eligibility traces are modulated
+## Timing is sample-based
+
+Dosidicus' simulation speed can vary considerably.
+
+The engine therefore measures timing in the cadence of the samples it actually receives rather than assuming a fixed wall-clock sampling interval.
+
+This means:
+
+> one simulation sample before
+
+has the same meaning in the GUI and in headless training.
+
+The headless trainer therefore receives genuine spike-timing learning rather than a different approximation.
+
+---
+
+## Directed STDP
+
+STDP is calculated for the **specific synapse being updated**.
+
+It does not calculate a symmetric pair score and then apply that score to whichever direction happens to exist.
+
+This is essential because LTP and LTD depend on direction.
+
+---
+
+## Eligibility traces
+
+STDP also contributes to the third-factor learning system through eligibility traces.
+
+An eligibility trace records recent participation of a synapse.
+
+Conceptually:
+
+```text
+activity
+   ↓
+eligibility
+   ↓
+later outcome
+   ↓
+reward modulation
+   ↓
+synaptic change
 ```
 
-This allows the squid to learn from outcomes that happen slightly after the causal actions.
+This allows a consequence that happens seconds after an action to influence the synapses that were active during the preceding behaviour.
 
-### STDPConfig Parameters
+Eligibility is laid down continuously rather than only when the slow Hebbian commit cycle runs.
 
-| Parameter | Default | Description | Tuning Notes |
-|-----------|---------|-------------|--------------|
-| `tau_plus` | 0.15 | LTP time constant (seconds) | Larger = wider learning window |
-| `tau_minus` | 0.15 | LTD time constant (seconds) | Usually same as tau_plus |
-| `A_plus` | 0.08 | LTP amplitude | Larger = stronger potentiation |
-| `A_minus` | 0.05 | LTD amplitude | Usually smaller than A_plus for stability |
-| `time_window` | 0.5 | Max timing difference (seconds) | Game timescale, not biological |
-| `spike_threshold` | 60.0 | Activation to trigger spike | Lower = more spikes, more learning |
-| `stdp_weight` | 0.4 | STDP vs Hebbian balance | 0 = pure Hebbian, 1 = pure STDP |
-| `burst_bonus` | 1.5 | Multiplier for burst activity | Rewards sustained activation |
+---
 
+## Causal reward
 
-### Tuning for Different Behaviours
+When the causal-learning system determines that an action produced a meaningful consequence, its valence is broadcast through the eligible synapses.
 
-**For faster learning (more responsive squid):**
-```python
-config.A_plus = 0.12
-config.A_minus = 0.08
-config.stdp_weight = 0.6
+The resulting weight changes are recorded as:
+
+```text
+causal_reward
 ```
 
-**For more stable learning (less volatile weights):**
-```python
-config.A_plus = 0.05
-config.A_minus = 0.03
-config.stdp_weight = 0.3
+in the provenance ledger.
+
+The reward is distributed according to the evidence represented by the eligibility traces rather than applying an identical fixed increment to every active synapse.
+
+---
+
+## Relationship with Hebbian learning
+
+STDP is a component of a larger plasticity rule:
+
+```text
+correlation
+     +
+spike timing
+     +
+delayed outcome
+     =
+three-factor synaptic learning
 ```
 
-**For longer causal chains:**
-```python
-config.time_window = 1.0       # 1 second window
-config.tau_plus = 0.3
-config.tau_minus = 0.3
-config.eligibility_window = 3.0  # 3 second trace
-```
+STDP contributes only when spike timing provides information.
 
-## Expected Behaviours
+A zero STDP contribution is not treated as an opinion pulling the weight toward zero.
 
-### STDP disabled
+---
 
-Pure Hebbian learning:
-- Neurons active together form bidirectional connections
-- Network learns correlations, not causation
-- Prediction is limited
+## Inspection
 
-### STDP enabled (default behaviour)
+The Learning tab displays the timing contribution.
 
-- Connections encode temporal order (A→B vs B→A)
-- Causal chains emerge (see food → pursue → eat → satisfy)
-- Earlier neurons can "predict" later outcomes
-- Stress neurons connect to anxiety in the right direction
-- Reward neurons strengthen successful behaviour sequences
+The STDP plugin's control panel exposes the actual engine configuration.
 
-### Observable Changes
+The Knowledge tab incorporates timing information into the plain-English explanation of learned associations.
 
-1. **Asymmetric weight development**: `hunger → pursuing_food` becomes stronger than `pursuing_food → hunger`
-
-> Use [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory) to examine weights
-
-2. **Predictive activation**: Neurons earlier in behavioural chains will activate neurons later in the chain
-
-3. **Directional animations**: Visual pulses travel in the learned direction during Hebbian learning cycles
-
-4. The [**Learning tab**](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab) will show **LTP/LTD events** and directional arrows
-
-
+The same system operates in GUI and headless modes.
