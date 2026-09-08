@@ -62,7 +62,7 @@ Fine-tune the simulation and monitor the squid's neural activity.
 ### [The Brain Tool](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)
 * **[Network Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab)** | **[Learning Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab)**
 * **[Memory Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab)** | **[Decisions Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Decisions-tab)**
-* **[Personality Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)**
+* **[Knowledge Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Knowledge-Tab)** | **[Personality Tab](https://github.com/ViciousSquid/Dosidicus/wiki/Personality-tab)**
 
 ### System Settings
 * **[config.ini](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini)** — Adjusting simulation parameters.
