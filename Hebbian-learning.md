@@ -1,5 +1,3 @@
-# Hebbian Learning
-
 Dosidicus does not use backpropagation.
 
 Its ordinary synaptic plasticity is a biologically-inspired correlation rule implemented by the core `PlasticityEngine`.
