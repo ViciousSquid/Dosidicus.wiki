@@ -1,5 +1,3 @@
-# Causal Learning
-
 Correlation tells the squid that two things occur together.
 
 Causal learning asks a different question:
