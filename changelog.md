@@ -37,51 +37,109 @@
    * Learning and neuron inspection tools now expose the recorded evidence behind neural changes.
    * Improved transparency of neural activity, learned connections, causal relationships and structural changes.
 
+* **Multiplayer and social learning:**
+   * Added **consent-based multiplayer visits**, allowing squid to enter other tanks while respecting host admission policy, capacity and identity.
+   * Added **persistent squid identity**, allowing encounters to be associated with the same individual across separate visits rather than treating every visitor as an anonymous conspecific.
+   * Added **remote-mind encounters**, allowing a squid's real STRINg brain to remain active while its body is represented in another tank.
+   * Multiplayer communication now exchanges **observable actions, perceptions and consequences** rather than exposing or synchronising a squid's private neural state.
+   * Added **social perception channels** for conspecific presence, proximity, relative direction, approach/recession, familiarity, recalled positive/negative encounters and active contests.
+   * Social perception is registered through the normal sensor system, allowing multiplayer experiences to enter the neural architecture as **ordinary sensory evidence** rather than special-case cognitive state.
+   * Added **Encounter Sessions** that record the actual interaction between individuals, including actions, observed peer actions, drive changes, outcomes, item interactions, proximity and whether the encounter is a first meeting.
+   * Encounter outcomes are derived from **measured changes in the squid's own internal drives**, rather than predefined move-pair outcome tables.
+   * Multiplayer encounters can now become **persistent, individual-specific memories**, allowing a squid to respond differently to a familiar individual based on what previously happened with that individual.
+   * Added **social consequence attribution**, ensuring that gains, losses and contest outcomes are attributed to the actor that actually caused them rather than incorrectly assigning a visitor's actions to the resident squid.
+   * Multiplayer experiences now feed into the existing **plasticity, causal learning, memory and provenance systems**, closing the loop between social experience and lasting neural change.
+   * Added **visitor lifecycle handling** for entry, encounter tracking, departure, ejection and network disconnection, ensuring incomplete encounters are closed rather than left as orphaned state.
+   * Added **expiring action intents** so stale network commands cannot remain active indefinitely after communication failure.
+   * Added **automatic recovery from network loss**, including returning visiting squid to its home environment when the host disappears.
+   * Added **network discovery watchdog and validation**, improving recovery when multicast discovery fails and preventing malformed network messages from corrupting multiplayer state.
+   * Added **secure remote asset resolution**, including path-traversal and symlink-escape protection when handling network-supplied asset names.
+   * Added multiplayer **privacy protections**, preventing private neural/cognitive state from being exposed through network messages.
+   * Added multiplayer diagnostics including **visitor notifications, encounter indicators, network health monitoring and traffic counters**.
+   * Added comprehensive tests covering **discovery, consent, identity, remote encounters, perception, actions, consequences, contests, social memory, learning, privacy and malformed network input**.
+   * The multiplayer system remains **optional and disabled by default**.
+
 * **Core architecture:**
    * Consolidated neural learning into the core STRINg engine, removing competing plugin implementations of mechanisms that must operate on the same live neural state.
-   * Plasticity, causal learning, consolidation, neurogenesis and provenance now operate as interconnected parts of the organism rather than isolated parallel systems.
-   * Added broader **organism-level tests** covering perception, propagation, action/consequence learning, plasticity, neurogenesis, persistence, behaviour and provenance.
+   * Plasticity, causal learning, consolidation, neurogenesis, provenance and **social/conspecific experience** now operate as interconnected parts of the organism rather than isolated parallel systems.
+   * Added broader **organism-level tests** covering perception, propagation, action/consequence learning, social encounters, plasticity, neurogenesis, persistence, behaviour and provenance.
 
 ### Learning loop
 
 ```text
-                    EXPERIENCE
-                        ↓
-                 Neural activity
-                        ↓
-              ┌─────────┴─────────┐
-              ↓                   ↓
-         Plasticity          Causal learning
-       Hebbian / STDP        Action → outcome
-              ↓                   ↓
-              └─────────┬─────────┘
-                        ↓
-                 Changed synapses
-                        ↓
-               Neural propagation
-                        ↓
-              Internal state / action
-                        ↓
-                  New experience
-                        ↓
-              ┌─────────────────┐
-              │ Sleep / replay  │
-              │ consolidation   │
-              └────────┬────────┘
-                       ↓
-                Durable learning
+                         EXPERIENCE
+                             ↓
+                  ┌──────────┴──────────┐
+                  ↓                     ↓
+             WORLD / BODY         OTHER SQUIDS
+                  ↓                     ↓
+             Sensory input       Social perception
+                  │                     │
+                  └──────────┬──────────┘
+                             ↓
+                       Neural activity
+                             ↓
+                  ┌──────────┴──────────┐
+                  ↓                     ↓
+             Plasticity          Causal learning
+           Hebbian / STDP        Action → outcome
+                  ↓                     ↓
+                  └──────────┬──────────┘
+                             ↓
+                      Changed synapses
+                             ↓
+                    Neural propagation
+                             ↓
+                  Internal state / action
+                             ↓
+                       New experience
+                             ↓
+                  ┌─────────────────────┐
+                  │ Sleep / replay      │
+                  │ consolidation       │
+                  └──────────┬──────────┘
+                             ↓
+                      Durable learning
 
-        Persistent capability deficit
-                       ↓
-                Neurogenesis
-                       ↓
-                 New structure
-                       ↓
-               Further learning
 
-       Every change → neural provenance
+       MULTIPLAYER ENCOUNTER
+
+       Individual A                         Individual B
+            │                                    │
+       STRINg brain                         STRINg brain
+            │                                    │
+            ├──── action_intent ────────────────►│
+            │                                    │
+            │◄──── perception_frame ────────────┤
+            │                                    │
+            │◄──── consequence ─────────────────┤
+            │                                    │
+            ↓                                    ↓
+       Encounter evidence                  Encounter evidence
+            │                                    │
+            ↓                                    ↓
+       Peer-specific memory               Peer-specific memory
+            │                                    │
+            └─────────────┬──────────────────────┘
+                          ↓
+                 Future social perception
+                          ↓
+                 Different response to
+                    THAT individual
+
+
+       Persistent capability deficit
+                    ↓
+              Neurogenesis
+                    ↓
+              New structure
+                    ↓
+             Further learning
+
+       Every neural change
+                    ↓
+             Neural provenance
 ```
-
 
 ---
 
