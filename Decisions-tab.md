@@ -95,17 +95,3 @@ Colours follow the [Memory tab's](Memory-tab) language throughout: green is
 good news, pink is bad, blue is neutral information, amber is worth noticing.
 Pills know which stats are better *low*, so a calm squid's anxiety reads green.
 
----
-
-## What this replaced
-
-The tab used to show a single current winner, a confidence dial, and a bar
-chart of "base urges" and "adjusted urges" that went past too fast to read. It
-described a pipeline — sense, calculate base urges, apply personality and
-memory multipliers, pick the highest — that the engine no longer runs, because
-those multipliers are gone: personality is innate synaptic weight now, and
-memory reaches behaviour through learning rather than through a table applied
-after the fact.
-
-It also only ever showed *now*. By the time you noticed something surprising,
-the thing that caused it was three decisions ago and gone.
