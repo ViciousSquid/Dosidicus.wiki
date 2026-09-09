@@ -1,11 +1,11 @@
 ### Design your own (GPL!) squid brain!
 
-Add & Remove **neurons** / **layers** - see how they affect the squid's ability to process his environment
+Add new **neurons** / **layers** - see how they affect the squid's ability to process his environment
  
 <img src="https://github.com/user-attachments/assets/a488556a-1326-4a07-a0f0-b9c284d94af3" width="70">
 
 Click the brain button in the bottom right of the 
- [network tab](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) to swich into Designer mode
+ [network tab](Network-Tab) to swich into Designer mode
 
 <img src="https://github.com/user-attachments/assets/5b2d88f2-53c0-4af8-ab81-7e501cfcfbf1" width="800">
 
@@ -58,18 +58,14 @@ IF .. anxiety = >60 .. THEN .. seek plant
 
 These can be combined to create reactive behaviours (simulated _biological drives/**urges**_)
 
-
 <img src="https://github.com/user-attachments/assets/08f3ab4a-5790-4df6-b5dd-59547039cfe1" width="300">
 
-[`brains/change_colour_when_see_food.json`](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/custom_brains/Change_colour_when_see_food.json) is an example squid that turns green when he can see food
 
 ------------------------
 
 ### `Generate sparse network`
 
-The 'generate sparse network' button creates biologically-inspired neural networks using the core 8 neurons. Each generated brain is unique and randomised.
+The 'generate sparse network' button creates biologically-inspired neural networks using the 8 required neurons. Each generated brain is unique and randomised.
 
 
 <img src="https://github.com/user-attachments/assets/d15321ca-cc53-44f8-bc45-c4f787995f38" width="300">
-
-see [`src/designer_network_generator.py`](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.1__b1220_(milestone-2)/src/designer_network_generator.py)
