@@ -1,13 +1,5 @@
 Personality affects squid needs and behaviour. A random personality is assigned every time a new squid is born, and could be thought of as a sort of "difficulty level" with 'Lazy' being the easiest and 'Stubborn' being hardest.
 
----------------------------
-
-#### Personality is a **foundational layer** that sits "above" the neural network logic.
-By defining traits in `personality_traits.py` we define the environmental physics of that specific squid’s mind. In a standard neural network, every node is usually treated equal at the start; this approach creates "Cognitive Profiles" that dictate how the network is allowed to function.
-
-#### This effectively solves the "Cold Start" problem of a squid sitting still while its weights are zeroed out, these base_modifiers give it an immediate "instinct" to move, hide, or eat from frame one.
----------------------------------
-
 There are seven different squid personalities that affect their needs and how they behave: 
 
 * `Timid`: Higher chance of becoming anxious 
@@ -20,9 +12,25 @@ There are seven different squid personalities that affect their needs and how th
 
 One of these is randomly chosen at launch
 
+### How personality reaches behaviour
+
+Since v5.0, personality is **innate synaptic weight**, not a rule applied to
+decisions. A timid squid is one born with a stronger startle reflex: the
+tilt in `brain_constants.INNATE_PERSONALITY_BIAS` is applied once, to the
+squid's innate synapses, the moment its personality becomes known.
+
+It used to be a per-personality multiplier table the decision engine applied to
+finished behaviour weights. That put personality *outside* the network
+entirely: nothing the squid experienced could ever change it, and it appeared
+nowhere in the brain the player was looking at.
+
+Because it is now ordinary weight, ordinary learning can reach it — so a timid
+squid that is never frightened can genuinely grow out of it, and you can see
+that happen in the [Knowledge tab](Knowledge-Tab).
+
 A personality type can be forced at launch using the `-p` flag followed by the personality name above (example: `main.py -p lazy`) 
 
-Each personality type presents unique challenges and requirements for the player to manage. Understanding and accommodating the specific needs and behaviours of each personality type is crucial for the player's success in caring for the squid and maintaining its well-being.
+Each personality type presents unique challenges and requirements for the player to manage. Understanding and accommodating the specific needs and behaviors of each personality type is crucial for the player's success in caring for the squid and maintaining its well-being.
 
 Here's a description of the different personality types and their corresponding behaviors in the game:
 
