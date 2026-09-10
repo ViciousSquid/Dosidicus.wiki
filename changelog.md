@@ -1,145 +1,22 @@
 ### version 3.0.0 (Milestone 5) *LATEST RELEASE*
 
-* **Learning and plasticity:**
-   * **Hebbian learning is now continuous-window based**: neural activity is accumulated every simulation tick rather than learned from periodic snapshots.
-   * **Correlation-based learning** now measures how neurons vary together over the learning window, allowing both positive and negative associations to emerge.
-   * **Sensory neurons can now act as learning sources**, allowing experiences originating in the world to form persistent neural associations.
-   * **Learned synaptic changes now feed through neural propagation and modulation into the squid's internal state and behaviour.**
-   * **STDP is now integrated into the core plasticity system**, including directed potentiation and depression based on spike timing.
-   * Added **tests** covering positive/negative associations, sensory learning, STDP, consolidation, and the effect of different experiences on the resulting network.
-   * Removed the previous **parallel plugin implementations of core learning algorithms**, leaving the core engine as the authoritative implementation.
+`September 2026`
 
-* **Causal learning and temporal credit assignment:**
-   * Added **action → consequence learning**, allowing the squid to associate its own actions with their subsequent outcomes.
-   * Added **delayed-outcome credit assignment**, so consequences arriving after an action can still modify the neural structures responsible for producing it.
-   * Added an **Action/Outcome Ledger** that records actions, outcomes, evidence and causal relationships.
-   * Causal learning now distinguishes genuine consequences from background changes rather than treating every simultaneous change as an association.
+#### STRINg v3
 
-* **Sleep and memory consolidation:**
-   * Added **sleep-time neural consolidation**, allowing waking experiences to be replayed and strengthened into more durable associations.
-   * Strong experiences can be preferentially consolidated rather than treating all neural activity equally.
-   * Consolidation is integrated with the same underlying plasticity/provenance system rather than maintaining a separate learning implementation.
+Major cognitive architecture upgrade.
 
-* **Capability-driven neurogenesis:**
-   * Neurogenesis is now driven by **capability deficits and unmet functional requirements**, rather than relying solely on simple stress/novelty triggers.
-   * Added capability monitoring to determine what the squid's existing brain is unable to accomplish.
-   * New neural structure can therefore be grown in response to a **persistent functional deficit**.
-   * Newly generated neurons receive appropriate learning/plasticity treatment as they become part of the network.
-
-* **Neural provenance and transparency:**
-   * Added a **neural provenance system** that records why neural changes occurred and the experience/evidence responsible for them.
-   * Plasticity, STDP, causal learning, consolidation, neurogenesis and the Brain Designer can now contribute to the same provenance record.
-   * Provenance is **saved with the squid**, allowing learned structure to remain explainable across sessions.
-   * The brain's inspection tools can read the organism's recorded history rather than reconstructing an approximation from current weights.
-
-* **Brain inspection and knowledge tools:**
-   * Added the **Knowledge** view for inspecting what the squid has learned and why.
-   * Learning and neuron inspection tools now expose the recorded evidence behind neural changes.
-   * Improved transparency of neural activity, learned connections, causal relationships and structural changes.
-
-* **Multiplayer and social learning:**
-   * Added **consent-based multiplayer visits**, allowing squid to enter other tanks while respecting host admission policy, capacity and identity.
-   * Added **persistent squid identity**, allowing encounters to be associated with the same individual across separate visits rather than treating every visitor as an anonymous conspecific.
-   * Added **remote-mind encounters**, allowing a squid's real STRINg brain to remain active while its body is represented in another tank.
-   * Multiplayer communication now exchanges **observable actions, perceptions and consequences** rather than exposing or synchronising a squid's private neural state.
-   * Added **social perception channels** for conspecific presence, proximity, relative direction, approach/recession, familiarity, recalled positive/negative encounters and active contests.
-   * Social perception is registered through the normal sensor system, allowing multiplayer experiences to enter the neural architecture as **ordinary sensory evidence** rather than special-case cognitive state.
-   * Added **Encounter Sessions** that record the actual interaction between individuals, including actions, observed peer actions, drive changes, outcomes, item interactions, proximity and whether the encounter is a first meeting.
-   * Encounter outcomes are derived from **measured changes in the squid's own internal drives**, rather than predefined move-pair outcome tables.
-   * Multiplayer encounters can now become **persistent, individual-specific memories**, allowing a squid to respond differently to a familiar individual based on what previously happened with that individual.
-   * Added **social consequence attribution**, ensuring that gains, losses and contest outcomes are attributed to the actor that actually caused them rather than incorrectly assigning a visitor's actions to the resident squid.
-   * Multiplayer experiences now feed into the existing **plasticity, causal learning, memory and provenance systems**, closing the loop between social experience and lasting neural change.
-   * Added **visitor lifecycle handling** for entry, encounter tracking, departure, ejection and network disconnection, ensuring incomplete encounters are closed rather than left as orphaned state.
-   * Added **expiring action intents** so stale network commands cannot remain active indefinitely after communication failure.
-   * Added **automatic recovery from network loss**, including returning visiting squid to its home environment when the host disappears.
-   * Added **network discovery watchdog and validation**, improving recovery when multicast discovery fails and preventing malformed network messages from corrupting multiplayer state.
-   * Added **secure remote asset resolution**, including path-traversal and symlink-escape protection when handling network-supplied asset names.
-   * Added multiplayer **privacy protections**, preventing private neural/cognitive state from being exposed through network messages.
-   * Added multiplayer diagnostics including **visitor notifications, encounter indicators, network health monitoring and traffic counters**.
-   * Added comprehensive tests covering **discovery, consent, identity, remote encounters, perception, actions, consequences, contests, social memory, learning, privacy and malformed network input**.
-   * The multiplayer system remains **optional and disabled by default**.
-
-* **Core architecture:**
-   * Consolidated neural learning into the core STRINg engine, removing competing plugin implementations of mechanisms that must operate on the same live neural state.
-   * Plasticity, causal learning, consolidation, neurogenesis, provenance and **social/conspecific experience** now operate as interconnected parts of the organism rather than isolated parallel systems.
-   * Added broader **organism-level tests** covering perception, propagation, action/consequence learning, social encounters, plasticity, neurogenesis, persistence, behaviour and provenance.
-
-### Learning loop
-
-```text
-                         EXPERIENCE
-                             ↓
-                  ┌──────────┴──────────┐
-                  ↓                     ↓
-             WORLD / BODY         OTHER SQUIDS
-                  ↓                     ↓
-             Sensory input       Social perception
-                  │                     │
-                  └──────────┬──────────┘
-                             ↓
-                       Neural activity
-                             ↓
-                  ┌──────────┴──────────┐
-                  ↓                     ↓
-             Plasticity          Causal learning
-           Hebbian / STDP        Action → outcome
-                  ↓                     ↓
-                  └──────────┬──────────┘
-                             ↓
-                      Changed synapses
-                             ↓
-                    Neural propagation
-                             ↓
-                  Internal state / action
-                             ↓
-                       New experience
-                             ↓
-                  ┌─────────────────────┐
-                  │ Sleep / replay      │
-                  │ consolidation       │
-                  └──────────┬──────────┘
-                             ↓
-                      Durable learning
-
-
-       MULTIPLAYER ENCOUNTER
-
-       Individual A                         Individual B
-            │                                    │
-       STRINg brain                         STRINg brain
-            │                                    │
-            ├──── action_intent ────────────────►│
-            │                                    │
-            │◄──── perception_frame ────────────┤
-            │                                    │
-            │◄──── consequence ─────────────────┤
-            │                                    │
-            ↓                                    ↓
-       Encounter evidence                  Encounter evidence
-            │                                    │
-            ↓                                    ↓
-       Peer-specific memory               Peer-specific memory
-            │                                    │
-            └─────────────┬──────────────────────┘
-                          ↓
-                 Future social perception
-                          ↓
-                 Different response to
-                    THAT individual
-
-
-       Persistent capability deficit
-                    ↓
-              Neurogenesis
-                    ↓
-              New structure
-                    ↓
-             Further learning
-
-       Every neural change
-                    ↓
-             Neural provenance
-```
+* **Integrated learning:** Hebbian learning, STDP, sleep consolidation, causal learning and plasticity are now core STRINg systems rather than separate learning plugins.
+* **Adaptive neurogenesis:** the brain can detect representational deficits and grow neurons to address them.
+* **Neural provenance:** synaptic and structural changes retain records of where they came from and why they occurred.
+* **Knowledge Tab:** new tools expose learned knowledge, relationships and their provenance in human-readable form.
+* **Causal learning:** the squid can learn relationships between its actions and their consequences.
+* **Social cognition:** multiplayer encounters can become individual-specific experiences and memories.
+* **Remote minds:** visiting squids retain their own brains while interacting with remote environments.
+* **Android:** new Android implementation with mobile UI and Nearby multiplayer support.
+* **Headless training:** expanded support for running and training squids without the graphical interface.
+* **Brain Tool:** redesigned neural anatomy view with CORE, SENSES and ACTIONS rows, animated brain growth and improved neuron inspection.
+* **Testing:** substantially expanded organism-level tests covering learning, causality, neurogenesis, persistence, multiplayer and statistics.
 
 ---
 
