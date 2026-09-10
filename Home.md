@@ -17,7 +17,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 ### Scientific name _**Dosidicus electronicus**_
 A digital cephalopod exhibiting emergent behaviour through artificial neural plasticity.
-### 📚 56 wiki pages documenting its anatomy, behaviour and neural architecture
+### 📚 57 wiki pages documenting its anatomy, behaviour and neural architecture
 
 ----------------------------------
 
