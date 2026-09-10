@@ -6,6 +6,7 @@
 
 Major cognitive architecture upgrade.
 
+* **Decision engine:** Completely removed all hard-coded behaviours: squid is now entirely neural network driven
 * **Integrated learning:** Hebbian learning, STDP, sleep consolidation, causal learning and plasticity are now core STRINg systems rather than separate learning plugins.
 * **Adaptive neurogenesis:** the brain can detect representational deficits and grow neurons to address them.
 * **Neural provenance:** synaptic and structural changes retain records of where they came from and why they occurred.
