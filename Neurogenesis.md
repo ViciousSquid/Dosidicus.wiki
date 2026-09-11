@@ -108,7 +108,8 @@ of:
 
 `EnhancedNeurogenesis._growth_blocked()` then applies the pacing rules: the
 brain must have been alive for 5 s, must be under `max_neurons` (counted by
-membership), and must be past the growth cooldown. A maximum-severity (acute) deficit may grow sooner
+membership), and must be past the growth cooldown. A maximum-severity (acute) 
+deficit may grow sooner
 than the full cooldown but never instantly — there is a floor of
 `max(10 s, cooldown / 4)`, so a squid with several pinned drives cannot burst
 out a handful of neurons in one second.
@@ -145,19 +146,11 @@ neuron. Given a `Deficit` it:
    does) with the **remedy wiring** (what this specific deficit needs) before
    writing anything, so each synapse is created once with its final value;
 4. adds reciprocal links so the neuron can be driven as well as drive —
-   **damped** by `[Neurogenesis.NeuronProperties] reciprocal_strength`, a
-   setting config.ini has carried since 2.4 that nothing read. Copying the
-   forward weight made every grown neuron half of a self-amplifying loop, and a
-   rule that converges a synapse to the correlation between its endpoints then
-   pinned both at the clamp — so the squid's "strongest knowledge" ended up
-   being tautologies about neurons it had just grown;
+   **damped** by `[Neurogenesis.NeuronProperties] reciprocal_strength`
 5. checks a **viability post-condition**: a neuron that cannot be driven, or
    cannot drive anything, is not a neuron, it is an entry in a dictionary. If
    the wiring so far has left it inert it is connected to the drives its
-   specialisation names. Before this, a neuron grown into a brain sitting near
-   neutral could be born with *zero* synapses — counted, drawn, capped against,
-   and unable to do anything — and the connectivity detector would later
-   "rescue" it, which is the architecture patching a defect it created at birth;
+   specialisation names. 
 6. writes a **birth record** to the provenance ledger.
 
 Wiring is directional and stays that way. A regulator is
