@@ -205,8 +205,7 @@ with a slider to scrub back through the history.
 subject to the learning mechanisms, because it has no policy of its own.
 
 **It is not:** a finite-state machine; a behaviour tree; a planner; a
-reinforcement learner (yet); and — as of 5.0 — no longer a table of formulas
-wearing a neural network as a hat.
+reinforcement learner (yet)
 
 ---
 
