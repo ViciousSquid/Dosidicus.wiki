@@ -17,27 +17,7 @@ carries it out.
 
 ---
 
-## What changed in 5.0, and why
-
-Version 4.0 computed behaviour from hand-written formulas:
-
-```python
-weights["eating"] = hunger * (3.0 if can_see_food > 80 else 0.3) \
-                    * 1.6 ** (hunger / 25)
-weights["approaching_plant"] = (anxiety / 40) * (3.0 if near_plant else 0.5) \
-                               * (4.0 if personality is TIMID else 1.8)
-```
-
-...and a dozen more like them, followed by a memory-influence table and a
-per-personality multiplier table.
-
-Those numbers *were* the squid's behaviour policy. The network could rewire
-itself completely — grow neurons, invert synapses, consolidate a lifetime of
-experience — and the squid would still do exactly what that arithmetic said,
-because **nothing the squid learned was ever consulted when it chose what to
-do**. The Brain Tool showed you a network that was, behaviourally, decorative.
-
-In 5.0 the arithmetic *is* the network. Every number behind a behaviour is a
+The arithmetic *is* the network. Every number behind a behaviour is a
 synapse, and every synapse is something Hebbian learning, STDP, sleep
 consolidation or neurogenesis can move.
 
