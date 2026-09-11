@@ -3,21 +3,9 @@
 `capability.py` decides **whether** the brain needs new structure.
 `neurogenesis.py` decides **what** to grow and **how to wire it**.
 
-## The change in v4.0
+## Overview
 
-Neurogenesis used to be event-driven:
-
-> Anxiety crossed 75, therefore grow a stress neuron.
-> Curiosity crossed 70, therefore grow a novelty neuron.
-
-That is growth as a reflex. It says nothing about whether the network needed
-the neuron. A squid living a busy life grew structure it had no use for, while
-a squid with a real, persistent problem grew none — and the same event was
-being watched by four separate copies of the thresholds (the widget, the
-worker, `HebbianLearning`, and the headless trainer), so which of them fired
-first decided what the squid became.
-
-The model now is:
+The model is:
 
 > The existing network cannot usefully represent, respond to or express X, and
 > that failure has persisted, so it develops structure capable of doing so.
