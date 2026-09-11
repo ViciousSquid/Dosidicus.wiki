@@ -1,6 +1,6 @@
 Dosidicus uses a small, transparent neural architecture designed to make learning visible.
 
-The network is a **single-plane, sparsely connected graph** that learns continuously while the squid lives. It does not use backpropagation, gradient descent, or a separate training phase. Instead, neural activity, synaptic plasticity, causal learning, sleep consolidation and structural growth all operate on the live organism.
+The network is a **small, sparsely connected directed graph of plastic neurons** that learns continuously while the squid lives. It does not use backpropagation, gradient descent, or a separate training phase. Instead, neural activity, synaptic plasticity, causal learning, sleep consolidation and structural growth all operate on the live organism.
 
 The defining principle of version 3 is:
 
