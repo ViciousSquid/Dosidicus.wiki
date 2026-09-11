@@ -108,10 +108,7 @@ of:
 
 `EnhancedNeurogenesis._growth_blocked()` then applies the pacing rules: the
 brain must have been alive for 5 s, must be under `max_neurons` (counted by
-membership — before v5.0 this subtracted the *length* of the excluded-neurons
-list rather than counting the excluded neurons actually present, so a brain
-containing none of them ran five neurons past its own ceiling), and must be
-past the growth cooldown. A maximum-severity (acute) deficit may grow sooner
+membership), and must be past the growth cooldown. A maximum-severity (acute) deficit may grow sooner
 than the full cooldown but never instantly — there is a floor of
 `max(10 s, cooldown / 4)`, so a squid with several pinned drives cannot burst
 out a handful of neurons in one second.
