@@ -143,10 +143,7 @@ neuron. Given a `Deficit` it:
    working;
 2. chooses a name — `type_specialisation`, or an evocative one drawn from a
    pool **keyed by specialisation** when `[Neurogenesis] showmanship = True`.
-   The name is chosen once, at birth. (Until v4.0 a wrapper class renamed the
-   neuron *after* creation and had to migrate a dozen dictionaries to do it;
-   it was also constructed and then immediately discarded, so the documented
-   `showmanship` option did nothing at all.)
+   The name is chosen once, at birth. 
 3. merges the **specialisation wiring** (what a neuron of this kind always
    does) with the **remedy wiring** (what this specific deficit needs) before
    writing anything, so each synapse is created once with its final value;
