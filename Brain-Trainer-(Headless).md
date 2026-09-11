@@ -59,20 +59,12 @@ When Stress: Filth Avoidance is high, satisfaction strongly goes up.
   Confidence: 83% (very confident), strength +0.78
 ```
 
-Until v5.0 the export carried the network and nothing else, so a brain trained
-here arrived with an evolved network and no idea why any of it was the way it
-was. You could read its weights; you could not ask it anything.
-
 ### A note on time
 
 One tick is one second of the squid's life. The trainer advances simulated
 seconds with the ticks, and the neurogenesis engine reads that clock instead of
 the wall clock, so `neurogenesis_cooldown` means what it says even when 1 500
-ticks run per real second. Before v4.0 the trainer had its own propagation
-(no neutral baseline, a 0.1 timestep, clamped to −100…100), its own Hebbian
-rule (a non-negative product, so a trained brain could not contain a single
-inhibitory synapse) and its own growth thresholds — a brain trained here was
-simply not the same object the game ran.
+ticks run per real second. 
 
 Documentation for this tool can be found here: https://github.com/ViciousSquid/Dosidicus/blob/v2.6.1.0__b1218_LatestVersion/headless/README_headless_trainer.md
 
