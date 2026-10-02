@@ -13,7 +13,7 @@ _"What if a Tamagotchi had a neural network and could learn stuff?"_
 
 * ongoing synaptic plasticity driven by lived neural activity
 
-<img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/2.6.5.0_LatestVersion/images/SQUID.gif" width="200">
+<img src="https://raw.githubusercontent.com/ViciousSquid/Dosidicus/3.1_LatestVersion/images/SQUID.gif" width="200">
 
 ### Scientific name _**Dosidicus electronicus**_
 A digital cephalopod exhibiting emergent behaviour through artificial neural plasticity.
