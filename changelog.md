@@ -18,6 +18,7 @@ Major cognitive architecture upgrade.
 * **Headless training:** expanded support for running and training squids without the graphical interface.
 * **Brain Tool:** redesigned neural anatomy view with CORE, SENSES and ACTIONS rows, animated brain growth and improved neuron inspection.
 * **Testing:** substantially expanded organism-level tests covering learning, causality, neurogenesis, persistence, multiplayer and statistics.
+* **NEW:** Windows ARM64 binary (made possible by [PyQt5-WinARM64](https://github.com/ViciousSquid/PyQt5-WinARM64))
 
 ---
 
