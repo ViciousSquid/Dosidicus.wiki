@@ -1,4 +1,4 @@
-# `S`ynthetic `T`emporal `R`ecurrent `I`nspectable `N`etwork
+## `S`ynthetic `T`emporal `R`ecurrent `I`nspectable `N`etwork
 
 ```text
                     WORLD
