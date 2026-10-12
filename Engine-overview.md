@@ -1,4 +1,4 @@
-# `S`imulated `T`amagotchi `R`eactions via `I`nferencing and `N`eurogenesis `(STRINg)`
+# `S`ynthetic `T`emporal `R`ecurrent `I`nspectable `N`etwork
 
 ```text
                     WORLD
