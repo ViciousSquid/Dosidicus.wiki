@@ -1,13 +1,37 @@
-### Version 3.2.0.0 (Milestone 6) *LATEST RRELEASE*
+### 3.2.0.0 - Peer-to-peer evolution
 
-`October 2026`
+`October 2026` 
 
-Enabling the multiplayer plugin exposes opportunities for the squid to meet others, socialise via fighting or mating.
-This is a completely optional decision by users that comes with very real risks but also for real growth.
+#### Squid visit, fight, mate and die - and it stays with them
 
-A squid that is sheltered its whole life and never meets another squid will never develop any "social neurons"
+Every squid is driven by its own network: nothing it does to another squid is scripted, and what happens to it changes it for good. [Story gallery](https://github.com/ViciousSquid/Dosidicus/tree/CANARY/docs/story-gallery) - two networked desktops and an Android visit, captured running.
 
-See the multiplayer plugin documentation for more info
+* **Venturing out:** a squid senses a nearby aquarium (it grows an `aquarium_nearby` sense) and decides with its own network to visit; it comes home when afraid or tired, and always to sleep.
+* **Remote minds:** a visitor's body swims in the host's tank while its brain keeps running at home; its own tank says whose tank it is visiting.
+* **Social senses are grown, never given:** `can_see_squid`, `squid_nearby` and the social play, fight, flee and aggression neurons grow only from encounters, with provenance. They sit on a new **SOCIAL** band in the Brain Network tab and are pruned like any neuron when they stop being useful.
+* **Fights:** started by a grown aggression neuron and won by ability - personality, experience and condition. The object fought over flashes dark red, one cloud covers the scuffle, and a fight leaves a lasting mark.
+* **Rocks and poop:** aimed throws powered by the network, with a stray that narrows with practice; a squid closes in when its target is out of reach, and goes for a squid it remembers badly before a nearer stranger. Hits are felt, never explained. Poop does no harm, but it is not a rock.
+* **Recognition:** each encounter becomes a memory of that individual squid. New **Social** page in the Memory tab and a social card in the Neuron Laboratory.
+* **Mating and inheritance:** a pixel heart beats over a pair that has just mated; the resident lays an egg and, as a parent, stops eating. The hatchling inherits half its weights from each parent, each synapse recorded with the parent it came from.
+* **Life and death:** squid can die of neglect, sickness, starvation as a parent, or their injuries. Every dead squid gets a headstone; hover over it for the epitaph (name, age, fights won and lost). An egg hatching is a new game.
+* **Achievements:** CIRCLE OF LIFE, Fisticuffs!, Scuffle, Tussle and Slugfest.
+* **Consent:** multiplayer asks before it goes on, and warns that encounters change a squid permanently.
+* **Android:** the same lifecycle (deaths, headstones, eggs, matings, hatchlings), live visits over Nearby and rock throws. A visit carries on with the Nearby screen closed; Disconnect ends it.
+* **Protocol:** documented in [`plugins/multiplayer/docs`](https://github.com/ViciousSquid/Dosidicus/tree/CANARY/plugins/multiplayer/docs) and hardened: no private state on the wire, whole datagrams read, bounded decompression, messages accepted only from a visit's own nodes.
+* **Language first:** the language picker appears before anything else starts.
+* **Brain Network tab:** "Hebbian Cycle" now counts the cycles the brain has run (saved with it); the countdown to the next one is on the Learning tab. The network scales to fit the Brain Tool window.
+* **Releases:** tagged builds for Windows, Windows ARM64, macOS, Linux and Android; signed release APK built by CI.
+
+* **Bug Fixes**
+
+  - Fixed a crash when an egg hatched after a visit.
+  - Readable in macOS dark mode (and any dark theme): memory cards, the Neuron Laboratory and the Statistics tab were white text on light backgrounds.
+  - Retina Macs: the tank, the squid and everything in it are sized as designed. The window was shrunk while sprites were drawn twice their size, so the squid filled a third of the tank; the Brain Tool no longer opens covering the screen.
+  - The Brain Network view scales to fit the Brain Tool instead of being drawn too big and cut off.
+  - Host and visiting squid swim on opposite frames, and always animate.
+  - Visitors are labelled with their name.
+
+---
 
 ### version 3.1.0.0 (Milestone 5)
 
