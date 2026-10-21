@@ -1,4 +1,15 @@
-### version 3.1.0.0 (Milestone 5) *LATEST RELEASE*
+### Version 3.2.0.0 (Milestone 6) *LATEST RRELEASE*
+
+`October 2026`
+
+Enabling the multiplayer plugin exposes opportunities for the squid to meet others, socialise via fighting or mating.
+This is a completely optional decision by users that comes with very real risks but also for real growth.
+
+A squid that is sheltered its whole life and never meets another squid will never develop any "social neurons"
+
+See the multiplayer plugin documentation for more info
+
+### version 3.1.0.0 (Milestone 5)
 
 `September 2026`
 
