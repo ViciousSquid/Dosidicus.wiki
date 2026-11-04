@@ -9,6 +9,7 @@ Corrections to [headless trainer](https://github.com/ViciousSquid/Dosidicus/wiki
 - Threat responses have consequences: fleeing and failing to flee produce different outcomes.
 - Testing can freeze learning: evaluation no longer silently accumulates new learning evidence.
 - External feeding is tracked separately: a scripted feed cannot be mistaken for something the squid learned to achieve.
+- Backported these fixes to `3.2.0.0`
 
 ### 3.2.0.0 - Peer-to-peer evolution
 
