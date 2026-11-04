@@ -1,3 +1,15 @@
+### 3.2.1.0
+
+`November 2026` 
+
+Corrections to [headless trainer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Trainer-(Headless)):
+
+- Food must be earned: the neural network must select eating, find visible food and move close enough to consume it.
+- Movement follows neural decisions: the simulated body no longer wanders independently of its action neurons.
+- Threat responses have consequences: fleeing and failing to flee produce different outcomes.
+- Testing can freeze learning: evaluation no longer silently accumulates new learning evidence.
+- External feeding is tracked separately: a scripted feed cannot be mistaken for something the squid learned to achieve.
+
 ### 3.2.0.0 - Peer-to-peer evolution
 
 `October 2026` 
