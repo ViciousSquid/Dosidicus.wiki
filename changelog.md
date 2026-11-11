@@ -1,3 +1,11 @@
+### 3.5.0
+
+- **HUGE Multiplayer update!**
+- Squids can be exposed to the internet (completely optional)
+- They can encounter and interact with other squid which may lead to permanent changes
+- A squid that never meets another squid won't develop social neurons
+- Cross-platform multiplayer between android and Desktop!
+
 ### 3.2.1.0
 
 `November 2026` 
