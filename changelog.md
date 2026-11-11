@@ -1,7 +1,7 @@
 ### 3.5.0
 
 - **HUGE Multiplayer update!**
-- Squids can be exposed to the internet (completely optional) _via plugins -> Plugin Manager -> Multiplayer_
+- Squids can be exposed to the internet (optional) _via plugins -> Plugin Manager -> Multiplayer_
 - They can encounter and interact with other squid which may lead to permanent changes
 - A squid that never meets another squid won't develop social neurons
 - Cross-platform multiplayer between android and Desktop!
