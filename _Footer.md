@@ -1,1 +1,1 @@
-### This Wiki is currently out of date with the latest version (3.5.0) and is undergoing updates
+#### This Wiki was updated for v`3.5.0` on 16th Dec 2026
