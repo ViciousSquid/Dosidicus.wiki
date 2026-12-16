@@ -1,6 +1,7 @@
 ### 3.5.0
 
 - **HUGE Multiplayer update!**
+- Story: [Onion and Cuthbert](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/docs/story-gallery/onion-and-cuthbert/README.md). A real public-internet encounter on 11 November 2026
 - Squids can be exposed to the internet (optional) _via plugins -> Plugin Manager -> Multiplayer_
 - They can encounter and interact with other squid which may lead to permanent changes
 - A squid that never meets another squid won't develop social neurons
