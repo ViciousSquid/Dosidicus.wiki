@@ -1,39 +1,34 @@
+# Experience Buffer
 
-The Experience Buffer is a core component in the system's learning and [neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) (neuron creation) module that functions as a memory for recent, significant events. It maintains a time-ordered log of the squid's context and uses this data to identify recurring patterns, which helps the system decide when and how to create new, functionally specialized neurons.
+**Applies to:** Dosidicus 3.5.0  
+**Implementation:** `ExperienceBuffer` in `src/neurogenesis.py`
 
-```
-TIP: View the experience buffer using the Debug menu
-```
+The Experience Buffer stores recent snapshots of the squid's circumstances: active neurons, recent actions, environmental state, outcome/context and timestamp. It provides a compact record of what the squid has been experiencing and supports inspection of recurring patterns.
 
-#### How the Experience Buffer Works
-The experience buffer is technically implemented as the `ExperienceBuffer` class, which operates in two main ways: maintaining a rolling log and tracking pattern recurrence.
+## What it records
 
-1. Rolling Log (deque): The buffer uses a deque (double-ended queue) to store a fixed, limited number of recent experiences (default maximum is 50 experiences). When a new experience is added, the oldest one is automatically discarded, ensuring the buffer only contains the latest, most relevant context.
+An `ExperienceContext` contains a trigger/category label used for organising the snapshot, active-neuron values, recent actions, environmental context, an outcome label and a timestamp. The buffer is bounded (default capacity 50) and maintains counts for specific, parent and core pattern signatures. These counts help summarise recurring contexts and can be shown in the brain's network interface.
 
-2. Pattern Tracking: When an experience is added, it is processed to generate three levels of **pattern signatures**, which are counted to track how often similar events occur:
+## What it does not decide
 
-*  **Specific Pattern**: The most detailed signature, identifying a precise combination of `trigger`, `outcome`, and primary motivational neuron state.
+Pattern recurrence is **not the current neurogenesis authority**. A recurring event, high curiosity, high anxiety or positive outcome does not automatically earn a neuron.
 
-*  **Parent Pattern**: A broader pattern used for hierarchical grouping.
+The current decision chain is:
 
-*  **Core Pattern**: A minimal pattern used for "fuzzy matching" or identifying basic event categories.
+1. `CapabilityMonitor` observes the live network and builds evidence of its limitations.
+2. A deficit must persist long enough, be observed sufficiently often, reach the severity floor and remain unresolved.
+3. `EnhancedNeurogenesis` filters actionable deficits through its neuron-worthy categories and further evidence tests.
+4. Only then can the growth engine create a neuron to represent something the existing network cannot distinguish.
 
-The system analyses these counts to determine if a situation is a novel event or a recurring pattern, which heavily influences whether a new neuron is created, or if an existing neuron is strengthened.
+Action Discovery can identify a useful conjunction of cues from outcome evidence. That combination may become a candidate representational deficit, but simple repeated co-occurrence is not enough.
 
+## Why retain the buffer?
 
+The buffer supplies the lived context surrounding a change and helps the system and player inspect what was happening around a growth event. It is part of the history and explanatory surface, not a substitute for capability diagnosis. The authoritative reason for a grown neuron is its recorded origin deficit/provenance, not merely the fact that a pattern occurred several times.
 
-----------------
+## Related source
 
-#### Example Experiences (ExperienceContext)
-
-<img src="https://github.com/user-attachments/assets/ecd998a9-e4b9-44d2-8f37-9a04df58515c" width="300">
-
-Each recorded experience is captured as an ExperienceContext object, which is a snapshot of the squid's state and environment at the moment a significant event (the trigger) occurs.
-
-* `trigger_type` - The general category of the event: `novelty`, `stress`, or `reward`.
-* `outcome`	- The result of the experience: `positive`, `negative`, or `neutral`.
-* `active_neurons`	A dictionary of all current neuron activations (e.g., {`hunger`: 20, `anxiety`: 85}).
-* `recent_actions`	A list of recent actions taken by the squid (e.g., [`approach_plant`, `hide`]).
-* `environmental_state`	Key external facts at the time (e.g., {`food_count`: 0, `has_rock`: True}).
-
-
+- [`src/neurogenesis.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/neurogenesis.py)
+- [`src/capability.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/capability.py)
+- [`src/action_discovery.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/action_discovery.py)
+- [`src/brain_network_tab.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_network_tab.py)

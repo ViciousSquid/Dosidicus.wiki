@@ -1,22 +1,29 @@
-#### Responsibilities
+# `brain_tool.py` — brain window and inspection interface
 
-* Builds the multi-tab window (Network, Learning, Memory, Decisions, Statistics, …).
-* Hosts the [BrainWidget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py) in the “Network” tab.
-* Exposes buttons, sliders, tables to stimulate neurons, export data, change learning rate, force a learning cycle, etc.
-* Persists / loads the whole brain state (weights, positions, neurogenesis history) to JSON.
-* Owns the [BrainWorker](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) thread instance (wraps the one inside BrainWidget) and restarts it if it crashes.
-* Bridges between the squid logic ([tamagotchi_logic](https://github.com/ViciousSquid/Dosidicus/wiki/tamagotchi_logic.py)) and the brain widget:
+**Applies to:** Dosidicus 3.5.0  
+**Source:** `src/brain_tool.py`
 
+`SquidBrainWindow` is the desktop window that hosts the live `BrainWidget` and presents the brain's inspection, learning, memory, decisions, knowledge, statistics, network and personality interfaces. It also coordinates the Brain Designer integration and related controls.
 
- – every few seconds it copies the squid’s current `hunger`, `happiness`, `anxiety`… into the widget’s state so the network mirrors the squid.
+## Role in the current architecture
 
- – when the network learns new weights, the squid can query them for [decision-making](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine).
+The window provides the desktop presentation and control surface. The underlying network state and live learning components are owned by `BrainWidget`; reusable algorithms are in the modules under `src/`.
 
+The window creates a `BrainWorker`, starts it, connects its signals, monitors its health and shares the worker reference with the widget/task monitor. This is retained infrastructure and must not be described as proof that the worker performs the brain's learning computations.
 
+## Learning and timers
 
-#### Key internal objects
+The window's learning timer calls `BrainWidget.perform_hebbian_learning()`. That method commits the accumulated samples in the single `PlasticityEngine`; it does not run the old worker-side Hebbian implementation.
 
-* `self.brain_widget` – canvas widget ([brain_widget.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py))
-* `self.tabs` – QTabWidget with all the inspector tabs
-* `self.config_manager` – central place for thresholds, intervals, colours, etc.
-* `self.tamagotchi_logic` – reference to the actual pet simulation (runs in the main game loop)
+The learning UI can present updates and explanations, while the underlying provenance and weight changes are recorded by the brain. Action Discovery and causal learning are separate mechanisms and should not be collapsed into a generic "Hebbian worker" description.
+
+## Designer integration
+
+The Brain Designer can inspect and edit the network architecture. The window manages switching between game and designer modes, pausing/resuming as appropriate, exchanging state through the brain-state bridge and refreshing the displayed network. The Designer is an editing surface for the same brain representation, not a second runtime brain used during ordinary play.
+
+## Related implementation
+
+- [`src/brain_tool.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_tool.py)
+- [`src/brain_widget.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_widget.py)
+- [`src/brain_worker.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_worker.py)
+- [`src/brain_state_bridge.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_state_bridge.py)

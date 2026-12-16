@@ -1,29 +1,41 @@
-_Not to be confused with [brain_render_worker.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py)_
+# `brain_worker.py` — retained worker and retired computation paths
 
-#### brain_worker.py
-A background QThread dedicated to handling computationally expensive brain logic that would otherwise block the UI. It operates on cached snapshots of brain state, processes tasks from a thread-safe queue, and emits results back to the main thread via signals. This separation keeps the simulation responsive even during complex Hebbian learning calculations or neurogenesis evaluations.
+**Applies to:** Dosidicus 3.5.0  
+**Source:** `src/brain_worker.py`
 
-#### Task Queue System:
+This page needs particular care because the class name and much of its original documentation predate the 3.5.0 architecture.
 
-* Uses thread-safe `Queue` for task dispatch
-* Processes three task types: [`neurogenesis`](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis), [`hebbian`](https://github.com/ViciousSquid/Dosidicus/wiki/Hebbian-learning), `state_update`
-* Supports pause/resume for game state changes
+`BrainWorker` is still created and started by `SquidBrainWindow` in `brain_tool.py`. The window monitors its health and connects its signals; the task manager can display worker status. The worker class and its queue API remain in the code for lifecycle/compatibility purposes.
 
-#### Neurogenesis Checks:
+## What the worker no longer computes
 
-* Evaluates stress/novelty/reward triggers against configurable thresholds
-* Emits `neurogenesis_result` signal with creation recommendations
-* Handles emergency stress neuron creation when anxiety exceeds 90
+The following handlers are explicitly retired in 3.5.0:
 
-#### Hebbian Learning:
+- `_perform_neurogenesis_check()` emits a negative/no-growth result. Structural diagnosis and growth are performed against the authoritative live brain state by `CapabilityMonitor` and `BrainWidget` on the main thread.
+- `_perform_hebbian_learning()` emits an empty update. Ordinary plasticity is implemented by `PlasticityEngine` and committed by `BrainWidget.perform_hebbian_learning()`.
+- `_process_state_update()` is a health-check path. It does not provide an alternative forward-propagation implementation.
 
-* Selects top-k neuron pairs based on co-activation scores
-* Includes anti-loop mechanisms (randomization, cooldown penalties on recently-used pairs)
-* Can create new connections between previously unconnected co-active neurons
-* Emits weight updates back to main thread for application
+These handlers were retired because the worker operated on cached/stale copies of the network and had duplicated rules for learning, propagation and growth. Keeping those implementations active would allow two copies of the brain to disagree about what it learned or when it should grow.
 
-#### State Decay Processing:
+## Where the work happens now
 
-* Applies temporal decay toward baseline for non-input neurons
-* Adds small random noise for organic feel
-* Propagates connection effects through the network
+| Operation | Current implementation |
+|---|---|
+| Forward propagation | `BrainWidget.propagate_activations()` using `src/propagation.py` |
+| Per-tick learning evidence | `BrainWidget.observe_for_learning()` |
+| Ordinary synaptic plasticity | `src/plasticity.py` |
+| Action-outcome episodes | `src/causal_learning.py` |
+| Outcome-gated motor learning | `src/action_discovery.py` |
+| Capability diagnosis | `src/capability.py` |
+| Structural growth | `src/neurogenesis.py`, coordinated by `BrainWidget` |
+| Sleep consolidation | `src/consolidation.py` and `src/sleep_consolidation.py` |
+
+## Why keep the class?
+
+The UI still starts and monitors it, and its public queue/signal surface can be reached by older integrations. Its presence does not mean that learning or neurogenesis is being calculated in the thread. Do not describe the 3.5.0 worker as a live neural-processing engine.
+
+## Source references
+
+- [`src/brain_worker.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_worker.py)
+- [`src/brain_tool.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_tool.py)
+- [`src/brain_widget.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_widget.py)

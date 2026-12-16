@@ -1,30 +1,46 @@
-View source file: [brain_widget.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.3.0_LatestVersion/src/brain_widget.py) _(version 2.6.2.0)_
+# `brain_widget.py` — live desktop brain runtime
 
+**Applies to:** Dosidicus 3.5.0  
+**Source:** `src/brain_widget.py`
 
-Main neural network visualization and coordination hub. It serves as the central controller that owns the authoritative brain state, coordinates background worker threads, and integrates all the subsystems that make the neural network function. Everything flows through this widget—stat updates from the game, rendering requests, learning signals, and neurogenesis events all converge here before being dispatched to the appropriate handlers.
+`BrainWidget` is the desktop brain's live state holder and coordinator. It is also a Qt widget responsible for visualising the network, but its role is not merely decorative: it owns the activation state, neuron positions, synaptic weights and the live learning/structural-plasticity components used by the desktop squid.
 
-#### Core State Management:
+## State and network responsibilities
 
-* Maintains the authoritative `state` dictionary with all neuron activations (hunger, happiness, anxiety, etc.)
-* Manages `weights` dictionary for connection strengths between neurons
-* Tracks `neuron_positions` for [visualization](https://github.com/ViciousSquid/Dosidicus/wiki/Network-Tab) layout
+The widget maintains the current neuron state, the weight map, neuron positions and related network metadata. It receives authoritative world/squid inputs through `update_state(new_state)`. When called with a new state, it normalises and stores the externally supplied values. A call without a new state advances network-driven neurons through the common propagation path.
 
-#### Worker Coordination:
+The forward pass is implemented in `src/propagation.py`, not as a separate copy of the transfer function inside the widget. `BrainWidget.propagate_activations()` prepares external drives, chooses network-driven targets, supplies functional-neuron resting levels/strengths and calls the shared `propagate()` function.
 
-* Receives an external [`BrainWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) via `set_brain_worker()` (avoids duplicate thread creation)
-* Owns a [`BrainRenderWorker`](https://github.com/ViciousSquid/Dosidicus/wiki/brain_render_worker.py) for offscreen rendering
-* Coordinates signal/slot connections between workers and UI
+## Learning systems owned by the live brain
 
-#### Subsystems Integrated:
+The widget creates and coordinates the following components:
 
-* [`EnhancedNeurogenesis`](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) for dynamic neuron creation
-* [`ExperienceBuffer`](https://github.com/ViciousSquid/Dosidicus/wiki/Experience-Buffer) for tracking learning experiences
-* `EnhancedBrainTooltips` for hover information
-* Theming with animation styles (Vibrant, Subtle, etc.)
-* Brain state bridge for [designer](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Designer) synchronization
+- `PlasticityEngine` — accumulates per-tick co-activation and spike-timing evidence and commits eligible non-motor synaptic changes.
+- `CapabilityMonitor` — observes the live state and diagnoses persistent deficits.
+- `ActionOutcomeLedger` — records action episodes, consequences and the squid's provisional beliefs.
+- `ActionDiscovery` — explores selected unwired motor actions and learns cue-to-action associations from outcome differences.
+- `EnhancedNeurogenesis` — creates and wires neurons when capability diagnosis establishes a qualifying representational need.
+- `ConsolidationManager` — coordinates sleep-time replay/consolidation.
+- `CausalLedger` / `RecordedSynapses` — preserve why structural and synaptic changes occurred.
 
-#### Key Methods:
+`observe_for_learning()` is called from the propagation path each tick. It sends the same current state to capability observation and causal episode processing, and accumulates samples in the plasticity engine. The normal learning timer later commits accumulated evidence.
 
-* `update_brain_state(stats_dict)` — main entry point for stat updates from the game
-* `set_brain_worker()` — accepts external [worker](https://github.com/ViciousSquid/Dosidicus/wiki/brain_worker.py) instance
-* `export_brain_state_for_designer()` — syncs state with the Brain Designer tool
+## Structural growth
+
+The periodic neurogenesis entry point first handles orphan rescue, then consults the live capability monitor. The historical method name `check_neurogenesis_triggers()` is retained, but its meaning has changed: it no longer treats novelty, stress or reward thresholds as the growth decision. It passes an actionable deficit to the growth engine and records the cause.
+
+## Rendering and UI
+
+The widget also manages neuron positions, connection rendering, animations, tooltips, selection, zoom/pan interactions, reveal/growth animations and brain-view updates. Those presentation mechanisms display the state held by the runtime; they are not independent learning algorithms.
+
+## Threading clarification
+
+The widget may receive a `BrainWorker` reference from `SquidBrainWindow`, but 3.5.0 learning, forward propagation and capability-driven neurogenesis use the authoritative main-thread brain state. The worker's old compute handlers are retired.
+
+## Source references
+
+- [`src/brain_widget.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_widget.py)
+- [`src/propagation.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/propagation.py)
+- [`src/plasticity.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/plasticity.py)
+- [`src/capability.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/capability.py)
+- [`src/neurogenesis.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/neurogenesis.py)

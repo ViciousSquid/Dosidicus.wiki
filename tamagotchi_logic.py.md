@@ -1,48 +1,40 @@
-View source: [tamagotchi_logic.py](https://github.com/ViciousSquid/Dosidicus/blob/2.6.1.2_LatestVersion/src/tamagotchi_logic.py) version 2.6.1.2
+# `tamagotchi_logic.py` — simulation and world coordinator
 
-A **god-object** serving as the central game logic controller. Its primary purpose is to manage the core simulation loop, handle the squid's behaviour and needs, facilitate interactions with the environment, and integrate various game systems, including the neural network, memory, and save/load functionalities.
+**Applies to:** Dosidicus 3.5.0  
+**Source:** `src/tamagotchi_logic.py`
 
+`TamagotchiLogic` coordinates the running tank simulation and connects the world, squid, brain, interface, plugins and persistence systems. It is the owner of the recurring simulation loop; it is not simply a thin wrapper around the squid.
 
-#### Responsibilities
-* Owns the live pet simulation loop (`hunger`, `happiness`, `sickness`, `sleep`, etc.).
-* Spawns and manages world objects: food, poop, decorations, rocks.
-* Runs every-frame update (movement, collisions, timers, cooldowns).
-* Handles user actions: feed, clean, medicine, speed changes, window resize.
-* Coordinates save / load of the entire game state (squid, memories, decorations, brain).
-* Hosts the [plugin](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-system) system (achievements, multiplayer, etc.) and fires hooks.
-* Owns statistics & scoring (distance swam, food eaten, startles, ink clouds…).
-* Bridges pet ← → brain:
-1. – copies squid stats into the neural network so the network mirrors the pet.
-2. – reads learned weights back from the network to influence future decisions.
+## Responsibilities
 
+The class creates and manages simulation timers, advances world objects, coordinates feeding/cleaning/medicine and other interactions, updates squid needs and lifecycle consequences, sends scene snapshots to the vision worker, updates the brain from world state and runs output bindings. It also manages saving/loading, statistics integration and plugin hooks.
 
-#### Key internal objects
-* `self.squid` – the pet instance ([squid.py](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py))
-* `self.brain_window` – the debug UI ([brain_tool.py](https://github.com/ViciousSquid/Dosidicus/wiki/brain_tool.py))
-* `self.food_items` / `poop_items` / `rock_items` – lists of QGraphicsItems
-* `self.neurogenesis_triggers` – counters that tell the brain when to grow new neurons
-* `self.plugin_manager` – loads & runs plugins (multiplayer, achievements, …)
+The main update method is `update_simulation()`. It first runs the plugin pre-update hook and respects the paused simulation state. It then updates continuous statistics, decorations/world objects, interactions and vision input, and advances the squid's current physiology and behaviour. The simulation timer's interval represents elapsed simulation time; higher simulation speed changes the timer interval.
 
+## Brain integration
 
-----------------------------------
+The controller is the bridge between the simulated world and the neural system:
 
-* `TamagotchiLogic.__init__()` constructs the Squid and keeps a reference.
-* Squid receives a back-reference (`self.tamagotchi_logic`) so it can:
-1. – ask for nearby decorations / food
-2. – tell the logic when it threw a rock (for RL reward)
-3. – trigger plugin hooks
+- `BrainNeuronHooks` provides input values derived from real game events and state.
+- `VisionWorker` calculates visible objects and emits a `VisionResult`; the controller applies relevant percepts to the squid/brain.
+- The brain window exposes the live `BrainWidget`.
+- `NeuronOutputMonitor` evaluates output bindings and routes fired actions to game behaviours.
+- The controller reports actual action starts and external interventions to the learning systems where applicable.
 
-#### Data flow every frame:
-* `TamagotchiLogic.update_simulation`()
-* → calls `squid.move_squid`()
-* → copies `squid.hunger` / `happiness` / `anxiety` … into a dict
-* → sends dict to `brain_window.update_brain`() (neural network)
-* Neural network learns, may create new neurons, returns updated weights.
-* `TamagotchiLogic` reads those weights and/or calls `squid.make_decision`() which uses them.
-* Save / load
-* `TamagotchiLogic.save_game`() asks `squid.save_state`() for the pet slice, then bundles it with brain data, memories, decorations, achievements.
-On load the reverse happens; afterwards `sync_state_from_squid`() is called so the squid remains the single source of truth for core stats.
+Do not model `neurogenesis_triggers` as the current growth authority. Historical counters and context flags may still be present in the controller, but 3.5.0 structural growth is diagnosed by `CapabilityMonitor` and authorized by the capability-driven neurogenesis path.
 
-#### [Plugin hooks](https://github.com/ViciousSquid/Dosidicus/wiki/Plugin-Hooks):
-Any time a Squid property changes (via its setters) it fires tamagotchi_logic.plugin_manager.trigger_hook("on_hunger_change", …)
-so plugins (achievements, multiplayer, etc.) can react.
+## Relationship to `Squid`
+
+The controller owns the recurring world/simulation updates and many physiological transitions. `Squid` represents the individual creature and supplies identity, personality, lifecycle state, movement, interaction and body-facing behaviour. The historical `Squid.update_needs()` method is a stub; it was moved to the simulation/controller side.
+
+## Persistence
+
+The controller assembles the save sections, including game state, brain state, statistics, short- and long-term memory, optional custom-brain/achievement data and the 3.5.0 life timeline. The save manager writes those sections into a UUID-named ZIP archive.
+
+## Source references
+
+- [`src/tamagotchi_logic.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/tamagotchi_logic.py)
+- [`src/brain_neuron_hooks.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_neuron_hooks.py)
+- [`src/brain_neuron_outputs.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_neuron_outputs.py)
+- [`src/vision_worker.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/vision_worker.py)
+- [`src/life_timeline.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/life_timeline.py)

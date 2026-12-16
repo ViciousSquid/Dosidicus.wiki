@@ -1,27 +1,46 @@
-## Starting Tips:
+# Care Guide — understanding a squid's learning and needs
 
-- Start a new Game and **play the tutorial** - it will teach you the basics
+**Applies to:** Dosidicus 3.5.0
 
-- Look after the squid's needs (floating statistics window)
+This guide explains what the player may observe and how the 3.5.0 learning mechanisms should be understood. It does not expose every internal timing constant; individual timers, simulation speed and configuration can affect what is seen.
 
-- View his brain in real-time with the Brain Tool
+## The brain learns continuously, then commits
 
-- [Observe](https://github.com/ViciousSquid/Dosidicus/wiki/Learning-Tab) how learning cycles happen every 30 seconds
+The brain accumulates co-activation and spike-timing evidence every simulation tick. The default `[Hebbian] learning_interval` in `config.ini` is 20 seconds; at that interval, the accumulated samples are committed by the Plasticity Engine.
 
-- Open the [Decorations window](https://github.com/ViciousSquid/Dosidicus/wiki/Decoration-window) (**press D**) to add items for your squid to interact with. -
-Drag a decoration into the tank. Click to select, Mouse wheel changes size, DEL to delete a decoration item.
+This is not the same as taking one brain snapshot every 20 seconds. Brief events can contribute because evidence is accumulated between commits. The interval is a pacing control for when updates are applied.
 
-- Observe the squid's [memories](https://github.com/ViciousSquid/Dosidicus/wiki/Memory-tab) to see how he reacts to the environment
+The ordinary plasticity engine does not teach every connection. Motor/action synapses are handled separately by Action Discovery, and fixed-input structure for certain representational neurons is protected from ordinary weight drift.
 
-- **Double click any neuron** to open the [Neuron Laboratory](https://github.com/ViciousSquid/Dosidicus/wiki/Neuron-Laboratory)
+## Action learning is based on consequences
 
-- Press V at any time to toggle the squid's Viewcone
+The squid sometimes explores selected unwired action neurons. The ordinary action contest still decides whether the body performs the action. When an action's outcome has been observed, Action Discovery compares what happened when cues were present with what happened when they were absent. It can strengthen, weaken or reverse a learned cue-to-action relationship.
 
+This is why a squid may take time to develop useful habits. Repeated activity alone is not proof that an action was beneficial.
 
+## New neurons are not awarded for stress or excitement
 
----------------------
+A squid does not automatically grow a neuron simply because it becomes anxious, curious or satisfied. Capability diagnosis looks for a persistent limitation in what the existing network can represent. Growth occurs only when the limitation is actionable and passes the neuron-worthiness tests.
 
-<h3>Care Guide: Nurturing Body and Mind</h3> <p> Caring for your squid is a unique experience that goes beyond simple pet simulation. You are not only responsible for its physical well-being but also for the growth and development of its simulated brain. This guide will walk you through the essentials of caring for your squid's core needs and enriching its environment to foster a healthy, intelligent, and happy companion. </p> <h4>Part 1: Managing Your Squid's Core Needs</h4> <p> Your squid has several fundamental needs that you must monitor and manage. These are handled primarily through the <strong>Actions</strong> menu in the main application window. </p> <ul> <li> <strong>Feeding Your Squid:</strong> <ul> <li><strong>How:</strong> Select <code>Actions > Feed</code> from the menu to drop food into the tank.</li> <li><strong>Why:</strong> Hunger is a primary driver of your squid's behavior. A hungry squid will become anxious and its happiness will decrease. Feeding it not only satisfies hunger but also increases happiness and satisfaction, creating a positive memory.</li> </ul> </li> <li> <strong>Cleaning the Environment:</strong> <ul> <li><strong>How:</strong> As your squid lives in its environment, it will produce poop. Select <code>Actions > Clean</code> or click on a poop and press DEL to delete it.</li> <li><strong>Why:</strong> A dirty environment is a major source of stress and anxiety for your squid. Keeping the tank clean is essential for maintaining high happiness and low stress levels.</li> </ul> </li> <li> <strong>Administering Medicine:</strong> <ul> <li><strong>How:</strong> If your squid becomes sick, select <code>Actions > Medicine</code>.</li> <li><strong>Why:</strong> Sickness can negatively impact all of your squid's stats. Promptly administering medicine is crucial for its recovery and overall health.</li> </ul> </li> </ul> <h4>Part 2: Enriching Your Squid's Mind & Stimulating the Brain</h4> <p> A healthy squid needs more than just food and a clean tank; it needs mental stimulation. Your actions directly influence the development of its neural network through learning (strengthening connections) and neurogenesis (creating new neurons). </p> <h5>Fostering Learning (Strengthening Connections)</h5> <p> Your squid's brain learns by associating events. When two of its neurons are active at the same time, the connection between them gets stronger. You can encourage this process through consistent care. </p> <p> <strong>Example:</strong> When your squid is hungry, its <code>hunger</code> neuron is highly active. When you feed it, its <code>satisfaction</code> neuron becomes active. The brain sees these two events happen together and strengthens the connection between them. Over time, the squid "learns" that eating leads to satisfaction. </p> <h5>Stimulating Neurogenesis (Creating New Neurons)</h5> <p> Neurogenesis is the birth of new neurons and is the key to enriching your squid's mind. You can trigger this process by providing specific types of stimulation that correspond to the three neurogenesis pathways. </p> <ul> <li> <strong>1. Provide Novelty:</strong> <ul> <li><strong>Goal:</strong> To create <code>novel</code> neurons that boost curiosity.</li> <li><strong>How-To:</strong> The best way to provide novelty is to regularly change the squid's environment. Open the <strong>Decorations</strong> window (from the <code>View</code> menu) and drag-and-drop new items like plants or different rocks into the tank. Each new object the squid investigates increases the novelty counter, and when it surpasses its threshold, a new neuron can be born.</li> </ul> </li> <li> <strong>2. Provide Rewards:</strong> <ul> <li><strong>Goal:</strong> To create <code>reward</code> neurons that reinforce happiness and satisfaction.</li> <li><strong>How-To:</strong> Positive reinforcement is key. Consistently feeding the squid when it's hungry, keeping its tank clean, and encouraging play (like interacting with rocks) will increase the reward counter. This teaches the squid which behaviors lead to positive outcomes.</li> </ul> </li> <li> <strong>3. Provide Healthy Challenges:</strong> <ul> <li><strong>Goal:</strong> To create <code>stress</code> neurons that act as coping mechanisms for unpleasant situations.</li> <li><strong>How-To:</strong> While chronic stress is harmful, allowing the squid to experience and overcome small, manageable stressors helps it build resilience. For instance, allowing it to get moderately hungry before feeding it can build the stress counter. When a <code>stress</code> neuron is created, it comes pre-wired with an inhibitory connection to the <code>anxiety</code> neuron, effectively making your squid better at managing anxiety in the future.</li> </ul> </li> </ul> <h5>Cater to Your Squid's Personality</h5> <p> Remember that every squid has a unique personality that affects its needs. Check the <strong>Personality Tab</strong> in the Brain Tool to understand your squid's specific traits and get tailored advice. </p> <p> <strong>Example:</strong> A <strong>Timid</strong> squid's anxiety will decrease significantly when it is near plants, making them an essential decoration for its well-being. In contrast, an <strong>Adventurous</strong> squid will thrive on a constantly changing environment with new decorations to investigate, which will be your primary method for providing novelty. </p>
+A new neuron should therefore have a recorded reason. The Network/Knowledge interfaces and provenance records provide more useful explanations than assuming that every growth event was caused by a high stat.
 
------------------------
+## Sleep and consolidation
 
+During sleep, ordinary waking plasticity pauses and the consolidation system replays selected activity into longer-lasting structure. It can also prune weak connections that have not proved useful. Sleep also changes the squid's physiological state through the simulation's sleep/recovery rules.
+
+## Vision and exploration
+
+A squid sees through a forward-facing 72-degree view cone. It does not receive the old all-direction plant-distance reading. The plant sense is grown the first time a plant is actually seen, while food has a required `can_see_food` input.
+
+## Where to look for explanations
+
+- **Brain view:** current activation and network structure.
+- **Knowledge:** readable statements and recorded experiences behind learned relationships.
+- **Neuron detail/Laboratory:** why a particular neuron or synapse exists.
+- **Life History:** chronological development of the squid and its brain, stored in `timeline.json`.
+
+## Relevant configuration
+
+The checked 3.5.0 defaults include a 20-second plasticity commit interval, signed weights from -1 to +1, and a maximum of four eligible Hebbian pairs per commit. Configuration can be changed, so these are defaults rather than universal timings.
+
+See [`config.ini`](https://github.com/ViciousSquid/Dosidicus/wiki/config.ini), [Action Discovery](https://github.com/ViciousSquid/Dosidicus/wiki/Action-Discovery), [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis) and [Life Timeline](https://github.com/ViciousSquid/Dosidicus/wiki/Life-Timeline).

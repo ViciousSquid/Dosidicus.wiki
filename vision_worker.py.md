@@ -1,34 +1,29 @@
-#### vision_worker.py
-This is the computational engine of the squid's perception. It runs as a background thread (QThread) to ensure that geometric calculations do not "freeze" the main game animations.
+# `vision_worker.py` — asynchronous visibility calculations
 
-#### Core Responsibilities:
-* **Asynchronous Calculation**: Performs vision cone and proximity checks at a fixed frequency (20Hz) **independently of the main game loop**.
-* **Vision Cone Logic**: Determines if objects (food, rocks, plants) are within the squid's 80-degree field of view by calculating the angular difference between the squid's gaze and the object's position.
-* **Proximity Sensing**: Calculates "tactile" proximity to plants. Unlike the vision cone, this uses bounding-box edge distances to detect if the squid is touching or near a plant (0–100 range).
-* **Change Detection**: It monitors the environment and only "alerts" the squid via signals when something meaningful changes (e.g., food just appeared in view).
+**Applies to:** Dosidicus 3.5.0  
+**Source:** `src/vision_worker.py`
 
-#### Key Functions:
+`VisionWorker` is a Qt worker thread dedicated to visibility calculations. It receives snapshots from the main simulation thread, calculates which scene objects are inside the squid's view cone, caches the latest result and emits signals when results are available.
 
-* `_calculate_visibility()` - The math core; checks every scene object against the vision cone and calculates distances.
-* `update_squid_state()` - Receives the squid's current X/Y and gaze angle from the main thread.
-* `update_scene_objects()` - Receives a lightweight list of all items currently in the tank.
-* `_check_and_emit_changes()` - Fires signals like `food_visibility_changed` or `plant_proximity_changed` only when state shifts.
+## Input records
 
-#### Key internal objects
+The worker receives a `SquidVisionState` containing the squid's position, dimensions, view direction, cone angle and window bounds. Scene objects are supplied as lightweight `SceneObject` records with position, size, category and optional identity/food metadata.
 
-* `SquidVisionState`: A data class containing a snapshot of the squid's position, size, and gaze angle.
-* `SceneObject`: A lightweight representation of a world object (food, plant, rock) used for visibility checks.
-* `VisionResult`: A container for the output of a vision cycle, listing visible items and proximity values.
-* `VisionWorker`: The QThread subclass that constantly calculates what is inside the vision cone.
+The main thread is responsible for extracting the scene objects from Qt graphics items. The worker should not be treated as an owner of the Qt scene.
 
+## Output
 
-----------------------
+`VisionResult` includes visible positions for food, plants, rocks, poop and other squid. It also includes the current binary percepts `can_see_food`, `can_see_plant` and `can_see_squid`, and nearest-food convenience information.
 
-#### "Producer-Consumer" model:
+The worker uses the shared `in_view_cone()` geometry from `vision_cone.py`. The current cone is 72 degrees total, and the worker's maximum update rate is 20 Hz.
 
-1.  **Input**: [`Squid.py`](https://github.com/ViciousSquid/Dosidicus/wiki/squid.py) periodically sends its position to the `VisionWorker`.
-2.  **Processing**: `VisionWorker` (in the background) identifies what is visible and sends a `VisionResult` back to the Squid.
-3.  **Behaviour**: The Squid uses that result to decide if it should chase food or feel calm near a plant.
-4.  **Display**: If the VisionWindow is open, it reads those same results to display the "Visible Objects" list to the user.
+## Thread coordination
 
-* **Note:** The VisionWorker includes a "Circuit Breaker" logic to prevent the squid from chasing "ghost food" that was just eaten but hasn't been cleared from the background thread's cache yet.
+The worker stores the latest squid snapshot and scene-object list behind a mutex. State changes wake the worker. It calculates visibility away from the UI thread and emits `visibility_update`; it also emits `food_visibility_changed` when food visibility changes.
+
+The worker's job is perception geometry and visibility caching. It does not run neural propagation, choose an action or execute the squid's behaviour.
+
+## Source
+
+- [`src/vision_worker.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/vision_worker.py)
+- [`src/vision_cone.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/vision_cone.py)

@@ -1,188 +1,44 @@
-Correlation tells the squid that two things occur together.
+# Causal Learning — action episodes, outcomes and beliefs
 
-Causal learning asks a different question:
+**Applies to:** Dosidicus 3.5.0  
+**Implementation:** `src/causal_learning.py`
 
-> **What did I do that caused this consequence?**
-
-Dosidicus v3.0 introduces an explicit action → consequence learning system in `src/causal_learning.py`.
-
----
+Causal Learning gives the squid a record of what it was doing, what it sensed at the time and what changed afterwards. It supplements ordinary correlation-based plasticity with action-centred outcome evidence.
 
 ## Action episodes
 
-When the squid commits to a behaviour, an action episode begins.
+When the squid begins an action, `ActionOutcomeLedger` can open an episode. The episode records the action, its start time and a snapshot of relevant cues. It remains open for an outcome window.
 
-Examples include:
+When the window closes, the ledger measures how the squid's drives changed. It compares those changes with the expected baseline drift when that action was not being performed. This is more informative than simply noticing that two values changed together.
 
-* eating;
-* exploring;
-* sleeping;
-* fleeing;
-* seeking food or plants;
-* interacting with the environment.
+The episode and its consequences can be associated with later synaptic changes through eligibility traces and the provenance ledger.
 
-The episode records the relevant context:
+## Beliefs about the world
 
-* active sensors;
-* extreme drives;
-* the action being performed.
+The ledger also maintains readable beliefs about what actions appear to do to percepts in the environment. For example, the squid may associate inking with another squid disappearing from view.
 
-Continuing the same behaviour belongs to the same episode until its outcome window closes.
+These beliefs are the squid's own working model, supported by the experiences it has recorded. They are not an external guarantee of truth. A coincident event can be attributed to the action even when another cause was responsible; the model can change its mind when later experiences conflict with the belief. The Knowledge interface can expose the statement and the experience behind it.
 
----
+## How this differs from Action Discovery
 
-## Measuring consequences
+The two systems are related but not interchangeable:
 
-After an action has occurred, the engine observes how the squid's drives change.
+- **Causal Learning** records action episodes, measures consequences and maintains the squid's beliefs about what actions seem to cause.
+- **Action Discovery** uses a stricter cue-present versus cue-absent comparison to teach selected cue-to-motor-action synapses. This avoids giving a cue credit merely because it co-occurred with an action.
 
-The outcome is measured over a configurable time window.
+Action Discovery also reports combinations of circumstances for which the action's outcome depends on cues being present together. Such a combination may become a candidate for capability-driven structural growth.
 
-The important quantity is not simply:
+## How this differs from ordinary plasticity
 
-> hunger changed by 20
+`PlasticityEngine` learns from accumulated co-activation and spike timing for eligible synapses. The causal ledger adds the action/outcome context and can apply outcome valence to eligibility traces. Motor synapses are excluded from the ordinary plasticity commit and are handled by Action Discovery.
 
-but:
+## Provenance
 
-> hunger changed by 20 **more than would normally have happened without this action**.
+Episodes and the reason for a learning change are retained in the neural provenance system. This lets the game explain not just that a connection changed, but the recorded action, cue, consequence and mechanism associated with the change.
 
----
+## Source
 
-## Baseline drift
-
-Drives naturally change over time.
-
-If hunger normally increases while the squid is doing nothing, an observed decrease during eating is stronger evidence for causation than the raw change alone suggests.
-
-The causal learner therefore estimates background drift from comparable windows where the action was not present.
-
-This separates:
-
-```text
-normal physiological drift
-```
-
-from:
-
-```text
-action-specific consequence
-```
-
----
-
-## Competing actions
-
-Several behaviours can overlap.
-
-For example, the squid may be:
-
-```text
-exploring
-+
-seeing food
-+
-moving
-```
-
-at the same time.
-
-The causal learner therefore settles overlapping actions together using shared prediction error.
-
-If two actions always occur together and an outcome always follows, their credit is divided.
-
-The system does not invent a causal winner without evidence.
-
----
-
-## Perfect confounding
-
-Suppose:
-
-```text
-wiggle + flutter → satisfaction
-```
-
-has occurred 26 times and neither action has ever occurred without the other.
-
-The correct conclusion is:
-
-> Something about wiggling and fluttering produces satisfaction, but the squid cannot currently distinguish which action is responsible.
-
-This is represented as an **open question**, not two independent facts.
-
-If the actions later occur separately, the estimates can change.
-
----
-
-## Extinction
-
-A null result is also evidence.
-
-If the squid expects:
-
-```text
-action → happiness increase
-```
-
-but performs the action and happiness does not increase, that observation is used to reduce the causal belief.
-
-This means causal learning can unlearn a coincidence.
-
----
-
-## Prediction error
-
-The causal learner uses the unexpected portion of an outcome.
-
-If an outcome is already completely predicted, repeating it teaches little.
-
-If the outcome is surprising, the prediction error provides stronger learning.
-
-This prevents predictable background changes from continuously generating artificial reward.
-
----
-
-## Temporal credit assignment
-
-The consequence may occur several seconds after the action.
-
-The causal learner therefore broadcasts the resulting valence through eligibility traces left by the synapses active during the preceding episode.
-
-This creates the chain:
-
-```text
-action
-  ↓
-eligible neural activity
-  ↓
-delayed consequence
-  ↓
-prediction error
-  ↓
-eligibility-modulated plasticity
-```
-
-The resulting synaptic changes are recorded with their causal episode.
-
----
-
-## What the squid can know
-
-The Knowledge system can therefore produce statements such as:
-
-> When the squid eats while food is visible, hunger decreases substantially. This has happened repeatedly and does not occur to the same extent during background activity.
-
-This is different from simply observing:
-
-> food visibility correlates with satisfaction.
-
-The first is an action → consequence relationship.
-
-The second is only an association.
-
----
-
-## Persistence
-
-Action episodes, learned contingencies and baseline information are saved with the squid.
-
-A loaded squid therefore does not have to rediscover the same causal relationships from scratch.
+- [`src/causal_learning.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/causal_learning.py)
+- [`src/action_discovery.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/action_discovery.py)
+- [`src/neural_provenance.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/neural_provenance.py)
+- [`src/plasticity.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/plasticity.py)

@@ -1,16 +1,37 @@
-### The Simulation Loop (main.py)
-The simulation loop is driven by a QTimer from the PyQt5 framework, which "ticks" at a consistent rate. Each tick represents one frame of the simulation.
+# `main.py` — desktop application entry point
 
-The loop has two key responsibilities:
+**Applies to:** Dosidicus 3.5.0  
+**Canonical file:** repository-root `main.py`
 
-**State Update**: On each tick, it calls the `update_game_state()` method. This function is responsible for everything that changes over time without direct user input. This includes:
+The root-level `main.py` is the desktop application's entry point. It prepares the process and starts the Qt application. It is not the owner of the recurring tank simulation loop.
 
-* Decrementing the squid's needs (hunger, cleanliness, etc.).
+## Responsibilities
 
-* Calling the neural network to get the squid's next autonomous action.
+The entry point handles process-level setup, including Windows multiprocessing support, exception/logging setup and platform-specific runtime preparation. On macOS it prepares writable runtime locations so a built application does not write generated files into its signed bundle.
 
-* Executing the squid's chosen action (e.g., moving, interacting with an object).
+It parses command-line options such as personality selection, debug mode, neurogenesis cooldown override, cleanup, standalone Brain Designer and the multiplayer network self-test. The network self-test exits without opening the game.
 
-* Updating animations.
+The normal startup path selects the language, initializes the application and windows, offers the save-slot chooser where appropriate, then loads an existing squid or creates a new one. It connects the UI, squid, `TamagotchiLogic`, brain window and plugin manager, and starts the simulation after initialization/tutorial handling.
 
-**Rendering**: After the state has been updated, the loop tells the GUI to repaint itself, ensuring that the user always sees the most current state of the simulation.
+The main window also coordinates slot switching, autosave/manual-save delegation, hatch/death transitions, achievement-data restoration and orderly shutdown.
+
+## Where the simulation actually runs
+
+`main.py` starts and coordinates the application. The simulation timers and recurring update loop are in `src/tamagotchi_logic.py`:
+
+- `TamagotchiLogic.setup_timers()` creates the simulation timer and connects it to `update_simulation()`.
+- `TamagotchiLogic.update_simulation()` advances world state, vision input, squid physiology and the brain/world update sequence.
+- Brain propagation and learning are coordinated by `BrainWidget` and the reusable modules under `src/`.
+
+A diagram that shows `main.py` directly running neural propagation or owning the main simulation loop is misleading.
+
+## Save slots
+
+3.5.0 supports three independent save slots. A slot is an index entry mapping a slot number to a squid UUID; it is not itself a second save-file format. Opening another slot saves the current squid and loads the selected squid through the save manager.
+
+## Source references
+
+- [Root `main.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/main.py)
+- [`TamagotchiLogic`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/tamagotchi_logic.py)
+- [`SaveSlots`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/save_slots.py)
+- [`SaveManager`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/save_manager.py)

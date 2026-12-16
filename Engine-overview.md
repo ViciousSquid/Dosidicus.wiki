@@ -1,213 +1,58 @@
-## `S`ynthetic `T`emporal `R`ecurrent `I`nspectable `N`etwork
-
-```text
-                    WORLD
-                      │
-                      ▼
-             BrainNeuronHooks
-                      │
-                      ▼
-               SENSOR STATE
-                      │
-          ┌───────────┴───────────┐
-          ▼                       ▼
-   PROPAGATION              CORE DRIVES
-          │                       │
-          └───────────┬───────────┘
-                      ▼
-              PLASTICITY ENGINE
-              ┌───────┼────────┐
-              │       │        │
-           Hebbian   STDP   Eligibility
-              │       │        │
-              └───────┴────────┘
-                      │
-                      ▼
-              CAUSAL LEARNING
-                      │
-                      ▼
-                OUTCOME / REWARD
-                      │
-                      ▼
-                PROVENANCE
-                      │
-        ┌─────────────┼──────────────┐
-        ▼             ▼              ▼
-   Learning       Knowledge       Laboratory
-```
+# Architecture Overview
 
-# STRINg Engine Overview
+**Applies to:** Dosidicus 3.5.0
 
-STRINg is the simulation engine underneath Dosidicus.
+Dosidicus is a digital squid whose behaviour is produced by a live, plastic neural network. The network is not just a display of statistics: its action-neuron activations participate in choosing what the squid does. The game supplies sensory and physiological state, the network propagates activity and accumulates learning evidence, and action outputs are carried out by the squid and world systems.
 
-Its purpose is to simulate a small, inspectable adaptive neural organism rather than a conventional trained machine-learning model.
+## Application and simulation layers
 
-There is no backpropagation and no separate training phase.
+The root `main.py` is the desktop application entry point. It handles process setup, language selection, save-slot selection, window construction, loading or creating a squid, plugin setup and shutdown. It does not own the recurring simulation loop.
 
-The squid learns while it lives.
+`TamagotchiLogic` is the game/simulation coordinator. It owns the simulation timers and update loop, world interactions, needs/metabolism integration, save/load orchestration, vision-worker integration and the bridges between the game world and the brain.
 
----
+`Squid` is the individual creature and its body-facing model: identity, personality, lifecycle, presentation and many interaction behaviours. It delegates behavioural selection to `DecisionEngine`. Needs and world simulation are coordinated by `TamagotchiLogic`; `Squid.update_needs()` is a historical stub, not the current metabolism implementation.
 
-## Single-source architecture
+## Brain runtime
 
-Each major neural mechanism has one implementation.
+The desktop brain is represented by `BrainWidget`, hosted inside `SquidBrainWindow` (`brain_tool.py`). The widget holds the current activation state, neuron positions, synaptic weights and the live cognitive subsystems. It coordinates the reusable algorithms in:
 
-| Mechanism | Core implementation |
-|---|---|
-| Forward propagation | `src/propagation.py` |
-| Synaptic plasticity | `src/plasticity.py` |
-| Spike timing | `src/stdp.py` |
-| Causal learning | `src/causal_learning.py` |
-| Sleep consolidation | `src/consolidation.py` / `src/sleep_consolidation.py` |
-| Capability diagnosis | `src/capability.py` |
-| Structural growth | `src/neurogenesis.py` |
-| Provenance | `src/neural_provenance.py` |
+- `propagation.py` — the authoritative forward-propagation and signal-baseline rules.
+- `plasticity.py` — the single ordinary synaptic-plasticity engine, including accumulated co-activation and STDP integration.
+- `causal_learning.py` — action episodes, observed consequences and provisional beliefs about the world.
+- `action_discovery.py` — exploration and outcome-gated learning of selected cue-to-action/motor associations.
+- `capability.py` — diagnosis of what the current network cannot adequately distinguish or do.
+- `neurogenesis.py` — creation, wiring, recording and review of new functional neurons.
+- `neural_provenance.py` — records the origin and reasons for synaptic and structural changes.
+- `consolidation.py` and `sleep_consolidation.py` — sleep-time replay and consolidation.
 
-The GUI and headless trainer use the same mechanisms.
+The mathematical rules are deliberately separate from the Qt presentation layer so the headless and portable implementations can reuse them.
 
-Plugins are therefore control surfaces and inspectors rather than parallel implementations of the brain.
+## One simulation tick
 
----
+At a high level:
 
-## Initial brain
+1. The world updates the squid, objects and environment.
+2. The vision worker calculates which objects are in the squid's view cone and reports percepts.
+3. The game updates world-owned sensors and physiological values in the brain state.
+4. `BrainWidget` drives externally supplied action/percept neurons, propagates the network and records one tick of evidence for learning.
+5. The decision engine reads the action-neuron activations and chooses an eligible behaviour. Output bindings and body logic enact it.
+6. Outcome episodes settle as their observation windows close. Action Discovery can use the outcomes to teach selected action associations.
+7. Periodic plasticity commits accumulated correlation/STDP evidence. Capability diagnosis can eventually authorize a neuron when a persistent representational deficit qualifies.
+8. During sleep, waking plasticity pauses and consolidation replays selected activity and prunes weak, unused structure.
 
-A newborn squid contains seven core drives plus the mandatory food-visibility sensor:
+This is a conceptual order, not a guarantee that every operation is performed synchronously in one Python call. Timers and worker signals coordinate parts of the desktop application.
 
-- `hunger`
-- `happiness`
-- `cleanliness`
-- `sleepiness`
-- `satisfaction`
-- `anxiety`
-- `curiosity`
-- `can_see_food`
+## What is not the architecture
 
-The drives are physiological state.
+- `BrainWorker` is **not** the active neural-computation engine in 3.5.0. Its old learning, propagation and neurogenesis handlers are retired.
+- Neurogenesis is **not** driven by a novelty counter, stress counter or reward counter crossing a threshold.
+- The decision engine is **not** a Q-learning implementation. It selects from action-neuron activations and their thresholds/competition.
+- Action-to-motor learning is **not** ordinary Hebbian correlation. It is handled separately by Action Discovery using outcome evidence with and without cues.
 
-The sensor is environmental input.
+## Related pages
 
----
-
-## Neuron roles
-
-The engine distinguishes four important roles.
-
-### Pure input
-
-The world writes the value every tick.
-
-Examples:
-
-```text
-can_see_food
-```
-
-Synapses should not target these neurons because propagation cannot meaningfully overwrite them.
-
-### Core drive
-
-The squid model owns the value.
-
-Neural connections can influence drives through neural modulation rather than directly overwriting them.
-
-### Network-driven
-
-The value is produced by neural propagation.
-
-This includes grown neurons, connector neurons and Designer-created neurons.
-
-### Externally driven
-
-The environment or an action currently being performed supplies the value.
-
-Propagation does not overwrite these neurons.
-
----
-
-## Propagation
-
-Network-driven neurons are updated from a consistent snapshot.
-
-Conceptually:
-
-```text
-target =
-    50
-    + Σ((source − 50) × weight × strength)
-
-new =
-    old + (target − old) × smoothing
-```
-
-Values are clamped to the valid activation range.
-
-A grown neuron's `strength_multiplier` can increase when neurogenesis deepens an existing capability.
-
----
-
-## Learning
-
-Plasticity collects evidence continuously.
-
-Hebbian learning measures signed correlation.
-
-STDP contributes spike-order information.
-
-Causal learning adds action → consequence information.
-
-Eligibility traces connect delayed outcomes back to the neural activity that preceded them.
-
-Sleep consolidation replays important associations and removes weak structure.
-
----
-
-## Capability-driven growth
-
-The brain is continuously monitored for persistent functional deficits.
-
-A deficit may concern:
-
-- representation;
-- regulation;
-- expression;
-- differentiation;
-- causal differentiation;
-- connectivity.
-
-Only persistent unresolved deficiencies can trigger structural growth.
-
----
-
-## Provenance
-
-Every important neural change is recorded.
-
-The provenance ledger records:
-
-- weight changes;
-- neuron births;
-- neuron origins;
-- structural wiring;
-- pruning;
-- learning mechanisms;
-- causal evidence.
-
-The user-facing inspection tools read this record directly.
-
-The result is that a save file is not merely a snapshot of the current brain.
-
-It is a record of how that brain came to exist.
-
----
-
-## Read Next
-
-[Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
-
-### Further STRINg engine studies
-
-- [Neural Network: Technical Overview](https://github.com/ViciousSquid/Dosidicus/wiki/Neural-Network:-Technical-Overview)
-- [Brain Format (json)](https://github.com/ViciousSquid/Dosidicus/wiki/Brain-Format)
-- [How Dosidicus differs from other systems](https://github.com/ViciousSquid/Dosidicus/wiki/How-Dosidicus-differs-from-other-systems)
-- [Decision Engine](https://github.com/ViciousSquid/Dosidicus/wiki/Decision-Engine)
-- [Brain Widget](https://github.com/ViciousSquid/Dosidicus/wiki/brain_widget.py)
+- [Data Flow Summary](https://github.com/ViciousSquid/Dosidicus/wiki/Data-Flow-Summary)
+- [Action Discovery](https://github.com/ViciousSquid/Dosidicus/wiki/Action-Discovery)
+- [Neurogenesis](https://github.com/ViciousSquid/Dosidicus/wiki/Neurogenesis)
+- [Causal Learning](https://github.com/ViciousSquid/Dosidicus/wiki/Causal-Learning)
+- [Portable Brain Architecture](https://github.com/ViciousSquid/Dosidicus/wiki/Portable-Brain-Architecture)

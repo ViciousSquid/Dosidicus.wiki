@@ -1,10 +1,69 @@
-Save and load functionality is handled by the [SaveManager](https://github.com/ViciousSquid/Dosidicus/blob/2.4.4_stable/src/save_manager.py) class. 
+# Save File Format
 
-It uses a structured approach that packages all game data into a single, portable file. <h4>Save File Location and Types</h4> The SaveManager creates and manages files within a `saves` directory in the application's root folder. It maintains two distinct save slots: <ul> <li><code>`autosave.zip`</code>: This file is used for periodic, automatic saves that occur in the background.</li> <li><code>`<UUID>.zip`</code>: This file is used when the player manually saves their game through the File menu.</li> </ul> <h4>Save File Structure</h4> When `save_game()` is called, it bundles data into the following internal JSON files within the zip archive: <ul> <li><code>game_state.json</code>: Contains general game state information, such as the squid's core stats (hunger, happiness), and other top-level game variables.</li> <li><code>brain_state.json</code>: Stores the complete state of the neural network, including neurogenesis data and the `pattern buffer` of learned experiences.</li> <li><code>ShortTerm.json</code>: A snapshot of all memories currently in the squid's short-term memory.</li> <li><code>LongTerm.json</code>: A snapshot of all memories that have been consolidated into long-term memory.</li> <li><code>plugin_data.json</code>: Contains any persistent data that active plugins have chosen to save.</li> <li> <code>statistics.json</code>: Stores persistant statistics tracked over time such as squid age, distance swam, foods eaten, etc</li> <li><code>uuid.txt</code>: Unique squid identifier (128bit number)</li></ul> 
+**Applies to:** Dosidicus 3.5.0  
+**Implementation:** `src/save_manager.py`, `src/save_slots.py`, `src/save_archive.py`
 
-------------------------------------------
+Dosidicus saves an individual squid as a ZIP archive containing JSON sections. Save slots are a separate index that maps slot numbers to squid UUIDs.
 
-[SaveViewer.html](https://github.com/ViciousSquid/Dosidicus/wiki/SaveViewer.html) is available for easy viewing and comparisons of save files. 
+## On-disk layout
 
-This tool can also convert old v1 saved games (pre 2.4.5.0) to the new v2 format (2.5.0.0+)
+A typical saves directory contains:
 
+```text
+saves/
+  slots.json
+  <squid-uuid>.zip
+  <squid-uuid>_autosave.zip
+```
+
+The manual save is named `<uuid>.zip`; the autosave is `<uuid>_autosave.zip`. The slot index is `slots.json`. Legacy save names are recognised during migration/compatibility handling.
+
+## Save slots
+
+There are three slots. The index has an active slot and a mapping of the three slot numbers to UUIDs, for example:
+
+```json
+{
+  "active": 2,
+  "slots": {
+    "1": "11111111-1111-4111-8111-111111111111",
+    "2": "22222222-2222-4222-8222-222222222222",
+    "3": null
+  }
+}
+```
+
+The UUID values above are illustrative only. A slot is not a separate archive format; it identifies which squid's save is assigned to that game slot. Each slot has its own squid and tank state. The save-slot manager reconciles the index against the save files and can assign a free slot to a recognised older save or imported hatchling.
+
+## ZIP members
+
+The archive writer stores each section as a JSON file named after the section. Common 3.5.0 members include:
+
+| Archive member | Contents |
+|---|---|
+| `game_state.json` | Squid/game state, tank decorations, controller state and lifecycle record |
+| `brain_state.json` | Live neural state, network layout/weights and associated brain data |
+| `statistics.json` | Persisted squid statistics |
+| `ShortTerm.json` | Short-term memory |
+| `LongTerm.json` | Long-term memory |
+| `custom_brain.json` | Optional custom-brain definition/metadata |
+| `timeline.json` | Chronological life and neural-structure history |
+| `achievements.json` | Optional achievements/plugin data |
+| `uuid.txt` | Squid signature/UUID for identifying the archive |
+
+The exact set of optional sections depends on the squid and installed features. The archive writer serialises each supplied section separately, then writes the UUID signature file.
+
+## Timeline
+
+3.5.0 adds `timeline.json`. It is generated from the records already present in the save and supports the Laboratory's chronological History, Strata, Why, Family, Compare and Session views. It is not a replacement for `brain_state.json`; it is a chronological projection of the life and recorded structural history.
+
+## Writing and loading
+
+`SaveManager.save_game()` uses the live squid UUID when available, writes an archive to a temporary path, then replaces the target atomically. The save-slot index is updated for that UUID. On load, the manager reads each ZIP member and returns a dictionary keyed by the member basename, with the stored UUID attached.
+
+## Source references
+
+- [`src/save_manager.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/save_manager.py)
+- [`src/save_slots.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/save_slots.py)
+- [`src/save_archive.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/save_archive.py)
+- [`src/life_timeline.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/life_timeline.py)

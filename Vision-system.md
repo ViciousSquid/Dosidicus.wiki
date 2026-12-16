@@ -1,10 +1,37 @@
-<p> The squid's ability to "see" and react to his environment is not based on simple proximity but on a simulated line-of-sight mechanic. This system is composed of two main parts: the <strong>View Cone</strong>, which is an attribute of the squid itself and represents his field of view, and the <strong>Vision Window</strong> (from <code>vision.py</code>), which is a debug tool that provides a first-person visualization of what the squid is currently perceiving.
+# Vision System
 
-![image](https://github.com/user-attachments/assets/8bbb87ac-fef9-4093-bb22-a921ff0bc23f)
+**Applies to:** Dosidicus 3.5.0  
+**Implementation:** `src/vision_cone.py`, `src/vision_worker.py`
 
+The squid does not receive unrestricted coordinates for every object in the tank as its visual input. The game constructs a lightweight scene snapshot and the vision worker determines which objects fall inside the squid's view cone.
 
- </p> <h4>1. The View Cone: The Mechanism of Sight</h4> <p> The core of the vision system is the "View Cone." This is not a visual effect but an invisible geometric shape (specifically, a <code>QPolygonF</code>) that is mathematically projected from the squid's current position and orientation. </p> <ul> <li> <strong>Dynamic and Directional:</strong> The View Cone is not static. It is recalculated every frame to match the squid's state. When the squid moves, the cone moves with it. More importantly, when the squid turns to face left, right, or up, the cone rotates accordingly. This ensures the squid can only perceive objects that are genuinely in his line of sight. </li> <li> <strong>Object Detection via Intersection:</strong> The system determines what the squid "sees" by performing a continuous series of geometric intersection tests. The logic iterates through every object in the environment (decorations, food, poop, etc.) and checks if that object's bounding box intersects with the squid's View Cone polygon. </li> <li> <strong>Informing the Brain:</strong> If an intersection is detected, the object is officially considered "seen." This information is critical as it is fed directly into the squid's <strong>Decision Engine</strong>. For example, if "food" is seen, the desire to "eat" will likely increase. This allows the squid to make intelligent, context-aware decisions based on his immediate surroundings. The `has_food_visible` and `plant_proximity` inputs feed this system. </li> </ul> <h4>2. The Vision Window (vision.py)</h4> 
+## View geometry
 
-![image](https://github.com/user-attachments/assets/2d733297-acda-42d9-9a96-7591f1c3de12)
+The shared geometry lives in `vision_cone.py`. The cone points in the direction the squid is facing and has a total angular width of 72 degrees. The visibility test uses the viewer's centre, view angle, cone angle, cone length and target centre.
 
-<p> The Vision Window is a powerful debugging tool that renders the output of the View Cone, allowing you to see the world from the squid's perspective. </p> <h5>How It Works</h5> <p> The update_vision() method is the heart of this window and performs the following steps on each refresh: </p> <ol> <li><strong>Clear the Scene:</strong> It first clears its own display to ensure no leftover artifacts from the previous frame.</li> <li><strong>Get the View Cone:</strong> It fetches the squid's current View Cone polygon from the main game logic.</li> <li><strong>Draw the Cone:</strong> It draws a visual representation of the cone shape itself within its window, so you can see the precise boundaries of the squid's perception.</li> <li><strong>Render Seen Objects:</strong> It then performs the same intersection logic as the main decision engine. For every object whose bounding box intersects with the View Cone, it creates a copy of that object's pixmap and draws it inside the Vision Window. It also draws the bounding box of the seen object for clarity.</li> 
+The same geometry is used by the desktop vision worker and multiplayer/mobile-related perception paths, avoiding separate definitions of what the squid can see.
+
+## Worker pipeline
+
+The main thread extracts scene objects into simple records containing position, dimensions and category. It sends those records and a squid-vision snapshot to `VisionWorker`. The worker calculates visibility off the UI thread and emits a `VisionResult` when an update is ready.
+
+The result contains visible food, plants, rocks, poop and other squid, plus convenience values such as `can_see_food`, `can_see_plant`, `can_see_squid` and nearest-food information. The current worker is limited to a maximum update frequency of 20 Hz.
+
+## Brain-facing plant perception
+
+The plant input changed in 3.5.0. The old `plant_proximity` value reported the distance to the nearest plant regardless of where the squid was facing and could report objects behind obstacles or behind the squid. The current percept is `plant_in_view`; the brain-facing sense is `can_see_plant`.
+
+`can_see_plant` is a grown sense: the first time a plant enters the squid's view cone, neurogenesis can create the sensor. It is binary—there is a plant in view or there is not—not a distance reading. Legacy saved brains that contain `plant_proximity` are normalised by the brain I/O migration path to the current sensor name.
+
+Food remains represented by the required `can_see_food` input. Seeing a squid is also a perceptual event and is distinct from proximity: the view cone determines whether the other squid is visible, while a separate proximity value can represent closeness independently of the direction the squid is facing.
+
+## What the system does not imply
+
+The vision worker calculates visibility; it does not decide what the squid wants to do. The resulting percepts feed the neural network, whose action activations and decision logic determine subsequent behaviour.
+
+## Source
+
+- [`src/vision_cone.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/vision_cone.py)
+- [`src/vision_worker.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/vision_worker.py)
+- [`src/brain_constants.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/brain_constants.py)
+- [`src/tamagotchi_logic.py`](https://github.com/ViciousSquid/Dosidicus/blob/3.5.0/src/tamagotchi_logic.py)
