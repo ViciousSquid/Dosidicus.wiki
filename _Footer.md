@@ -1,1 +1,1 @@
- 🦑 Raise digital squids whose brains grow & rewire themselves through Hebbian learning and Neurogenesis
+This Wiki is currently out of date with the latest version (3.5.0) and is undergoing updates
