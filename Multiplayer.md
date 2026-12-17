@@ -82,7 +82,9 @@ Turning Multiplayer on does not give the squid a scripted instruction to travel.
 5. **Both squid respond to the encounter.** Each squid perceives the other through its own vision and senses. It may approach, play, flee, compete for objects, throw or take rocks, or fight. The brain can grow social senses and neurons from these experiences, and memories can be filed against the individual it met.
 6. **It returns when its own behaviour takes it home.** Fear can make it flee home. Rest or exhaustion also sends it home; a squid that falls asleep while visiting is brought home. Otherwise it may remain while its own network keeps it engaged.
 
-A visit is not a transfer of ownership. The visitor's home save remains its own, and its identity follows it. The two squid do not share one brain or one memory: each retains its own account of what happened.
+A visit is not a transfer of ownership. The visitor's home save remains its own, and its identity follows it. 
+
+The two squid do not share one brain or one memory: [each retains its own account](https://github.com/ViciousSquid/Dosidicus/tree/3.5.0/docs/story-gallery/onion-and-cuthbert#the-same-meeting-different-histories) of what happened.
 
 ### What crosses between the machines
 
