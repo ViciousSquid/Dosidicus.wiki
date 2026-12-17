@@ -16,7 +16,7 @@ This differs from a design where a large external rule table directly maps each 
 
 Dosidicus 3.5.0 separates learning problems that would be conflated by one generic "Hebbian learning" label.
 
-**Ordinary plasticity:** `PlasticityEngine` accumulates activity evidence every simulation tick and periodically commits signed correlation-based weight updates blended with spike-timing-dependent evidence. This gives brief events a chance to affect learning and allows inhibitory as well as excitatory associations.
+**Ordinary plasticity:** [`PlasticityEngine`](https://github.com/ViciousSquid/Dosidicus/wiki/Plasticity-Engine) accumulates activity evidence every simulation tick and periodically commits signed correlation-based weight updates blended with spike-timing-dependent evidence. This gives brief events a chance to affect learning and allows inhibitory as well as excitatory associations.
 
 **Action-outcome learning:** `ActionOutcomeLedger` opens episodes when actions occur, records the cue state and measures subsequent drive changes against baseline drift. It also maintains readable, revisable beliefs about what actions appear to do to the world. These beliefs are the squid's working model, not externally verified facts.
 
