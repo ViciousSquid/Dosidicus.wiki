@@ -1,4 +1,4 @@
-### 3.5.0
+### 3.5.0 (Milestone 6)
 
 - **HUGE (beta) Multiplayer update!** - extends [3.2.0](https://github.com/ViciousSquid/Dosidicus/wiki/changelog#3200---peer-to-peer-evolution) (below)
 - Will you mollycoddle your squid or foster its independence?
