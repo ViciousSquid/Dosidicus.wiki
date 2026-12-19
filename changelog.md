@@ -8,6 +8,7 @@
 - They can encounter and interact with other squid which may lead to permanent changes
 - A squid that never meets another squid won't develop social neurons
 - Cross-platform multiplayer between android and Desktop!
+- Fully updated the wiki for the 3.5.0 architecture
 
 ### 3.2.1.0
 
